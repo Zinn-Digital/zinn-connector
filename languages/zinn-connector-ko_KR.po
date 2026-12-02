@@ -239,7 +239,7 @@ msgstr "Zinn Digital®에서 이 사이트의 연결을 완료하지 못했습�
 msgid "Zinn Digital® did not accept that pairing code. Nothing was connected. Generate a fresh code in your dashboard and try again."
 msgstr "Zinn Digital®에서 해당 페어링 코드를 수락하지 않았습니다. 아무것도 연결되지 않았습니다. 대시보드에서 새 코드를 생성하고 다시 시도하세요."
 
-#: includes/class-zinn-connector-claim.php:148
+#: includes/class-zinn-connector-claim.php:152
 msgid "Connected. Zinn Digital® can now publish to this site."
 msgstr "연결되었습니다. 이제 Zinn Digital®에서 이 사이트에 게시할 수 있습니다."
 
@@ -344,18 +344,22 @@ msgstr "보고서가 거부되었습니다(HTTP %d). 위에서 복사한 후 해
 msgid "This site’s owner has turned off image uploads for Zinn Digital® in the Zinn® Connector settings."
 msgstr "이 사이트의 소유자가 Zinn® Connector 설정에서 Zinn Digital®의 이미지 업로드를 비활성화했습니다."
 
-#: includes/class-zinn-connector-guard.php:167
+#: includes/class-zinn-connector-guard.php:169
+msgid "Zinn Digital® can only read this site’s plugins, themes, settings and users. Make changes to them in wp-admin."
+msgstr "Zinn Digital®은 이 사이트의 플러그인, 테마, 설정 및 사용자만 읽을 수 있습니다. 변경 사항은 wp-admin에서 적용하십시오."
+
+#: includes/class-zinn-connector-guard.php:180
 msgid "This site’s owner has turned off edits to existing articles for Zinn Digital® in the Zinn® Connector settings."
 msgstr "이 사이트의 소유자가 Zinn® Connector 설정에서 Zinn Digital®에 대한 기존 글 수정을 비활성화했습니다."
 
 #. translators: %s: the title of the article that was published.
-#: includes/class-zinn-connector-guard.php:215
+#: includes/class-zinn-connector-guard.php:228
 #, php-format
 msgid "New article on your site: %s"
 msgstr "사이트의 새 글: %s"
 
 #. translators: 1: article title, 2: link to edit it, 3: its status.
-#: includes/class-zinn-connector-guard.php:220
+#: includes/class-zinn-connector-guard.php:233
 #, php-format
 msgid ""
 "Zinn Digital® has added an article to your site.\n"
@@ -608,7 +612,7 @@ msgid "The site’s default category"
 msgstr "사이트의 기본 카테고리"
 
 #: includes/class-zinn-connector-settings.php:339
-#: includes/class-zinn-connector-status.php:353
+#: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "이 사이트 다시 연결"
 
@@ -709,39 +713,39 @@ msgstr "게시자:"
 msgid "Zinn® site ID"
 msgstr "Zinn® 사이트 ID"
 
+#: includes/class-zinn-connector-status.php:248
+msgid "Your Zinn® account is not currently able to publish to this site. Your dashboard says why."
+msgstr "현재 고객님의 Zinn® 계정으로 이 사이트에 게시할 수 없습니다. 대시보드에서 이유를 확인하실 수 있습니다."
+
 #. translators: %s: the transport error WordPress reported.
-#: includes/class-zinn-connector-status.php:292
+#: includes/class-zinn-connector-status.php:309
 #, php-format
 msgid "This server could not reach api.zinndigital.com (%s). That is usually a firewall or an outbound-connection rule on your host, not a problem with your Zinn® account — publishing may still be working."
 msgstr "이 서버가 api.zinndigital.com (%s)에 연결할 수 없습니다. 이는 일반적으로 호스트의 방화벽 또는 아웃바운드 연결 규칙 때문이며, Zinn® 계정의 문제가 아닙니다 — 발행 기능은 계속 작동할 수 있습니다."
 
-#: includes/class-zinn-connector-status.php:305
+#: includes/class-zinn-connector-status.php:322
 msgid "Zinn Digital® answered with an error of its own — that is our end, not yours. Publishing is unaffected while this clears."
 msgstr "Zinn Digital®에서 자체 오류로 응답했습니다. 이는 당사 측의 문제이며 귀하의 문제가 아닙니다. 이 문제가 해결되는 동안 게시에는 영향이 없습니다."
 
-#: includes/class-zinn-connector-status.php:312
-msgid "Your Zinn® account is not currently able to publish to this site. Your dashboard says why."
-msgstr "현재 고객님의 Zinn® 계정으로 이 사이트에 게시할 수 없습니다. 대시보드에서 이유를 확인하실 수 있습니다."
-
 #. translators: %d: the HTTP status code returned.
-#: includes/class-zinn-connector-status.php:322
+#: includes/class-zinn-connector-status.php:341
 #, php-format
 msgid "Zinn Digital® answered HTTP %d, which we do not recognise. Send a diagnostics report from the Support tab and we will look — do not change anything here first."
 msgstr "Zinn Digital®에서 인식할 수 없는 HTTP %d 응답을 반환했습니다. 지원 탭에서 진단 보고서를 보내주시면 확인하겠습니다 — 먼저 여기에서 아무것도 변경하지 마십시오."
 
-#: includes/class-zinn-connector-status.php:341
+#: includes/class-zinn-connector-status.php:362
 msgid "Check again now"
 msgstr "지금 다시 확인"
 
-#: includes/class-zinn-connector-status.php:370
+#: includes/class-zinn-connector-status.php:391
 msgid "Checked. The connection is live."
 msgstr "확인되었습니다. 연결이 활성 상태입니다."
 
-#: includes/class-zinn-connector-status.php:411
+#: includes/class-zinn-connector-status.php:432
 msgid "We could not remove the application password, so this site is still connected. Delete “Zinn Digital® (publishing)” on your profile screen and try again — we have changed nothing."
 msgstr "애플리케이션 비밀번호를 삭제하지 못했으므로 이 사이트는 계속 연결되어 있습니다. 프로필 화면에서 “Zinn Digital® (publishing)”을(를) 삭제하고 다시 시도하세요. 변경된 사항은 없습니다."
 
-#: includes/class-zinn-connector-status.php:430
+#: includes/class-zinn-connector-status.php:451
 msgid "Disconnected. The application password has been revoked, so Zinn Digital® can no longer publish to this site. Nothing already published was touched."
 msgstr "연결이 끊어졌습니다. 응용 프로그램 암호가 해지되었으므로 Zinn Digital®은(는) 더 이상 이 사이트에 게시할 수 없습니다. 이미 게시된 콘텐츠는 변경되지 않았습니다."
 

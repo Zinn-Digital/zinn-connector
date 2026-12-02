@@ -7,7 +7,7 @@ Tags: auto post, publishing, backup, application passwords, seo
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 1.5.18
+Stable tag: 1.5.19
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -103,6 +103,11 @@ published to this site. It is useless without that service, and it only ever tal
   — the archive never passes through Zinn Digital®'s own servers — and then posts the outcome
   to `/v1/connector/backup/complete`. Until you paste a backup token, that hourly event finds no
   token and returns without contacting anything.
+* **Reading your plugin and theme list.** With the same application password, Zinn Digital®
+  reads (never changes) this site's installed plugins, themes and WordPress version, so your
+  dashboard can show which updates are available. The plugin refuses any request made with that
+  credential that would install, activate, update or remove a plugin or theme, or change your
+  settings or users: those changes are yours to make in wp-admin.
 * **Update checks.** The plugin asks Zinn Digital® whether a newer version of itself exists.
   Only the plugin's own slug and version are sent.
 
@@ -194,6 +199,9 @@ Digital® and it happens **after** the page has been sent to the visitor, so it 
 anybody. With backups off, the plugin never runs on a front-end request.
 
 == Changelog ==
+
+= 1.5.19 =
+* The connection is read-only for plugins, themes, settings and users: Zinn Digital® can list them to show available updates, and the plugin refuses any change to them made with its credential.
 
 = 1.5.18 =
 * The translation template is refreshed so every message the plugin shows can be translated.

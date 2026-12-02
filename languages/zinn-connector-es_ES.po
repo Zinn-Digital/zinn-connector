@@ -241,7 +241,7 @@ msgstr "Zinn Digital® no ha podido completar la conexión de este sitio. El pro
 msgid "Zinn Digital® did not accept that pairing code. Nothing was connected. Generate a fresh code in your dashboard and try again."
 msgstr "Zinn Digital® no aceptó ese código de emparejamiento. No se conectó nada. Genera un código nuevo en tu panel y vuelve a intentarlo."
 
-#: includes/class-zinn-connector-claim.php:148
+#: includes/class-zinn-connector-claim.php:152
 msgid "Connected. Zinn Digital® can now publish to this site."
 msgstr "Conectado. Zinn Digital® ahora puede publicar en este sitio."
 
@@ -346,18 +346,22 @@ msgstr "El informe fue rechazado (HTTP %d). Cópialo arriba y abre un ticket ind
 msgid "This site’s owner has turned off image uploads for Zinn Digital® in the Zinn® Connector settings."
 msgstr "El propietario de este sitio ha desactivado la subida de imágenes para Zinn Digital® en los ajustes de Zinn® Connector."
 
-#: includes/class-zinn-connector-guard.php:167
+#: includes/class-zinn-connector-guard.php:169
+msgid "Zinn Digital® can only read this site’s plugins, themes, settings and users. Make changes to them in wp-admin."
+msgstr "Zinn Digital® solo puede leer los plugins, temas, ajustes y usuarios de este sitio. Haz cambios en ellos en wp-admin."
+
+#: includes/class-zinn-connector-guard.php:180
 msgid "This site’s owner has turned off edits to existing articles for Zinn Digital® in the Zinn® Connector settings."
 msgstr "El propietario de este sitio ha desactivado las modificaciones en artículos existentes para Zinn Digital® en los ajustes de Zinn® Connector."
 
 #. translators: %s: the title of the article that was published.
-#: includes/class-zinn-connector-guard.php:215
+#: includes/class-zinn-connector-guard.php:228
 #, php-format
 msgid "New article on your site: %s"
 msgstr "Nuevo artículo en tu sitio: %s"
 
 #. translators: 1: article title, 2: link to edit it, 3: its status.
-#: includes/class-zinn-connector-guard.php:220
+#: includes/class-zinn-connector-guard.php:233
 #, php-format
 msgid ""
 "Zinn Digital® has added an article to your site.\n"
@@ -610,7 +614,7 @@ msgid "The site’s default category"
 msgstr "La categoría por defecto del sitio"
 
 #: includes/class-zinn-connector-settings.php:339
-#: includes/class-zinn-connector-status.php:353
+#: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "Conectar este sitio de nuevo"
 
@@ -711,39 +715,39 @@ msgstr "Publicando como"
 msgid "Zinn® site ID"
 msgstr "ID del sitio de Zinn®"
 
+#: includes/class-zinn-connector-status.php:248
+msgid "Your Zinn® account is not currently able to publish to this site. Your dashboard says why."
+msgstr "Tu cuenta de Zinn® no puede publicar en este sitio actualmente. Tu panel de control explica el motivo."
+
 #. translators: %s: the transport error WordPress reported.
-#: includes/class-zinn-connector-status.php:292
+#: includes/class-zinn-connector-status.php:309
 #, php-format
 msgid "This server could not reach api.zinndigital.com (%s). That is usually a firewall or an outbound-connection rule on your host, not a problem with your Zinn® account — publishing may still be working."
 msgstr "Este servidor no ha podido conectarse con api.zinndigital.com (%s). Esto suele deberse a un cortafuegos o a una regla de conexiones salientes en tu alojamiento, no a un problema con tu cuenta de Zinn®; es posible que la publicación siga funcionando."
 
-#: includes/class-zinn-connector-status.php:305
+#: includes/class-zinn-connector-status.php:322
 msgid "Zinn Digital® answered with an error of its own — that is our end, not yours. Publishing is unaffected while this clears."
 msgstr "Zinn Digital® respondió con un error propio: el problema es de nuestra parte, no de la tuya. La publicación no se verá afectada mientras esto se resuelve."
 
-#: includes/class-zinn-connector-status.php:312
-msgid "Your Zinn® account is not currently able to publish to this site. Your dashboard says why."
-msgstr "Tu cuenta de Zinn® no puede publicar en este sitio actualmente. Tu panel de control explica el motivo."
-
 #. translators: %d: the HTTP status code returned.
-#: includes/class-zinn-connector-status.php:322
+#: includes/class-zinn-connector-status.php:341
 #, php-format
 msgid "Zinn Digital® answered HTTP %d, which we do not recognise. Send a diagnostics report from the Support tab and we will look — do not change anything here first."
 msgstr "Zinn Digital® respondió HTTP %d, que no reconocemos. Envía un informe de diagnóstico desde la pestaña Soporte y lo revisaremos; no cambies nada aquí primero."
 
-#: includes/class-zinn-connector-status.php:341
+#: includes/class-zinn-connector-status.php:362
 msgid "Check again now"
 msgstr "Comprobar de nuevo ahora"
 
-#: includes/class-zinn-connector-status.php:370
+#: includes/class-zinn-connector-status.php:391
 msgid "Checked. The connection is live."
 msgstr "Comprobado. La conexión está activa."
 
-#: includes/class-zinn-connector-status.php:411
+#: includes/class-zinn-connector-status.php:432
 msgid "We could not remove the application password, so this site is still connected. Delete “Zinn Digital® (publishing)” on your profile screen and try again — we have changed nothing."
 msgstr "No pudimos eliminar la contraseña de la aplicación, por lo que este sitio todavía está conectado. Elimina «Zinn Digital® (publishing)» en tu pantalla de perfil e inténtalo de nuevo; no hemos cambiado nada."
 
-#: includes/class-zinn-connector-status.php:430
+#: includes/class-zinn-connector-status.php:451
 msgid "Disconnected. The application password has been revoked, so Zinn Digital® can no longer publish to this site. Nothing already published was touched."
 msgstr "Desconectado. La contraseña de la aplicación ha sido revocada, por lo que Zinn Digital® ya no puede publicar en este sitio. No se ha modificado nada de lo publicado."
 

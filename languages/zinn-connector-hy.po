@@ -240,7 +240,7 @@ msgstr "Zinn Digital®-ը չկարողացավ ավարտել այս կայքի 
 msgid "Zinn Digital® did not accept that pairing code. Nothing was connected. Generate a fresh code in your dashboard and try again."
 msgstr "Zinn Digital®-ը չընդունեց այդ զուգակցման կոդը: Ոչինչ չի միացվել: Ստեղծեք նոր կոդ ձեր կառավարման վահանակում և նորից փորձեք:"
 
-#: includes/class-zinn-connector-claim.php:148
+#: includes/class-zinn-connector-claim.php:152
 msgid "Connected. Zinn Digital® can now publish to this site."
 msgstr "Միացված է: Zinn Digital®-ն այժմ կարող է հրապարակել այս կայքում:"
 
@@ -345,18 +345,22 @@ msgstr "Զեկույցը մերժվել է (HTTP %d): Պատճենեք այն վ
 msgid "This site’s owner has turned off image uploads for Zinn Digital® in the Zinn® Connector settings."
 msgstr "Այս կայքի սեփականատերն անջատել է նկարների վերբեռնումը Zinn Digital®-ի համար Zinn® Connector կարգավորումներում։"
 
-#: includes/class-zinn-connector-guard.php:167
+#: includes/class-zinn-connector-guard.php:169
+msgid "Zinn Digital® can only read this site’s plugins, themes, settings and users. Make changes to them in wp-admin."
+msgstr "Zinn Digital®-ը կարող է միայն կարդալ այս կայքի փլագինները, թեմաները, կարգավորումները և օգտատերերին: Փոփոխություններ կատարեք դրանցում wp-admin-ում:"
+
+#: includes/class-zinn-connector-guard.php:180
 msgid "This site’s owner has turned off edits to existing articles for Zinn Digital® in the Zinn® Connector settings."
 msgstr "Այս կայքի սեփականատերն անջատել է գոյություն ունեցող հոդվածների խմբագրումը Zinn Digital®-ի համար Zinn® Connector-ի կարգավորումներում:"
 
 #. translators: %s: the title of the article that was published.
-#: includes/class-zinn-connector-guard.php:215
+#: includes/class-zinn-connector-guard.php:228
 #, php-format
 msgid "New article on your site: %s"
 msgstr "Նոր հոդված ձեր կայքում՝ %s"
 
 #. translators: 1: article title, 2: link to edit it, 3: its status.
-#: includes/class-zinn-connector-guard.php:220
+#: includes/class-zinn-connector-guard.php:233
 #, php-format
 msgid ""
 "Zinn Digital® has added an article to your site.\n"
@@ -609,7 +613,7 @@ msgid "The site’s default category"
 msgstr "Կայքի լռելյայն կատեգորիան"
 
 #: includes/class-zinn-connector-settings.php:339
-#: includes/class-zinn-connector-status.php:353
+#: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "Կրկին կապակցել այս կայքը"
 
@@ -710,39 +714,39 @@ msgstr "Հրապարակվում է որպես"
 msgid "Zinn® site ID"
 msgstr "Zinn® կայքի նույնացուցիչ"
 
+#: includes/class-zinn-connector-status.php:248
+msgid "Your Zinn® account is not currently able to publish to this site. Your dashboard says why."
+msgstr "Ձեր Zinn® հաշիվը ներկայումս չի կարող հրապարակումներ կատարել այս կայքում: Պատճառը նշված է ձեր կառավարման վահանակում:"
+
 #. translators: %s: the transport error WordPress reported.
-#: includes/class-zinn-connector-status.php:292
+#: includes/class-zinn-connector-status.php:309
 #, php-format
 msgid "This server could not reach api.zinndigital.com (%s). That is usually a firewall or an outbound-connection rule on your host, not a problem with your Zinn® account — publishing may still be working."
 msgstr "Այս սերվերը չկարողացավ կապ հաստատել api.zinndigital.com-ի (%s) հետ: Սա սովորաբար Ձեր հոսթի firewall-ի կամ ելքային միացման կանոնի հետևանք է, այլ ոչ թե Ձեր Zinn® հաշվի խնդիր. հրապարակումը կարող է դեռ աշխատել:"
 
-#: includes/class-zinn-connector-status.php:305
+#: includes/class-zinn-connector-status.php:322
 msgid "Zinn Digital® answered with an error of its own — that is our end, not yours. Publishing is unaffected while this clears."
 msgstr "Zinn Digital®-ը պատասխանել է իր սեփական սխալով — սա մեր կողմից է, ոչ թե ձեր։ Հրապարակումը չի ազդվի, քանի դեռ սա շտկվում է։"
 
-#: includes/class-zinn-connector-status.php:312
-msgid "Your Zinn® account is not currently able to publish to this site. Your dashboard says why."
-msgstr "Ձեր Zinn® հաշիվը ներկայումս չի կարող հրապարակումներ կատարել այս կայքում: Պատճառը նշված է ձեր կառավարման վահանակում:"
-
 #. translators: %d: the HTTP status code returned.
-#: includes/class-zinn-connector-status.php:322
+#: includes/class-zinn-connector-status.php:341
 #, php-format
 msgid "Zinn Digital® answered HTTP %d, which we do not recognise. Send a diagnostics report from the Support tab and we will look — do not change anything here first."
 msgstr "Zinn Digital®-ը պատասխանել է HTTP %d, որը մենք չենք ճանաչում: Ուղարկեք ախտորոշման հաշվետվություն «Աջակցություն» ներդիրից, և մենք կուսումնասիրենք — նախապես այստեղ ոչինչ մի փոխեք:"
 
-#: includes/class-zinn-connector-status.php:341
+#: includes/class-zinn-connector-status.php:362
 msgid "Check again now"
 msgstr "Կրկին ստուգել հիմա"
 
-#: includes/class-zinn-connector-status.php:370
+#: includes/class-zinn-connector-status.php:391
 msgid "Checked. The connection is live."
 msgstr "Ստուգված է: Կապն ակտիվ է:"
 
-#: includes/class-zinn-connector-status.php:411
+#: includes/class-zinn-connector-status.php:432
 msgid "We could not remove the application password, so this site is still connected. Delete “Zinn Digital® (publishing)” on your profile screen and try again — we have changed nothing."
 msgstr "Մեզ չհաջողվեց հեռացնել հավելվածի գաղտնաբառը, ուստի այս կայքը դեռ միացված է: Ջնջեք «Zinn Digital® (publishing)»-ը ձեր պրոֆիլի էկրանից և նորից փորձեք. մենք ոչինչ չենք փոխել:"
 
-#: includes/class-zinn-connector-status.php:430
+#: includes/class-zinn-connector-status.php:451
 msgid "Disconnected. The application password has been revoked, so Zinn Digital® can no longer publish to this site. Nothing already published was touched."
 msgstr "Անջատված է: Հավելվածի գաղտնաբառը չեղարկվել է, ուստի Zinn Digital®-ն այլևս չի կարող հրապարակումներ կատարել այս կայքում: Արդեն հրապարակված որևէ բան չի փոփոխվել:"
 

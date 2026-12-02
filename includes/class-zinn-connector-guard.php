@@ -158,6 +158,19 @@ class Zinn_Connector_Guard {
 			);
 		}
 
+		// Zinn Digital® only READS this site's plugins, themes, settings and users (to show
+		// available updates in the dashboard). Refuse any change to them made with our
+		// credential, whatever the server-side caller intends: a site hosted elsewhere is
+		// administered by its owner in wp-admin, never by us from outside.
+		if ( ! in_array( $method, array( 'GET', 'HEAD', 'OPTIONS' ), true )
+			&& 1 === preg_match( '#^/wp/v2/(plugins|themes|settings|users)\b#', $route ) ) {
+			return new WP_Error(
+				'zinn_connector_read_only',
+				__( 'Zinn Digital® can only read this site’s plugins, themes, settings and users. Make changes to them in wp-admin.', 'zinn-connector' ),
+				array( 'status' => 403 )
+			);
+		}
+
 		$is_update = in_array( $method, array( 'PUT', 'PATCH', 'POST' ), true )
 			&& 1 === preg_match( '#^/wp/v2/(posts|pages)/\d+#', $route );
 

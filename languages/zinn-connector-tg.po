@@ -239,7 +239,7 @@ msgstr "Zinn Digital® пайвасткунии ин сомонаро ба ан�
 msgid "Zinn Digital® did not accept that pairing code. Nothing was connected. Generate a fresh code in your dashboard and try again."
 msgstr "Zinn Digital® ин рамзи пайвасткуниро қабул накард. Ҳеҷ чиз пайваст нашуд. Дар панели идораи худ рамзи нав эҷод кунед ва дубора кӯшиш намоед."
 
-#: includes/class-zinn-connector-claim.php:148
+#: includes/class-zinn-connector-claim.php:152
 msgid "Connected. Zinn Digital® can now publish to this site."
 msgstr "Пайваст шуд. Zinn Digital® акнун метавонад дар ин сомона нашр кунад."
 
@@ -344,18 +344,22 @@ msgstr "Ҳисобот рад карда шуд (HTTP %d). Онро дар бо�
 msgid "This site’s owner has turned off image uploads for Zinn Digital® in the Zinn® Connector settings."
 msgstr "Соҳиби ин сомона боргузории тасвирҳоро барои Zinn Digital® дар танзимоти Zinn® Connector хомӯш кардааст."
 
-#: includes/class-zinn-connector-guard.php:167
+#: includes/class-zinn-connector-guard.php:169
+msgid "Zinn Digital® can only read this site’s plugins, themes, settings and users. Make changes to them in wp-admin."
+msgstr "Zinn Digital® танҳо метавонад васлкунакҳо, мавзӯъҳо, танзимот ва корбарони ин сомонаро хонад. Ба онҳо дар wp-admin тағйирот ворид кунед."
+
+#: includes/class-zinn-connector-guard.php:180
 msgid "This site’s owner has turned off edits to existing articles for Zinn Digital® in the Zinn® Connector settings."
 msgstr "Соҳиби ин сомона таҳрири мақолаҳои мавҷударо барои Zinn Digital® дар танзимоти Zinn® Connector хомӯш кардааст."
 
 #. translators: %s: the title of the article that was published.
-#: includes/class-zinn-connector-guard.php:215
+#: includes/class-zinn-connector-guard.php:228
 #, php-format
 msgid "New article on your site: %s"
 msgstr "Мақолаи нав дар сомонаи шумо: %s"
 
 #. translators: 1: article title, 2: link to edit it, 3: its status.
-#: includes/class-zinn-connector-guard.php:220
+#: includes/class-zinn-connector-guard.php:233
 #, php-format
 msgid ""
 "Zinn Digital® has added an article to your site.\n"
@@ -608,7 +612,7 @@ msgid "The site’s default category"
 msgstr "Категорияи пешфарзи сомона"
 
 #: includes/class-zinn-connector-settings.php:339
-#: includes/class-zinn-connector-status.php:353
+#: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "Ин сомонаро аз нав пайваст кунед"
 
@@ -709,39 +713,39 @@ msgstr "Интишор ҳамчун"
 msgid "Zinn® site ID"
 msgstr "Идентификатори сайти Zinn®"
 
+#: includes/class-zinn-connector-status.php:248
+msgid "Your Zinn® account is not currently able to publish to this site. Your dashboard says why."
+msgstr "Ҳисоби Zinn®-и шумо айни замон наметавонад дар ин сомона нашр кунад. Сабаби он дар панели идораи шумо нишон дода шудааст."
+
 #. translators: %s: the transport error WordPress reported.
-#: includes/class-zinn-connector-status.php:292
+#: includes/class-zinn-connector-status.php:309
 #, php-format
 msgid "This server could not reach api.zinndigital.com (%s). That is usually a firewall or an outbound-connection rule on your host, not a problem with your Zinn® account — publishing may still be working."
 msgstr "Ин сервер натавонист ба api.zinndigital.com (%s) пайваст шавад. Ин одатан девори оташ ё қоидаи пайвасти содиротӣ дар мизбони шумост, на мушкилот бо ҳисоби Zinn®-и шумо — нашр метавонад то ҳол кор кунад."
 
-#: includes/class-zinn-connector-status.php:305
+#: includes/class-zinn-connector-status.php:322
 msgid "Zinn Digital® answered with an error of its own — that is our end, not yours. Publishing is unaffected while this clears."
 msgstr "Zinn Digital® бо хатои дохилии худ ҷавоб дод — ин мушкил аз ҷониби мост, на аз ҷониби шумо. То ҳал шудани ин масъала, ба интишор таъсире намерасад."
 
-#: includes/class-zinn-connector-status.php:312
-msgid "Your Zinn® account is not currently able to publish to this site. Your dashboard says why."
-msgstr "Ҳисоби Zinn®-и шумо айни замон наметавонад дар ин сомона нашр кунад. Сабаби он дар панели идораи шумо нишон дода шудааст."
-
 #. translators: %d: the HTTP status code returned.
-#: includes/class-zinn-connector-status.php:322
+#: includes/class-zinn-connector-status.php:341
 #, php-format
 msgid "Zinn Digital® answered HTTP %d, which we do not recognise. Send a diagnostics report from the Support tab and we will look — do not change anything here first."
 msgstr "Zinn Digital® бо HTTP %d ҷавоб дод, ки мо онро намешиносем. Аз варақаи «Дастгирӣ» гузориши ташхисиро фиристед ва мо онро дида мебароем — аввал дар ин ҷо чизеро тағйир надиҳед."
 
-#: includes/class-zinn-connector-status.php:341
+#: includes/class-zinn-connector-status.php:362
 msgid "Check again now"
 msgstr "Ҳоло боз санҷед"
 
-#: includes/class-zinn-connector-status.php:370
+#: includes/class-zinn-connector-status.php:391
 msgid "Checked. The connection is live."
 msgstr "Санҷида шуд. Пайвастшавӣ фаъол аст."
 
-#: includes/class-zinn-connector-status.php:411
+#: includes/class-zinn-connector-status.php:432
 msgid "We could not remove the application password, so this site is still connected. Delete “Zinn Digital® (publishing)” on your profile screen and try again — we have changed nothing."
 msgstr "Мо натавонистем гузарвожаи барномаро нест кунем, бинобар ин ин сомона то ҳол пайваст аст. Дар экрани профили худ “Zinn Digital® (publishing)”-ро нест кунед ва дубора кӯшиш кунед — мо чизеро тағйир надодем."
 
-#: includes/class-zinn-connector-status.php:430
+#: includes/class-zinn-connector-status.php:451
 msgid "Disconnected. The application password has been revoked, so Zinn Digital® can no longer publish to this site. Nothing already published was touched."
 msgstr "Пайвастшавӣ қатъ шуд. Ниҳонвожаи барнома бекор карда шуд, бинобар ин Zinn Digital® дигар наметавонад дар ин сомона нашр кунад. Ба чизҳои қаблан нашршуда даст расонида нашудааст."
 

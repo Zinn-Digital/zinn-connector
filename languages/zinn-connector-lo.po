@@ -239,7 +239,7 @@ msgstr "Zinn Digital® ບໍ່ສາມາດເຊື່ອມຕໍ່ເວ
 msgid "Zinn Digital® did not accept that pairing code. Nothing was connected. Generate a fresh code in your dashboard and try again."
 msgstr "Zinn Digital® ບໍ່ຍອມຮັບລະຫັດຈັບຄູ່ນັ້ນ. ບໍ່ມີຫຍັງຖືກເຊື່ອມຕໍ່. ສ້າງລະຫັດໃໝ່ໃນໜ້າປັດຂອງທ່ານ ແລ້ວລອງໃໝ່ອີກຄັ້ງ."
 
-#: includes/class-zinn-connector-claim.php:148
+#: includes/class-zinn-connector-claim.php:152
 msgid "Connected. Zinn Digital® can now publish to this site."
 msgstr "ເຊື່ອມຕໍ່ແລ້ວ. ຕອນນີ້ Zinn Digital® ສາມາດເຜີຍແຜ່ໄປຍັງເວັບໄຊນີ້ໄດ້ແລ້ວ."
 
@@ -344,18 +344,22 @@ msgstr "ລາຍງານຖືກປະຕິເສດ (HTTP %d). ສຳເນ
 msgid "This site’s owner has turned off image uploads for Zinn Digital® in the Zinn® Connector settings."
 msgstr "ເຈົ້າຂອງເວັບໄຊນີ້ໄດ້ປິດການອັບໂຫຼດຮູບພາບສຳລັບ Zinn Digital® ໃນການຕັ້ງຄ່າ Zinn® Connector."
 
-#: includes/class-zinn-connector-guard.php:167
+#: includes/class-zinn-connector-guard.php:169
+msgid "Zinn Digital® can only read this site’s plugins, themes, settings and users. Make changes to them in wp-admin."
+msgstr "Zinn Digital® ສາມາດອ່ານໄດ້ສະເພາະປລັກອິນ, ຮູບແບບ, ການຕັ້ງຄ່າ ແລະ ຜູ້ໃຊ້ຂອງເວັບໄຊນີ້ເທົ່ານັ້ນ. ດຳເນີນການປ່ຽນແປງພວກມັນໃນ wp-admin."
+
+#: includes/class-zinn-connector-guard.php:180
 msgid "This site’s owner has turned off edits to existing articles for Zinn Digital® in the Zinn® Connector settings."
 msgstr "ເຈົ້າຂອງເວັບໄຊນີ້ໄດ້ປິດການແກ້ໄຂບົດຄວາມທີ່ມີຢູ່ແລ້ວສຳລັບ Zinn Digital® ໃນການຕັ້ງຄ່າ Zinn® Connector."
 
 #. translators: %s: the title of the article that was published.
-#: includes/class-zinn-connector-guard.php:215
+#: includes/class-zinn-connector-guard.php:228
 #, php-format
 msgid "New article on your site: %s"
 msgstr "ບົດຄວາມໃໝ່ໃນເວັບໄຊຂອງທ່ານ: %s"
 
 #. translators: 1: article title, 2: link to edit it, 3: its status.
-#: includes/class-zinn-connector-guard.php:220
+#: includes/class-zinn-connector-guard.php:233
 #, php-format
 msgid ""
 "Zinn Digital® has added an article to your site.\n"
@@ -608,7 +612,7 @@ msgid "The site’s default category"
 msgstr "ໝວດໝູ່ເລີ່ມຕົ້ນຂອງເວັບໄຊ"
 
 #: includes/class-zinn-connector-settings.php:339
-#: includes/class-zinn-connector-status.php:353
+#: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "ເຊື່ອມຕໍ່ເວັບໄຊນີ້ອີກຄັ້ງ"
 
@@ -709,39 +713,39 @@ msgstr "ກຳລັງເຜີຍແຜ່ເປັນ"
 msgid "Zinn® site ID"
 msgstr "ID ເວັບໄຊ Zinn®"
 
+#: includes/class-zinn-connector-status.php:248
+msgid "Your Zinn® account is not currently able to publish to this site. Your dashboard says why."
+msgstr "ບັນຊີ Zinn® ຂອງທ່ານໃນຕອນນີ້ບໍ່ສາມາດເຜີຍແຜ່ໄປຍັງເວັບໄຊນີ້ໄດ້. ແຜງໜ້າປັດຂອງທ່ານລະບຸເຫດຜົນໄວ້."
+
 #. translators: %s: the transport error WordPress reported.
-#: includes/class-zinn-connector-status.php:292
+#: includes/class-zinn-connector-status.php:309
 #, php-format
 msgid "This server could not reach api.zinndigital.com (%s). That is usually a firewall or an outbound-connection rule on your host, not a problem with your Zinn® account — publishing may still be working."
 msgstr "ເຊີບເວີນີ້ບໍ່ສາມາດເຂົ້າເຖິງ api.zinndigital.com (%s). ໂດຍປົກກະຕິແລ້ວ ນີ້ແມ່ນໄຟວໍ ຫຼື ກົດການເຊື່ອມຕໍ່ຂາອອກໃນໂຮສຂອງທ່ານ, ບໍ່ແມ່ນບັນຫາກັບບັນຊີ Zinn® ຂອງທ່ານ — ການເຜີຍແຜ່ອາດຈະຍັງໃຊ້ງານໄດ້ຢູ່."
 
-#: includes/class-zinn-connector-status.php:305
+#: includes/class-zinn-connector-status.php:322
 msgid "Zinn Digital® answered with an error of its own — that is our end, not yours. Publishing is unaffected while this clears."
 msgstr "Zinn Digital® ໄດ້ຕອບກັບດ້ວຍຂໍ້ຜິດພາດຂອງຕົນເອງ — ນີ້ແມ່ນມາຈາກຝ່າຍຂອງພວກເຮົາ, ບໍ່ແມ່ນຂອງທ່ານ. ການເຜີຍແຜ່ຈະບໍ່ໄດ້ຮັບຜົນກະທົບໃນຂະນະທີ່ກຳລັງແກ້ໄຂບັນຫານີ້."
 
-#: includes/class-zinn-connector-status.php:312
-msgid "Your Zinn® account is not currently able to publish to this site. Your dashboard says why."
-msgstr "ບັນຊີ Zinn® ຂອງທ່ານໃນຕອນນີ້ບໍ່ສາມາດເຜີຍແຜ່ໄປຍັງເວັບໄຊນີ້ໄດ້. ແຜງໜ້າປັດຂອງທ່ານລະບຸເຫດຜົນໄວ້."
-
 #. translators: %d: the HTTP status code returned.
-#: includes/class-zinn-connector-status.php:322
+#: includes/class-zinn-connector-status.php:341
 #, php-format
 msgid "Zinn Digital® answered HTTP %d, which we do not recognise. Send a diagnostics report from the Support tab and we will look — do not change anything here first."
 msgstr "Zinn Digital® ຕອບກັບ HTTP %d, ເຊິ່ງພວກເຮົາບໍ່ຮູ້ຈັກ. ສົ່ງລາຍງານການວິນິໄສຈາກແຖບການຊ່ວຍເຫຼືອ ແລະ ພວກເຮົາຈະກວດສອບ — ຢ່າປ່ຽນແປງຫຍັງຢູ່ນີ້ກ່ອນ."
 
-#: includes/class-zinn-connector-status.php:341
+#: includes/class-zinn-connector-status.php:362
 msgid "Check again now"
 msgstr "ກວດສອບອີກຄັ້ງຕອນນີ້"
 
-#: includes/class-zinn-connector-status.php:370
+#: includes/class-zinn-connector-status.php:391
 msgid "Checked. The connection is live."
 msgstr "ກວດສອບແລ້ວ. ການເຊື່ອມຕໍ່ເປີດໃຊ້ງານຢູ່."
 
-#: includes/class-zinn-connector-status.php:411
+#: includes/class-zinn-connector-status.php:432
 msgid "We could not remove the application password, so this site is still connected. Delete “Zinn Digital® (publishing)” on your profile screen and try again — we have changed nothing."
 msgstr "ພວກເຮົາບໍ່ສາມາດລຶບລະຫັດຜ່ານແອັບພລິເຄຊັນໄດ້, ດັ່ງນັ້ນເວັບໄຊນີ້ຍັງເຊື່ອມຕໍ່ຢູ່. ລຶບ “Zinn Digital® (publishing)” ໃນໜ້າຈໍໂປຣໄຟລ໌ຂອງທ່ານແລ້ວລອງໃໝ່ອີກຄັ້ງ — ພວກເຮົາບໍ່ໄດ້ປ່ຽນແປງຫຍັງເລີຍ."
 
-#: includes/class-zinn-connector-status.php:430
+#: includes/class-zinn-connector-status.php:451
 msgid "Disconnected. The application password has been revoked, so Zinn Digital® can no longer publish to this site. Nothing already published was touched."
 msgstr "ຕັດການເຊື່ອມຕໍ່ແລ້ວ. ລະຫັດຜ່ານແອັບພລິເຄຊັນຖືກຍົກເລີກແລ້ວ, ດັ່ງນັ້ນ Zinn Digital® ຈຶ່ງບໍ່ສາມາດເຜີຍແຜ່ໄປຍັງເວັບໄຊນີ້ໄດ້ອີກຕໍ່ໄປ. ບໍ່ມີສິ່ງໃດທີ່ຖືກເຜີຍແຜ່ໄປແລ້ວຖືກແຕະຕ້ອງ."
 

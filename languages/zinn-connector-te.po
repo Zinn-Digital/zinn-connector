@@ -240,7 +240,7 @@ msgstr "Zinn Digital® ఈ సైట్‌ను అనుసంధానిం�
 msgid "Zinn Digital® did not accept that pairing code. Nothing was connected. Generate a fresh code in your dashboard and try again."
 msgstr "Zinn Digital® ఆ జతచేసే కోడ్‌ను ఆమోదించలేదు. ఏదీ కనెక్ట్ కాలేదు. మీ డ్యాష్‌బోర్డ్‌లో కొత్త కోడ్‌ను రూపొందించి, మళ్లీ ప్రయత్నించండి."
 
-#: includes/class-zinn-connector-claim.php:148
+#: includes/class-zinn-connector-claim.php:152
 msgid "Connected. Zinn Digital® can now publish to this site."
 msgstr "కనెక్ట్ చేయబడింది. Zinn Digital® ఇప్పుడు ఈ సైట్‌కు ప్రచురించగలదు."
 
@@ -345,18 +345,22 @@ msgstr "నివేదిక తిరస్కరించబడింది (
 msgid "This site’s owner has turned off image uploads for Zinn Digital® in the Zinn® Connector settings."
 msgstr "ఈ సైట్ యజమాని Zinn® Connector సెట్టింగ్‌లలో Zinn Digital® కోసం చిత్రాల అప్‌లోడ్‌లను నిలిపివేశారు."
 
-#: includes/class-zinn-connector-guard.php:167
+#: includes/class-zinn-connector-guard.php:169
+msgid "Zinn Digital® can only read this site’s plugins, themes, settings and users. Make changes to them in wp-admin."
+msgstr "Zinn Digital® ఈ సైట్ యొక్క ప్లగిన్లు, థీమ్‌లు, సెట్టింగ్‌లు మరియు వినియోగదారులను మాత్రమే చదవగలదు. wp-adminలో వాటిలో మార్పులు చేయండి."
+
+#: includes/class-zinn-connector-guard.php:180
 msgid "This site’s owner has turned off edits to existing articles for Zinn Digital® in the Zinn® Connector settings."
 msgstr "ఈ సైట్ యజమాని Zinn® Connector సెట్టింగ్‌లలో Zinn Digital® కోసం ఇప్పటికే ఉన్న కథనాల సవరణలను నిలిపివేశారు."
 
 #. translators: %s: the title of the article that was published.
-#: includes/class-zinn-connector-guard.php:215
+#: includes/class-zinn-connector-guard.php:228
 #, php-format
 msgid "New article on your site: %s"
 msgstr "మీ సైట్‌లో కొత్త వ్యాసం: %s"
 
 #. translators: 1: article title, 2: link to edit it, 3: its status.
-#: includes/class-zinn-connector-guard.php:220
+#: includes/class-zinn-connector-guard.php:233
 #, php-format
 msgid ""
 "Zinn Digital® has added an article to your site.\n"
@@ -609,7 +613,7 @@ msgid "The site’s default category"
 msgstr "సైట్ యొక్క డిఫాల్ట్ వర్గం"
 
 #: includes/class-zinn-connector-settings.php:339
-#: includes/class-zinn-connector-status.php:353
+#: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "ఈ సైట్‌ను మళ్లీ కనెక్ట్ చేయండి"
 
@@ -710,39 +714,39 @@ msgstr "గా ప్రచురిస్తోంది"
 msgid "Zinn® site ID"
 msgstr "Zinn® సైట్ ID"
 
+#: includes/class-zinn-connector-status.php:248
+msgid "Your Zinn® account is not currently able to publish to this site. Your dashboard says why."
+msgstr "మీ Zinn® ఖాతా ప్రస్తుతం ఈ సైట్‌లో ప్రచురించలేకపోతోంది. మీ డ్యాష్‌బోర్డ్ అందుకు గల కారణాన్ని తెలియజేస్తుంది."
+
 #. translators: %s: the transport error WordPress reported.
-#: includes/class-zinn-connector-status.php:292
+#: includes/class-zinn-connector-status.php:309
 #, php-format
 msgid "This server could not reach api.zinndigital.com (%s). That is usually a firewall or an outbound-connection rule on your host, not a problem with your Zinn® account — publishing may still be working."
 msgstr "ఈ సర్వర్ api.zinndigital.com (%s) ను చేరుకోలేకపోయింది. ఇది సాధారణంగా మీ హోస్ట్‌లోని ఫైర్‌వాల్ లేదా అవుట్‌బౌండ్-కనెక్షన్ నియమం వల్ల జరుగుతుంది, మీ Zinn® ఖాతాలోని సమస్య కాదు — ప్రచురణ ఇప్పటికీ పనిచేస్తూ ఉండవచ్చు."
 
-#: includes/class-zinn-connector-status.php:305
+#: includes/class-zinn-connector-status.php:322
 msgid "Zinn Digital® answered with an error of its own — that is our end, not yours. Publishing is unaffected while this clears."
 msgstr "Zinn Digital® స్వంత లోపంతో ప్రతిస్పందించింది — ఇది మా వైపు సమస్య, మీది కాదు. ఇది పరిష్కరించబడే సమయంలో ప్రచురణ ప్రభావితం కాదు."
 
-#: includes/class-zinn-connector-status.php:312
-msgid "Your Zinn® account is not currently able to publish to this site. Your dashboard says why."
-msgstr "మీ Zinn® ఖాతా ప్రస్తుతం ఈ సైట్‌లో ప్రచురించలేకపోతోంది. మీ డ్యాష్‌బోర్డ్ అందుకు గల కారణాన్ని తెలియజేస్తుంది."
-
 #. translators: %d: the HTTP status code returned.
-#: includes/class-zinn-connector-status.php:322
+#: includes/class-zinn-connector-status.php:341
 #, php-format
 msgid "Zinn Digital® answered HTTP %d, which we do not recognise. Send a diagnostics report from the Support tab and we will look — do not change anything here first."
 msgstr "Zinn Digital® మేము గుర్తించని HTTP %d ప్రతిస్పందనను ఇచ్చింది. మద్దతు ట్యాబ్ నుండి డయాగ్నస్టిక్స్ నివేదికను పంపండి మరియు మేము పరిశీలిస్తాము — ముందుగా ఇక్కడ ఏదీ మార్చవద్దు."
 
-#: includes/class-zinn-connector-status.php:341
+#: includes/class-zinn-connector-status.php:362
 msgid "Check again now"
 msgstr "ఇప్పుడు మళ్ళీ తనిఖీ చేయండి"
 
-#: includes/class-zinn-connector-status.php:370
+#: includes/class-zinn-connector-status.php:391
 msgid "Checked. The connection is live."
 msgstr "తనిఖీ చేయబడింది. కనెక్షన్ సక్రియంగా ఉంది."
 
-#: includes/class-zinn-connector-status.php:411
+#: includes/class-zinn-connector-status.php:432
 msgid "We could not remove the application password, so this site is still connected. Delete “Zinn Digital® (publishing)” on your profile screen and try again — we have changed nothing."
 msgstr "మేము అప్లికేషన్ పాస్‌వర్డ్‌ను తీసివేయలేకపోయాము, కాబట్టి ఈ సైట్ ఇంకా కనెక్ట్ అయి ఉంది. మీ ప్రొఫైల్ స్క్రీన్‌పై “Zinn Digital® (publishing)”ని తొలగించి, మళ్లీ ప్రయత్నించండి — మేము ఏమీ మార్చలేదు."
 
-#: includes/class-zinn-connector-status.php:430
+#: includes/class-zinn-connector-status.php:451
 msgid "Disconnected. The application password has been revoked, so Zinn Digital® can no longer publish to this site. Nothing already published was touched."
 msgstr "కనెక్షన్ తెగిపోయింది. అప్లికేషన్ పాస్‌వర్డ్ రద్దు చేయబడింది, కాబట్టి Zinn Digital® ఇకపై ఈ సైట్‌లో ప్రచురించలేదు. ఇప్పటికే ప్రచురించబడిన దేనినీ మార్చలేదు."
 
