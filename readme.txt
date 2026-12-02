@@ -7,7 +7,7 @@ Tags: auto post, publishing, backup, application passwords, seo
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 1.5.20
+Stable tag: 1.5.21
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -199,6 +199,9 @@ Digital® and it happens **after** the page has been sent to the visitor, so it 
 anybody. With backups off, the plugin never runs on a front-end request.
 
 == Changelog ==
+
+= 1.5.21 =
+* Fixed: the translation template matches the current source.
 
 = 1.5.20 =
 * Security: the connection may now make only the requests Zinn Digital® needs (read plugins, themes, categories, posts, pages and media; publish articles and images). Every other request with its credential is refused, however the address is spelled, and the credential cannot sign in over XML-RPC.
