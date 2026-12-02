@@ -54,6 +54,8 @@ class Zinn_Connector_Guard {
 
 		add_filter( 'rest_pre_insert_post', array( __CLASS__, 'apply_publishing_rules' ), 10, 2 );
 		add_filter( 'rest_pre_dispatch', array( __CLASS__, 'refuse_disallowed' ), 10, 3 );
+		// After core's application-password check (priority 20), which is what sets $is_ours.
+		add_filter( 'authenticate', array( __CLASS__, 'refuse_xmlrpc' ), 21, 1 );
 		add_action( 'rest_after_insert_post', array( __CLASS__, 'after_insert' ), 10, 3 );
 	}
 
@@ -147,10 +149,10 @@ class Zinn_Connector_Guard {
 			return $result;
 		}
 
-		$route  = (string) $request->get_route();
+		$route  = self::normalise_route( (string) $request->get_route() );
 		$method = strtoupper( (string) $request->get_method() );
 
-		if ( 'POST' === $method && 1 === preg_match( '#^/wp/v2/media\b#', $route ) && ! self::setting( 'allow_media', true ) ) {
+		if ( 'POST' === $method && 1 === preg_match( '#^/wp/v2/media$#', $route ) && ! self::setting( 'allow_media', true ) ) {
 			return new WP_Error(
 				'zinn_connector_media_disabled',
 				__( 'This site’s owner has turned off image uploads for Zinn Digital® in the Zinn® Connector settings.', 'zinn-connector' ),
@@ -158,21 +160,18 @@ class Zinn_Connector_Guard {
 			);
 		}
 
-		// Zinn Digital® only READS this site's plugins, themes, settings and users (to show
-		// available updates in the dashboard). Refuse any change to them made with our
-		// credential, whatever the server-side caller intends: a site hosted elsewhere is
-		// administered by its owner in wp-admin, never by us from outside.
-		if ( ! in_array( $method, array( 'GET', 'HEAD', 'OPTIONS' ), true )
-			&& 1 === preg_match( '#^/wp/v2/(plugins|themes|settings|users)\b#', $route ) ) {
-			return new WP_Error(
-				'zinn_connector_read_only',
-				__( 'Zinn Digital® can only read this site’s plugins, themes, settings and users. Make changes to them in wp-admin.', 'zinn-connector' ),
-				array( 'status' => 403 )
-			);
+		// DEFAULT DENY (1.5.20). Our credential may make exactly the requests the engine makes:
+		// read plugins, themes, categories, its own user, posts, pages and media, and write the
+		// articles and images it publishes. Everything else is refused, whatever the spelling:
+		// a deny-list missed `/wp/v2/SETTINGS`, `DELETE /wp/v2/PLUGINS/...` and new application
+		// passwords in 1.5.19, because WordPress matches routes case-insensitively. `/batch/v1`
+		// is not on the list, so a batch is refused whole before any sub-request runs.
+		if ( ! self::is_allowed( $method, $route ) ) {
+			return self::read_only_error();
 		}
 
 		$is_update = in_array( $method, array( 'PUT', 'PATCH', 'POST' ), true )
-			&& 1 === preg_match( '#^/wp/v2/(posts|pages)/\d+#', $route );
+			&& 1 === preg_match( '#^/wp/v2/(posts|pages)/\d+$#', $route );
 
 		if ( $is_update && ! self::setting( 'allow_edit_existing', true ) ) {
 			return new WP_Error(
@@ -183,6 +182,79 @@ class Zinn_Connector_Guard {
 		}
 
 		return $result;
+	}
+
+	/**
+	 * The allow-list: the only requests our credential may make.
+	 *
+	 * @param string $method The HTTP method, upper case.
+	 * @param string $route  A route already passed through normalise_route().
+	 * @return bool
+	 */
+	public static function is_allowed( string $method, string $route ): bool {
+		if ( in_array( $method, array( 'GET', 'HEAD', 'OPTIONS' ), true ) ) {
+			return '/' === $route
+				|| '/wp/v2/users/me' === $route
+				|| 1 === preg_match( '#^/wp/v2/(plugins|themes|categories)$#', $route )
+				|| 1 === preg_match( '#^/wp/v2/(posts|pages|media)(/\d+)?$#', $route );
+		}
+		if ( in_array( $method, array( 'POST', 'PUT', 'PATCH' ), true ) ) {
+			return 1 === preg_match( '#^/wp/v2/(posts|pages|media)(/\d+)?$#', $route );
+		}
+		return false;
+	}
+
+	/**
+	 * A route in the one spelling the allow-list compares against.
+	 *
+	 * WordPress matches routes case-insensitively and tolerates encoded characters, doubled
+	 * and trailing slashes, so `/wp/v2/SETTINGS`, `/wp/v2//settings/` and `/wp/v2/%73ettings`
+	 * all reach the settings endpoint. Decoding repeats until the value stops changing, so a
+	 * double-encoded spelling cannot survive one pass.
+	 *
+	 * @param string $route The route as the request carries it.
+	 * @return string
+	 */
+	public static function normalise_route( string $route ): string {
+		for ( $i = 0; $i < 5; $i++ ) {
+			$decoded = rawurldecode( $route );
+			if ( $decoded === $route ) {
+				break;
+			}
+			$route = $decoded;
+		}
+		$route = strtolower( str_replace( '\\', '/', $route ) );
+		$route = (string) preg_replace( '#/+#', '/', '/' . $route );
+		return '/' === $route ? $route : rtrim( $route, '/' );
+	}
+
+	/**
+	 * The refusal for a write our credential may not make.
+	 *
+	 * @return WP_Error
+	 */
+	private static function read_only_error(): WP_Error {
+		return new WP_Error(
+			'zinn_connector_read_only',
+			__( 'Zinn Digital® can only read this site’s plugins, themes, settings and users. Make changes to them in wp-admin.', 'zinn-connector' ),
+			array( 'status' => 403 )
+		);
+	}
+
+	/**
+	 * Refuse XML-RPC entirely when it authenticates with our credential.
+	 *
+	 * We never use XML-RPC, and its methods (wp.setOptions, wp.newUser, ...) are writes the
+	 * REST guard cannot see, so our application password simply does not log in there.
+	 *
+	 * @param mixed $user The authentication result so far.
+	 * @return mixed
+	 */
+	public static function refuse_xmlrpc( $user ) {
+		if ( self::$is_ours && defined( 'XMLRPC_REQUEST' ) && XMLRPC_REQUEST ) {
+			return self::read_only_error();
+		}
+		return $user;
 	}
 
 	/**
