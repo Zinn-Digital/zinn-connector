@@ -1,0 +1,813 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: zinn-connector\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt_PT\n"
+"Plural-Forms: nplurals=3; plural=(((((((0 == 0)) && ((((n == 0)) == 0))) && (((n % 1000000) == 0))) && ((0 == 0))) || ((((0 >= 0 && 0 <= 5)) == 0))) ? 1 : (((n == 1)) && ((0 == 0))) ? 0 : 2);\n"
+"X-Domain: zinn-connector\n"
+"X-Generator: scripts/wp-i18n-translate.py\n"
+
+#. Plugin Name of the plugin
+#: zinn-connector.php
+msgid "Zinn® Connector"
+msgstr "Zinn® Connector"
+
+#. Plugin URI of the plugin
+#: zinn-connector.php
+msgid "https://zinndigital.com/wordpress-plugins/zinn-connector"
+msgstr "https://zinndigital.com/wordpress-plugins/zinn-connector"
+
+#. Description of the plugin
+#: zinn-connector.php
+msgid "Connects this WordPress site to Zinn Digital® so scheduled articles can be published to it. Paste a pairing code from your Zinn® dashboard and the plugin sets up its own credential — nothing is copied by hand."
+msgstr "Liga este site WordPress ao Zinn Digital® para que os artigos agendados possam ser publicados no mesmo. Cole um código de emparelhamento a partir do seu painel Zinn® e o plugin configura a sua própria credencial — nada é copiado manualmente."
+
+#. Author of the plugin
+#: zinn-connector.php
+msgid "Neil Lock — CEO, Zinn Digital® Ltd"
+msgstr "Neil Lock — CEO, Zinn Digital® Ltd"
+
+#. Author URI of the plugin
+#: zinn-connector.php
+msgid "https://zinndigital.com"
+msgstr "https://zinndigital.com"
+
+#: includes/class-zinn-connector-admin-fields.php:580
+msgid "Stored. Type a new value to replace it."
+msgstr "Armazenado. Digite um novo valor para o substituir."
+
+#: includes/class-zinn-connector-admin-fields.php:640
+msgid "Filter this list…"
+msgstr "Filtrar esta lista…"
+
+#: includes/class-zinn-connector-admin-fields.php:641
+msgid "Filter this list"
+msgstr "Filtrar esta lista"
+
+#: includes/class-zinn-connector-admin-fields.php:657
+msgid "Nothing matches that filter."
+msgstr "Nada corresponde a esse filtro."
+
+#: includes/class-zinn-connector-admin-fields.php:688
+msgid "Add a row"
+msgstr "Adicionar uma linha"
+
+#: includes/class-zinn-connector-admin-fields.php:725
+msgid "Remove this row"
+msgstr "Remover esta linha"
+
+#: includes/class-zinn-connector-admin-fields.php:725
+msgid "Remove"
+msgstr "Remover"
+
+#: includes/class-zinn-connector-admin-ui.php:297
+#: includes/class-zinn-connector-admin-ui.php:298
+#: includes/class-zinn-connector-admin-ui.php:439
+msgid "Zinn Digital®"
+msgstr "Zinn Digital®"
+
+#: includes/class-zinn-connector-admin-ui.php:311
+msgid "Zinn Digital® — overview"
+msgstr "Zinn Digital® — visão geral"
+
+#: includes/class-zinn-connector-admin-ui.php:312
+msgid "Overview"
+msgstr "Visão geral"
+
+#: includes/class-zinn-connector-admin-ui.php:400
+msgid "Copied"
+msgstr "Copiado"
+
+#: includes/class-zinn-connector-admin-ui.php:440
+msgid "Every Zinn® plugin on this site, and whether it is working."
+msgstr "Todos os plugins Zinn® neste site, e se estão a funcionar."
+
+#: includes/class-zinn-connector-admin-ui.php:455
+msgid "No connection is needed for this plugin."
+msgstr "Não é necessária qualquer ligação para este plugin."
+
+#: includes/class-zinn-connector-admin-ui.php:460
+msgid "Open settings"
+msgstr "Abrir definições"
+
+#: includes/class-zinn-connector-admin-ui.php:788
+#: includes/class-zinn-connector-admin-ui.php:1426
+msgid "You do not have permission to change these settings."
+msgstr "Não tem permissão para alterar estas definições."
+
+#: includes/class-zinn-connector-admin-ui.php:817
+msgid "Settings sections"
+msgstr "Secções das definições"
+
+#: includes/class-zinn-connector-admin-ui.php:889
+msgid "Support"
+msgstr "Suporte"
+
+#: includes/class-zinn-connector-admin-ui.php:955
+msgid "Save changes"
+msgstr "Guardar alterações"
+
+#: includes/class-zinn-connector-admin-ui.php:984
+msgid "Tools"
+msgstr "Ferramentas"
+
+#: includes/class-zinn-connector-admin-ui.php:999
+msgid "Export settings"
+msgstr "Exportar definições"
+
+#: includes/class-zinn-connector-admin-ui.php:1002
+msgid "Reset to defaults"
+msgstr "Repor predefinições"
+
+#: includes/class-zinn-connector-admin-ui.php:1003
+msgid "This puts every setting on this plugin back to its default. Continue?"
+msgstr "Isto repõe todas as definições deste plugin para as predefinições. Continuar?"
+
+#: includes/class-zinn-connector-admin-ui.php:1010
+msgid "Diagnostics for support"
+msgstr "Diagnósticos para suporte"
+
+#: includes/class-zinn-connector-admin-ui.php:1019
+msgid "Import a settings file"
+msgstr "Importar um ficheiro de definições"
+
+#: includes/class-zinn-connector-admin-ui.php:1021
+msgid "Import"
+msgstr "Importar"
+
+#: includes/class-zinn-connector-admin-ui.php:1023
+msgid "Exported files never contain passwords, tokens or API keys — you will need to enter those again on the new site."
+msgstr "Os ficheiros exportados nunca contêm palavras-passe, códigos de autenticação ou chaves de API — terá de os introduzir novamente no novo site."
+
+#: includes/class-zinn-connector-admin-ui.php:1076
+msgid "Settings saved."
+msgstr "Definições guardadas."
+
+#: includes/class-zinn-connector-admin-ui.php:1238
+msgid "Every setting on this plugin is back to its default."
+msgstr "Todas as definições deste plugin voltaram aos valores predefinidos."
+
+#: includes/class-zinn-connector-admin-ui.php:1281
+msgid "Done."
+msgstr "Concluído."
+
+#: includes/class-zinn-connector-admin-ui.php:1285
+msgid "That action is not available."
+msgstr "Essa ação não está disponível."
+
+#: includes/class-zinn-connector-admin-ui.php:1352
+msgid "That file could not be read. Choose a settings file exported from a Zinn® plugin."
+msgstr "Não foi possível ler esse ficheiro. Escolha um ficheiro de definições exportado de um plugin da Zinn®."
+
+#: includes/class-zinn-connector-admin-ui.php:1360
+msgid "That file is too large to be a settings export."
+msgstr "Esse ficheiro é demasiado grande para ser uma exportação de definições."
+
+#: includes/class-zinn-connector-admin-ui.php:1373
+msgid "That file is not a Zinn® settings export."
+msgstr "Esse ficheiro não é uma exportação de definições do Zinn®."
+
+#. translators: %s: the plugin slug the file was exported from.
+#: includes/class-zinn-connector-admin-ui.php:1381
+#, php-format
+msgid "That file was exported from a different plugin (%s), so importing it here would store settings this plugin does not understand."
+msgstr "Esse ficheiro foi exportado a partir de um plugin diferente (%s), pelo que importá-lo aqui guardaria definições que este plugin não reconhece."
+
+#. translators: %d: how many settings were imported.
+#: includes/class-zinn-connector-admin-ui.php:1411
+#, php-format
+msgid "%d setting imported. Passwords and API keys are never in an export, so enter those again."
+msgid_plural "%d settings imported. Passwords and API keys are never in an export, so enter those again."
+msgstr[0] "%d definição importada. As palavras-passe e as chaves de API nunca são incluídas numa exportação, pelo que deve introduzi-las novamente."
+msgstr[1] "%d definições importadas. As palavras-passe e as chaves de API nunca são incluídas numa exportação, pelo que deve inseri-las novamente."
+msgstr[2] "%d definições importadas. As palavras-passe e as chaves de API nunca são incluídas numa exportação, pelo que deve inseri-las novamente."
+
+#. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
+#: includes/class-zinn-connector-backup.php:213
+#, php-format
+msgid "The archive would be %1$d MB, over the %2$d MB limit set on this site. Raise the limit, or exclude some folders, on the Zinn Digital® → Connector → Backups screen."
+msgstr "O arquivo teria %1$d MB, acima do limite de %2$d MB definido neste site. Aumente o limite, ou exclua algumas pastas, no ecrã Zinn Digital® → Conector → Cópias de segurança."
+
+#: includes/class-zinn-connector-backup.php:291
+msgid "This site's PHP cannot create archives, so a backup could not be made."
+msgstr "O PHP deste site não consegue criar arquivos, pelo que não foi possível criar uma cópia de segurança."
+
+#: includes/class-zinn-connector-backup.php:304
+msgid "Could not create a temporary file."
+msgstr "Não foi possível criar um ficheiro temporário."
+
+#: includes/class-zinn-connector-backup.php:345
+#: includes/class-zinn-connector-backup.php:394
+#: includes/class-zinn-connector-backup.php:399
+#: includes/class-zinn-connector-backup.php:405
+#: includes/class-zinn-connector-backup.php:416
+#: includes/class-zinn-connector-backup.php:424
+msgid "This site's files could not be archived."
+msgstr "Não foi possível arquivar os ficheiros deste site."
+
+#: includes/class-zinn-connector-backup.php:384
+msgid "This site's PHP cannot compress archives, so a backup could not be made."
+msgstr "O PHP deste site não consegue comprimir ficheiros, pelo que não foi possível criar uma cópia de segurança."
+
+#. translators: 1: space required, 2: space available.
+#: includes/class-zinn-connector-backup.php:476
+#, php-format
+msgid "A backup of this site needs about %1$s of temporary space and only %2$s is free, so it was not attempted."
+msgstr "Uma cópia de segurança deste site necessita de cerca de %1$s de espaço temporário e apenas %2$s estão livres, pelo que não foi efetuada qualquer tentativa."
+
+#: includes/class-zinn-connector-claim.php:50
+msgid "This WordPress user cannot publish posts, so a connection made now could not publish either. Sign in as a user who can, and try again."
+msgstr "Este utilizador do WordPress não pode publicar artigos, pelo que uma ligação estabelecida agora também não o poderá fazer. Inicie sessão como um utilizador com essas permissões e tente novamente."
+
+#: includes/class-zinn-connector-claim.php:57
+msgid "Application passwords are turned off on this site, so we cannot create a credential. Ask your host to enable them, or connect the site with a password you create yourself in your Zinn Digital® dashboard."
+msgstr "As palavras-passe de aplicações estão desativadas neste site, pelo que não podemos criar uma credencial. Peça ao seu alojamento para as ativar ou associe o site com uma palavra-passe que criar no seu painel da Zinn Digital®."
+
+#: includes/class-zinn-connector-claim.php:69
+msgid "WordPress would not create a credential for this site. Nothing has been sent anywhere."
+msgstr "O WordPress não criaria uma credencial para este site. Nada foi enviado para lado nenhum."
+
+#: includes/class-zinn-connector-claim.php:100
+msgid "We could not reach Zinn Digital® from this site. Nothing was connected, and the credential we made has been removed. Check the site can make outgoing requests, and try again."
+msgstr "Não foi possível contactar a Zinn Digital® a partir deste site. Nada foi associado e a credencial criada foi removida. Verifique se o site consegue efetuar pedidos de saída e tente novamente."
+
+#: includes/class-zinn-connector-claim.php:119
+msgid "Zinn Digital® could not finish connecting this site. The problem is on our side, not with your pairing code — nothing was connected, and the credential we made has been removed. The same pairing code still works: try again in a few minutes."
+msgstr "O Zinn Digital® não conseguiu concluir a ligação deste site. O problema é do nosso lado, não do seu código de emparelhamento — nada foi ligado e a credencial criada foi removida. O mesmo código de emparelhamento ainda funciona: tente novamente dentro de alguns minutos."
+
+#: includes/class-zinn-connector-claim.php:128
+msgid "Zinn Digital® did not accept that pairing code. Nothing was connected. Generate a fresh code in your dashboard and try again."
+msgstr "O Zinn Digital® não aceitou esse código de emparelhamento. Nada foi associado. Gere um novo código no seu painel de controlo e tente novamente."
+
+#: includes/class-zinn-connector-claim.php:152
+msgid "Connected. Zinn Digital® can now publish to this site."
+msgstr "Ligado. A Zinn Digital® pode agora publicar neste site."
+
+#: includes/class-zinn-connector-connection.php:58
+#: includes/class-zinn-connector-status.php:201
+msgid "Connected"
+msgstr "Ligado"
+
+#: includes/class-zinn-connector-connection.php:60
+msgid "Connecting…"
+msgstr "A ligar…"
+
+#: includes/class-zinn-connector-connection.php:62
+msgid "Connected, but something needs attention"
+msgstr "Ligado, mas algo requer atenção"
+
+#: includes/class-zinn-connector-connection.php:64
+msgid "Not connected"
+msgstr "Não ligado"
+
+#: includes/class-zinn-connector-connection.php:66
+msgid "Running on your own account"
+msgstr "A ser executado na sua própria conta"
+
+#: includes/class-zinn-connector-connection.php:68
+msgid "We could not check this"
+msgstr "Não foi possível verificar isto"
+
+#: includes/class-zinn-connector-connection.php:93
+msgid "This plugin did not say why. Send a diagnostics report and we will look."
+msgstr "Este plugin não indicou o motivo. Envie um relatório de diagnóstico e nós iremos analisar."
+
+#: includes/class-zinn-connector-connection.php:161
+msgid "Connection status"
+msgstr "Estado da ligação"
+
+#. translators: %s: a human-readable interval such as "5 minutes".
+#: includes/class-zinn-connector-connection.php:189
+#, php-format
+msgid "Last checked %s ago."
+msgstr "Última verificação há %s."
+
+#: includes/class-zinn-connector-connection.php:251
+msgid "(opens in a new tab)"
+msgstr "(abre num novo separador)"
+
+#: includes/class-zinn-connector-diagnostics.php:199
+msgid "Send this to Zinn® support"
+msgstr "Envie isto para o suporte da Zinn®"
+
+#: includes/class-zinn-connector-diagnostics.php:201
+msgid "This is exactly what will be sent — nothing else, and nothing hidden. Your passwords, tokens and API keys are not in it."
+msgstr "Isto é exatamente o que será enviado — nada mais, nem nada oculto. As suas palavras-passe, tokens e chaves de API não estão incluídos."
+
+#: includes/class-zinn-connector-diagnostics.php:204
+msgid "The diagnostics report that will be sent"
+msgstr "O relatório de diagnóstico que será enviado"
+
+#: includes/class-zinn-connector-diagnostics.php:207
+msgid "Copy to clipboard"
+msgstr "Copiar para a área de transferência"
+
+#: includes/class-zinn-connector-diagnostics.php:214
+msgid "Send this report to Zinn® support"
+msgstr "Enviar este relatório para o suporte da Zinn®"
+
+#: includes/class-zinn-connector-diagnostics.php:216
+msgid "We open a support ticket for you and reply by email. If you would rather not send it, copy it above and paste it into a ticket yourself."
+msgstr "Abrimos um pedido de suporte para si e respondemos por email. Se preferir não o enviar, copie-o acima e cole-o diretamente num pedido de suporte."
+
+#. translators: %s: the transport error reported by WordPress.
+#: includes/class-zinn-connector-diagnostics.php:270
+#, php-format
+msgid "We could not reach Zinn Digital® from this server (%s). Copy the report above and open a ticket instead — nothing about your settings is wrong."
+msgstr "Não foi possível estabelecer ligação à Zinn Digital® a partir deste servidor (%s). Em alternativa, copie o relatório acima e abra um ticket — não há nada de errado com as suas definições."
+
+#: includes/class-zinn-connector-diagnostics.php:284
+msgid "Sent. Zinn® support has your report and will reply by email."
+msgstr "Enviado. O suporte da Zinn® recebeu o seu relatório e responderá por e-mail."
+
+#. translators: %s: the support reference for the report just sent.
+#: includes/class-zinn-connector-diagnostics.php:287
+#, php-format
+msgid "Sent. Zinn® support has your report — reference %s — and will reply by email."
+msgstr "Enviado. O suporte da Zinn® recebeu o seu relatório — referência %s — e responderá por email."
+
+#: includes/class-zinn-connector-diagnostics.php:296
+msgid "You have sent several reports in a short time. Wait a few minutes and try again — the earlier ones did arrive."
+msgstr "Enviou vários relatórios num curto espaço de tempo. Aguarde alguns minutos e tente novamente — os anteriores foram recebidos."
+
+#: includes/class-zinn-connector-diagnostics.php:303
+msgid "Zinn Digital® could not accept the report just now — that is our end, not yours. Try again shortly, or copy the report above into a ticket."
+msgstr "O Zinn Digital® não conseguiu aceitar o relatório neste momento — o problema é do nosso lado, não do seu. Tente novamente em breve ou copie o relatório acima para um pedido de suporte."
+
+#. translators: %d: the HTTP status code the server returned.
+#: includes/class-zinn-connector-diagnostics.php:311
+#, php-format
+msgid "The report was refused (HTTP %d). Copy it above and open a ticket, quoting that number."
+msgstr "O relatório foi recusado (HTTP %d). Copie-o acima e abra um pedido de suporte, indicando esse número."
+
+#: includes/class-zinn-connector-guard.php:158
+msgid "This site’s owner has turned off image uploads for Zinn Digital® in the Zinn® Connector settings."
+msgstr "O proprietário deste site desativou o carregamento de imagens para o Zinn Digital® nas definições do Zinn® Connector."
+
+#: includes/class-zinn-connector-guard.php:179
+msgid "This site’s owner has turned off edits to existing articles for Zinn Digital® in the Zinn® Connector settings."
+msgstr "O proprietário deste site desativou a edição de artigos existentes para o Zinn Digital® nas definições do Zinn® Connector."
+
+#: includes/class-zinn-connector-guard.php:239
+msgid "Zinn Digital® can only read this site’s plugins, themes, settings and users. Make changes to them in wp-admin."
+msgstr "O Zinn Digital® apenas pode ler os plugins, temas, definições e utilizadores deste site. Faça alterações aos mesmos no wp-admin."
+
+#. translators: %s: the title of the article that was published.
+#: includes/class-zinn-connector-guard.php:300
+#, php-format
+msgid "New article on your site: %s"
+msgstr "Novo artigo no seu site: %s"
+
+#. translators: 1: article title, 2: link to edit it, 3: its status.
+#: includes/class-zinn-connector-guard.php:305
+#, php-format
+msgid ""
+"Zinn Digital® has added an article to your site.\n"
+"\n"
+"Title: %1$s\n"
+"Edit it: %2$s\n"
+"Status: %3$s\n"
+"\n"
+"Turn these emails off on the Zinn Digital® → Connector → Publishing screen."
+msgstr ""
+"O Zinn Digital® adicionou um artigo ao seu site.\n"
+"\n"
+"Título: %1$s\n"
+"Editar: %2$s\n"
+"Estado: %3$s\n"
+"\n"
+"Desative estes e-mails no ecrã Zinn Digital® → Conector → Publicação."
+
+#. translators: %s: the Zinn Digital trade mark, which is not translated.
+#: includes/class-zinn-connector-promo.php:363
+#: includes/class-zinn-connector-promo.php:421
+#, php-format
+msgid "%s — guides and services"
+msgstr "%s — guias e serviços"
+
+#: includes/class-zinn-connector-promo.php:378
+msgid "User guides"
+msgstr "Guias de utilizador"
+
+#. translators: %s: this plugin's name, e.g. "Zinn® Cache".
+#: includes/class-zinn-connector-promo.php:428
+#, php-format
+msgid "Read the %s user guide"
+msgstr "Leia o guia do utilizador de %s"
+
+#: includes/class-zinn-connector-promo.php:436
+msgid "Hide this"
+msgstr "Ocultar isto"
+
+#: includes/class-zinn-connector-promo.php:550
+msgid "Zinn® Pro Membership: every Pro plugin, one licence"
+msgstr "Adesão Zinn® Pro: todos os plugins Pro, uma licença"
+
+#. translators: %s: the lowest yearly price with its currency sign, e.g. "$149".
+#: includes/class-zinn-connector-promo.php:553
+#, php-format
+msgid "The Pro versions of Page Builder Sandwich, Tranzly, Zinn® SEO, Zinn® Cache and Zinn® Backups, and every Pro plugin we release next, from %s a year. A second membership adds Zinn® Chat Pro."
+msgstr "As versões Pro do Page Builder Sandwich, Tranzly, Zinn® SEO, Zinn® Cache e Zinn® Backups, e todos os plugins Pro que lançarmos a seguir, a partir de %s por ano. Uma segunda adesão adiciona o Zinn® Chat Pro."
+
+#: includes/class-zinn-connector-promo.php:562
+msgid "Zinn® hosting for WordPress"
+msgstr "Alojamento Zinn® para WordPress"
+
+#: includes/class-zinn-connector-promo.php:563
+msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
+msgstr "LiteSpeed, cópias de segurança diárias, migração gratuita e um painel de controlo concebido para quem gere mais do que um site."
+
+#: includes/class-zinn-connector-promo.php:569
+msgid "The Zinn® marketplace"
+msgstr "O marketplace da Zinn®"
+
+#: includes/class-zinn-connector-promo.php:570
+msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
+msgstr "Compre e venda sites estabelecidos, domínios e colocações de hiperligações, com o dinheiro guardado em segurança até que ambas as partes estejam satisfeitas."
+
+#: includes/class-zinn-connector-promo.php:617
+msgid "Zinn Hub® — hire people who do this for a living"
+msgstr "Zinn Hub® — contrate pessoas que fazem disto profissão"
+
+#: includes/class-zinn-connector-promo.php:618
+msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
+msgstr "O nosso marketplace global de freelancers: explore mais de 10 000 serviços prontos a utilizar de redatores, designers, programadores e especialistas em SEO, ou publique um projeto e receba propostas."
+
+#: includes/class-zinn-connector-settings.php:44
+msgid "Connector"
+msgstr "Conector"
+
+#: includes/class-zinn-connector-settings.php:61
+#: includes/class-zinn-connector-settings.php:81
+msgid "Connection"
+msgstr "Ligação"
+
+#: includes/class-zinn-connector-settings.php:65
+msgid "Publishing"
+msgstr "A publicar"
+
+#: includes/class-zinn-connector-settings.php:69
+#: includes/class-zinn-connector-settings.php:196
+msgid "Backups"
+msgstr "Cópias de segurança"
+
+#: includes/class-zinn-connector-settings.php:73
+msgid "Advanced"
+msgstr "Avançado"
+
+#: includes/class-zinn-connector-settings.php:89
+msgid "Check the connection now"
+msgstr "Verificar a ligação agora"
+
+#: includes/class-zinn-connector-settings.php:94
+msgid "Disconnect this site"
+msgstr "Desligar este site"
+
+#: includes/class-zinn-connector-settings.php:96
+msgid "This revokes the credential Zinn Digital® uses, so we can no longer publish to this site. Anything already published stays. Continue?"
+msgstr "Isto revoga a credencial que a Zinn Digital® utiliza, pelo que já não poderemos publicar neste site. Tudo o que já foi publicado permanecerá. Continuar?"
+
+#: includes/class-zinn-connector-settings.php:123
+msgid "What we may do on this site"
+msgstr "O que podemos fazer neste site"
+
+#: includes/class-zinn-connector-settings.php:124
+msgid "The credential we hold is an ordinary WordPress application password, so WordPress itself decides what is possible. These narrow it further, on your side."
+msgstr "A credencial que guardamos é uma senha de aplicação normal do WordPress, pelo que o próprio WordPress decide o que é possível. Estas opções restringem-no ainda mais, do seu lado."
+
+#: includes/class-zinn-connector-settings.php:129
+msgid "Publish articles as"
+msgstr "Publicar artigos como"
+
+#: includes/class-zinn-connector-settings.php:130
+msgid "Choose “a draft” if you would rather read everything before it goes live."
+msgstr "Escolha «um rascunho» se preferir ler tudo antes de ser publicado."
+
+#: includes/class-zinn-connector-settings.php:132
+msgid "Published straight away"
+msgstr "Publicado imediatamente"
+
+#: includes/class-zinn-connector-settings.php:133
+msgid "A draft, for me to review"
+msgstr "Um rascunho, para eu rever"
+
+#: includes/class-zinn-connector-settings.php:134
+msgid "Pending review"
+msgstr "Pendente de revisão"
+
+#: includes/class-zinn-connector-settings.php:135
+msgid "Scheduled, using the date we send"
+msgstr "Agendado, utilizando a data de envio"
+
+#: includes/class-zinn-connector-settings.php:142
+msgid "Show the author as"
+msgstr "Mostrar o autor como"
+
+#: includes/class-zinn-connector-settings.php:143
+msgid "Which of your users appears as the author. This does not change who we sign in as."
+msgstr "Qual dos seus utilizadores aparece como autor. Isto não altera com quem iniciamos sessão."
+
+#: includes/class-zinn-connector-settings.php:150
+msgid "Put articles in"
+msgstr "Colocar artigos em"
+
+#: includes/class-zinn-connector-settings.php:157
+msgid "Allow images"
+msgstr "Permitir imagens"
+
+#: includes/class-zinn-connector-settings.php:158
+msgid "Let Zinn Digital® upload images into this site’s media library"
+msgstr "Permita que o Zinn Digital® carregue imagens para a biblioteca de multimédia deste site"
+
+#: includes/class-zinn-connector-settings.php:159
+msgid "Turn this off and articles arrive without their images. Nothing already uploaded is removed."
+msgstr "Desative isto e os artigos chegarão sem as respetivas imagens. Nada do que já foi carregado é removido."
+
+#: includes/class-zinn-connector-settings.php:165
+msgid "Allow edits"
+msgstr "Permitir edições"
+
+#: includes/class-zinn-connector-settings.php:166
+msgid "Let Zinn Digital® update an article it published before"
+msgstr "Permita que a Zinn Digital® atualize um artigo que publicou anteriormente"
+
+#: includes/class-zinn-connector-settings.php:167
+msgid "Used for corrections and re-optimisation. It never touches anything you wrote yourself."
+msgstr "Utilizado para correções e reotimização. Nunca altera nada do que escreveu."
+
+#: includes/class-zinn-connector-settings.php:173
+msgid "Tell me when something is published"
+msgstr "Avisar-me quando algo for publicado"
+
+#: includes/class-zinn-connector-settings.php:174
+msgid "Leave blank for no email. One message per article, from your own site."
+msgstr "Deixe em branco para não receber e-mails. Uma mensagem por artigo, a partir do seu próprio site."
+
+#: includes/class-zinn-connector-settings.php:190
+msgid "Off-site backups"
+msgstr "Cópias de segurança externas"
+
+#: includes/class-zinn-connector-settings.php:191
+msgid "This site sends its own backup straight to Zinn® storage. Nothing passes through our servers on the way."
+msgstr "Este site envia a sua própria cópia de segurança diretamente para o armazenamento do Zinn®. Nada passa pelos nossos servidores pelo caminho."
+
+#: includes/class-zinn-connector-settings.php:197
+msgid "Back this site up to Zinn Digital®"
+msgstr "Faça uma cópia de segurança deste site para o Zinn Digital®"
+
+#: includes/class-zinn-connector-settings.php:204
+msgid "Backup token"
+msgstr "Token de cópia de segurança"
+
+#: includes/class-zinn-connector-settings.php:205
+msgid "Paste the token shown on this site’s Backups tab in your Zinn Digital® dashboard when you chose the plugin connection. It is shown there only once; saving the connection again issues a new one."
+msgstr "Cole o token apresentado no separador Cópias de segurança deste site no seu painel da Zinn Digital® quando escolheu a ligação do plugin. Este é apresentado aí apenas uma vez; guardar a ligação novamente emite um novo."
+
+#: includes/class-zinn-connector-settings.php:213
+msgid "Leave these out"
+msgstr "Excluir estes"
+
+#: includes/class-zinn-connector-settings.php:214
+msgid "One path per line, relative to wp-content — for example <code>cache</code> or <code>uploads/backups</code>. Caches and other backup plugins’ folders are the usual candidates."
+msgstr "Um caminho por linha, relativo a wp-content — por exemplo <code>cache</code> ou <code>uploads/backups</code>. As pastas de cache e de outros plugins de cópias de segurança são os candidatos habituais."
+
+#: includes/class-zinn-connector-settings.php:222
+msgid "Stop if the archive would exceed"
+msgstr "Parar se o arquivo exceder"
+
+#: includes/class-zinn-connector-settings.php:223
+msgid "Megabytes. A shared host will usually kill a very large archive part-way; a bound turns that into a message instead of a silent failure."
+msgstr "Megabytes. Um alojamento partilhado normalmente interrompe um arquivo muito grande a meio do processo; um limite transforma isso numa mensagem em vez de uma falha silenciosa."
+
+#: includes/class-zinn-connector-settings.php:243
+msgid "Detailed logging"
+msgstr "Registo detalhado"
+
+#: includes/class-zinn-connector-settings.php:244
+msgid "Record what this plugin does, for support"
+msgstr "Registar o que este plugin faz, para efeitos de suporte"
+
+#: includes/class-zinn-connector-settings.php:245
+msgid "Kept on this site, capped at the last 50 entries, and included in a diagnostics report. Turn it on before reproducing a problem."
+msgstr "Mantido neste site, limitado às últimas 50 entradas e incluído num relatório de diagnóstico. Ative-o antes de reproduzir um problema."
+
+#: includes/class-zinn-connector-settings.php:251
+msgid "On uninstall"
+msgstr "Ao desinstalar"
+
+#: includes/class-zinn-connector-settings.php:252
+msgid "Delete this plugin’s settings when it is uninstalled"
+msgstr "Eliminar as definições deste plugin quando for desinstalado"
+
+#: includes/class-zinn-connector-settings.php:253
+msgid "Uninstalling never revokes the application password — that is deliberate, so uninstalling to try something else does not break your publishing. Use Disconnect above if you want the credential gone."
+msgstr "A desinstalação nunca revoga a palavra-passe da aplicação — isto é intencional, para que desinstalar para experimentar outra coisa não interrompa a sua publicação. Utilize Desassociar acima se quiser remover a credencial."
+
+#: includes/class-zinn-connector-settings.php:269
+msgid "The user we sign in as"
+msgstr "O utilizador com o qual iniciamos sessão"
+
+#: includes/class-zinn-connector-settings.php:290
+msgid "The site’s default category"
+msgstr "A categoria predefinida do site"
+
+#: includes/class-zinn-connector-settings.php:339
+#: includes/class-zinn-connector-status.php:374
+msgid "Connect this site again"
+msgstr "Volte a ligar este site"
+
+#: includes/class-zinn-connector-settings.php:339
+#: includes/class-zinn-connector-settings.php:373
+msgid "Connect this site"
+msgstr "Ligar este site"
+
+#: includes/class-zinn-connector-settings.php:341
+msgid "Open your Zinn Digital® dashboard, go to Content → Other sites, and press “Get a pairing code”. Paste it below."
+msgstr "Abra o seu painel da Zinn Digital®, aceda a Conteúdo → Outros sites e prima “Obter um código de emparelhamento”. Cole-o abaixo."
+
+#: includes/class-zinn-connector-settings.php:345
+msgid "Connecting again creates a fresh credential and leaves the old one in place — use Disconnect first if you want the old one gone."
+msgstr "Ligar novamente cria uma nova credencial e mantém a antiga — use Desligar primeiro se pretender remover a antiga."
+
+#: includes/class-zinn-connector-settings.php:355
+msgid "Pairing code"
+msgstr "Código de emparelhamento"
+
+#: includes/class-zinn-connector-settings.php:368
+msgid "It expires thirty minutes after you generate it, and can only be used once."
+msgstr "Expira trinta minutos após ser gerado e só pode ser utilizado uma vez."
+
+#: includes/class-zinn-connector-settings.php:388
+msgid "You are not allowed to connect this site."
+msgstr "Não tem permissão para associar este site."
+
+#: includes/class-zinn-connector-status.php:61
+msgid "This site is not connected to Zinn Digital®."
+msgstr "Este site não está ligado ao Zinn Digital®."
+
+#: includes/class-zinn-connector-status.php:62
+msgid "Nothing is wrong — it has simply not been paired yet. Get a pairing code from your Zinn® dashboard and paste it into this plugin’s settings."
+msgstr "Não há nenhum problema — simplesmente ainda não foi emparelhado. Obtenha um código de emparelhamento no seu painel da Zinn® e cole-o nas definições deste plugin."
+
+#: includes/class-zinn-connector-status.php:64
+#: includes/class-zinn-connector-status.php:157
+msgid "Open my Zinn® dashboard"
+msgstr "Abrir o meu painel Zinn®"
+
+#: includes/class-zinn-connector-status.php:80
+#: includes/class-zinn-connector-status.php:98
+msgid "The connection is broken."
+msgstr "A ligação foi interrompida."
+
+#. translators: %s: the WordPress username the credential belonged to.
+#: includes/class-zinn-connector-status.php:83
+#, php-format
+msgid "The WordPress user the credential belonged to (%s) no longer exists on this site, so nothing we send can be published. Connect again as a user who can publish."
+msgstr "O utilizador do WordPress a quem pertencia a credencial (%s) já não existe neste site, pelo que nada do que enviarmos pode ser publicado. Ligue-se novamente como um utilizador que possa publicar."
+
+#: includes/class-zinn-connector-status.php:99
+msgid "The “Zinn Digital® (publishing)” application password has been deleted from this site, so we can no longer sign in. Connect again to create a new one — nothing else was lost."
+msgstr "A palavra-passe da aplicação «Zinn Digital® (publicação)» foi eliminada deste site, pelo que já não conseguimos iniciar sessão. Ligue novamente para criar uma nova — nada mais foi perdido."
+
+#: includes/class-zinn-connector-status.php:103
+msgid "See this site’s application passwords"
+msgstr "Ver as palavras-passe de aplicação deste site"
+
+#: includes/class-zinn-connector-status.php:118
+msgid "Connected, but publishing would fail."
+msgstr "Ligado, mas a publicação falharia."
+
+#. translators: %s: the WordPress username the credential belongs to.
+#: includes/class-zinn-connector-status.php:121
+#, php-format
+msgid "The credential belongs to %s, and that user can no longer publish posts. Sign-in still works, so nothing looks wrong until an article is due. Give that user the ability to publish, or connect again as somebody who can."
+msgstr "A credencial pertence a %s, e esse utilizador já não pode publicar artigos. O início de sessão continua a funcionar, pelo que nada parece errado até chegar o momento de publicar um artigo. Conceda a esse utilizador a capacidade de publicar ou volte a ligar-se com um utilizador que a tenha."
+
+#: includes/class-zinn-connector-status.php:126
+msgid "Edit that user"
+msgstr "Editar esse utilizador"
+
+#: includes/class-zinn-connector-status.php:142
+msgid "Connected here — we could not reach Zinn Digital® to confirm."
+msgstr "Ligado aqui — não foi possível contactar a Zinn Digital® para confirmar."
+
+#: includes/class-zinn-connector-status.php:153
+msgid "Connected, but your Zinn® account needs attention."
+msgstr "Ligado, mas a sua conta Zinn® necessita de atenção."
+
+#: includes/class-zinn-connector-status.php:169
+msgid "Connected to Zinn Digital®."
+msgstr "Ligado ao Zinn Digital®."
+
+#. translators: %s: the Zinn Digital organisation this site belongs to.
+#: includes/class-zinn-connector-status.php:172
+#, php-format
+msgid "Connected to Zinn Digital® as %s."
+msgstr "Ligado à Zinn Digital® como %s."
+
+#: includes/class-zinn-connector-status.php:197
+msgid "Publishing as"
+msgstr "A publicar como"
+
+#: includes/class-zinn-connector-status.php:209
+msgid "Zinn® site ID"
+msgstr "ID do site Zinn®"
+
+#: includes/class-zinn-connector-status.php:248
+msgid "Your Zinn® account is not currently able to publish to this site. Your dashboard says why."
+msgstr "A sua conta Zinn® não pode publicar atualmente neste site. O seu painel de controlo indica o motivo."
+
+#. translators: %s: the transport error WordPress reported.
+#: includes/class-zinn-connector-status.php:309
+#, php-format
+msgid "This server could not reach api.zinndigital.com (%s). That is usually a firewall or an outbound-connection rule on your host, not a problem with your Zinn® account — publishing may still be working."
+msgstr "Este servidor não conseguiu alcançar api.zinndigital.com (%s). Isso deve-se normalmente a uma firewall ou a uma regra de ligações de saída no seu alojamento, e não a um problema com a sua conta Zinn® — a publicação poderá ainda estar a funcionar."
+
+#: includes/class-zinn-connector-status.php:322
+msgid "Zinn Digital® answered with an error of its own — that is our end, not yours. Publishing is unaffected while this clears."
+msgstr "O Zinn Digital® respondeu com um erro próprio — a responsabilidade é nossa, não sua. A publicação não é afetada enquanto a situação se resolve."
+
+#. translators: %d: the HTTP status code returned.
+#: includes/class-zinn-connector-status.php:341
+#, php-format
+msgid "Zinn Digital® answered HTTP %d, which we do not recognise. Send a diagnostics report from the Support tab and we will look — do not change anything here first."
+msgstr "A Zinn Digital® respondeu com HTTP %d, que não reconhecemos. Envie um relatório de diagnóstico a partir do separador Suporte e nós iremos analisar — não altere nada aqui antes disso."
+
+#: includes/class-zinn-connector-status.php:362
+msgid "Check again now"
+msgstr "Verificar novamente agora"
+
+#: includes/class-zinn-connector-status.php:391
+msgid "Checked. The connection is live."
+msgstr "Verificado. A ligação está ativa."
+
+#: includes/class-zinn-connector-status.php:432
+msgid "We could not remove the application password, so this site is still connected. Delete “Zinn Digital® (publishing)” on your profile screen and try again — we have changed nothing."
+msgstr "Não foi possível remover a senha da aplicação, pelo que este site ainda se encontra ligado. Elimine «Zinn Digital® (publicação)» no ecrã do seu perfil e tente novamente — não alterámos nada."
+
+#: includes/class-zinn-connector-status.php:451
+msgid "Disconnected. The application password has been revoked, so Zinn Digital® can no longer publish to this site. Nothing already published was touched."
+msgstr "Desligado. A senha de aplicação foi revogada, pelo que o Zinn Digital® já não pode publicar neste site. Nada do que já tinha sido publicado foi alterado."
+
+#: includes/class-zinn-connector-streaming-upload.php:87
+#: includes/class-zinn-connector-streaming-upload.php:145
+#: includes/class-zinn-connector-streaming-upload.php:264
+#: includes/class-zinn-connector-streaming-upload.php:272
+msgid "That file could not be read from this server, so nothing was uploaded."
+msgstr "Não foi possível ler esse ficheiro a partir deste servidor, pelo que nada foi carregado."
+
+#: includes/class-zinn-connector-streaming-upload.php:226
+msgid "This site could not stream the upload, so nothing was sent."
+msgstr "Este site não conseguiu transmitir o carregamento por fluxo, pelo que nada foi enviado."
+
+#. translators: 1: file size, 2: the largest size this site can send.
+#: includes/class-zinn-connector-streaming-upload.php:249
+#, php-format
+msgid "This file is %1$s and this site's PHP has no cURL, so the largest it can upload is %2$s."
+msgstr "Este ficheiro tem %1$s e o PHP deste site não tem cURL, pelo que o tamanho máximo que pode carregar é %2$s."
+
+#: includes/class-zinn-connector-streaming-upload.php:331
+msgid "The upload could not be completed."
+msgstr "Não foi possível concluir o carregamento."
+
+#. translators: %d: HTTP status code returned by the storage service.
+#: includes/class-zinn-connector-streaming-upload.php:341
+#, php-format
+msgid "Storage refused the upload (HTTP %d)."
+msgstr "O armazenamento recusou o carregamento (HTTP %d)."
+
+#: includes/class-zinn-connector-style-presets.php:118
+msgid "Style preset"
+msgstr "Predefinição de estilo"
+
+#: includes/class-zinn-connector-style-presets.php:119
+msgid "A starting point. Anything below overrides it."
+msgstr "Um ponto de partida. Qualquer elemento abaixo substitui-o."
+
+#: includes/class-zinn-connector-style-presets.php:126
+msgid "Use my own colours and sizes"
+msgstr "Utilizar as minhas próprias cores e tamanhos"
+
+#: includes/class-zinn-connector-style-presets.php:127
+msgid "Leave this off and the preset is used exactly as it is."
+msgstr "Deixe isto desativado e a predefinição será utilizada exatamente como está."
+
+#: includes/class-zinn-connector-updater.php:253
+msgid "See the Zinn Digital® release notes."
+msgstr "Consulte as notas de lançamento do Zinn Digital®."
+
+#: includes/class-zinn-connector-updater.php:302
+msgid "The Zinn® update service did not issue a download link for this update. Check that this site can reach the Zinn® platform, then try again."
+msgstr "O serviço de atualização Zinn® não forneceu uma ligação de transferência para esta atualização. Verifique se este site consegue comunicar com a plataforma Zinn® e, em seguida, tente novamente."
+
+#. translators: %s: the download error reported by WordPress.
+#: includes/class-zinn-connector-updater.php:316
+#, php-format
+msgid "The update could not be downloaded from the Zinn® update service (%s). Try again in a few minutes."
+msgstr "Não foi possível transferir a atualização a partir do serviço de atualizações Zinn® (%s). Tente novamente dentro de alguns minutos."
+
+#: includes/class-zinn-connector-updater.php:330
+msgid "The downloaded update failed its integrity check and was not installed."
+msgstr "A atualização descarregada falhou a verificação de integridade e não foi instalada."
