@@ -7,7 +7,7 @@ Tags: auto post, publishing, backup, application passwords, seo
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 1.5.22
+Stable tag: 1.5.23
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -34,7 +34,7 @@ Everything it sends is listed under **External services** below. In short: one r
 * **Disconnect for real.** "Disconnect this site" deletes the application password, so the credential Zinn Digital® holds stops working at once.
 * **Back the site up off-site (optional).** Files and database are archived and streamed in fixed-size chunks straight to object storage, so memory use does not grow with the site. Leave folders out, set a size limit, and a backup is skipped rather than started when the disk has no room for it.
 * **Ask for help without exposing secrets.** A support report shows you the exact, already-redacted payload before anything is sent.
-* **Use it in your language.** Every screen is translated into 57 languages, right-to-left included.
+* **Use it in your language.** Every screen is translated into 58 languages, right-to-left included.
 
 = Who it is for =
 
@@ -128,12 +128,12 @@ Privacy policy: https://zinndigital.com/legal/privacy
 
 == Translations ==
 
-**Every string this plugin adds to your admin is translated into 57 languages** — labels, notices,
+**Every string this plugin adds to your admin is translated into 58 languages** — labels, notices,
 errors and settings, not a subset. The catalogues are bundled in the plugin, so they work as soon
 as you set your site language; there is no separate language pack to install.
 
 They are bundled rather than left to translate.wordpress.org because that service can only offer
-the languages volunteers have got to, and Zinn Digital® sells its platform in all 57 of these — a
+the languages volunteers have got to, and Zinn Digital® sells its platform in all 58 of these — a
 customer whose site is in Amharic or Khmer would otherwise read an English admin screen
 indefinitely. A community translation is always preferred where one exists: WordPress loads a
 language pack ahead of a bundled catalogue, so contributing on translate.wordpress.org replaces
@@ -199,6 +199,9 @@ Digital® and it happens **after** the page has been sent to the visitor, so it 
 anybody. With backups off, the plugin never runs on a front-end request.
 
 == Changelog ==
+
+= 1.5.23 =
+* The readme states 58 bundled languages (pt_PT, ANS-259; W012).
 
 = 1.5.22 =
 * European Portuguese (pt_PT) translation (ANS-259).
