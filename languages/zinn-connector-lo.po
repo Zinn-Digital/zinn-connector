@@ -340,26 +340,26 @@ msgstr "Zinn Digital® ບໍ່ສາມາດຮັບລາຍງານໄດ
 msgid "The report was refused (HTTP %d). Copy it above and open a ticket, quoting that number."
 msgstr "ລາຍງານຖືກປະຕິເສດ (HTTP %d). ສຳເນົາມັນຢູ່ຂ້າງເທິງ ແລະ ເປີດປີ້, ໂດຍອ້າງອີງເຖິງໝາຍເລກນັ້ນ."
 
-#: includes/class-zinn-connector-guard.php:156
+#: includes/class-zinn-connector-guard.php:158
 msgid "This site’s owner has turned off image uploads for Zinn Digital® in the Zinn® Connector settings."
 msgstr "ເຈົ້າຂອງເວັບໄຊນີ້ໄດ້ປິດການອັບໂຫຼດຮູບພາບສຳລັບ Zinn Digital® ໃນການຕັ້ງຄ່າ Zinn® Connector."
 
-#: includes/class-zinn-connector-guard.php:169
-msgid "Zinn Digital® can only read this site’s plugins, themes, settings and users. Make changes to them in wp-admin."
-msgstr "Zinn Digital® ສາມາດອ່ານໄດ້ສະເພາະປລັກອິນ, ຮູບແບບ, ການຕັ້ງຄ່າ ແລະ ຜູ້ໃຊ້ຂອງເວັບໄຊນີ້ເທົ່ານັ້ນ. ດຳເນີນການປ່ຽນແປງພວກມັນໃນ wp-admin."
-
-#: includes/class-zinn-connector-guard.php:180
+#: includes/class-zinn-connector-guard.php:179
 msgid "This site’s owner has turned off edits to existing articles for Zinn Digital® in the Zinn® Connector settings."
 msgstr "ເຈົ້າຂອງເວັບໄຊນີ້ໄດ້ປິດການແກ້ໄຂບົດຄວາມທີ່ມີຢູ່ແລ້ວສຳລັບ Zinn Digital® ໃນການຕັ້ງຄ່າ Zinn® Connector."
 
+#: includes/class-zinn-connector-guard.php:239
+msgid "Zinn Digital® can only read this site’s plugins, themes, settings and users. Make changes to them in wp-admin."
+msgstr "Zinn Digital® ສາມາດອ່ານໄດ້ສະເພາະປລັກອິນ, ຮູບແບບ, ການຕັ້ງຄ່າ ແລະ ຜູ້ໃຊ້ຂອງເວັບໄຊນີ້ເທົ່ານັ້ນ. ດຳເນີນການປ່ຽນແປງພວກມັນໃນ wp-admin."
+
 #. translators: %s: the title of the article that was published.
-#: includes/class-zinn-connector-guard.php:228
+#: includes/class-zinn-connector-guard.php:300
 #, php-format
 msgid "New article on your site: %s"
 msgstr "ບົດຄວາມໃໝ່ໃນເວັບໄຊຂອງທ່ານ: %s"
 
 #. translators: 1: article title, 2: link to edit it, 3: its status.
-#: includes/class-zinn-connector-guard.php:233
+#: includes/class-zinn-connector-guard.php:305
 #, php-format
 msgid ""
 "Zinn Digital® has added an article to your site.\n"
@@ -438,7 +438,7 @@ msgid "Connector"
 msgstr "ຕົວເຊື່ອມຕໍ່"
 
 #: includes/class-zinn-connector-settings.php:61
-#: includes/class-zinn-connector-settings.php:81
+#: includes/class-zinn-connector-settings.php:85
 msgid "Connection"
 msgstr "ການເຊື່ອມຕໍ່"
 
@@ -447,199 +447,264 @@ msgid "Publishing"
 msgstr "ກຳລັງເຜີຍແຜ່"
 
 #: includes/class-zinn-connector-settings.php:69
-#: includes/class-zinn-connector-settings.php:196
+#: includes/class-zinn-connector-settings.php:200
 msgid "Backups"
 msgstr "ການສຳຮອງຂໍ້ມູນ"
 
 #: includes/class-zinn-connector-settings.php:73
+#: includes/class-zinn-connector-social.php:307
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-connector-settings.php:77
 msgid "Advanced"
 msgstr "ຂັ້ນສູງ"
 
-#: includes/class-zinn-connector-settings.php:89
+#: includes/class-zinn-connector-settings.php:93
 msgid "Check the connection now"
 msgstr "ກວດສອບການເຊື່ອມຕໍ່ດຽວນີ້"
 
-#: includes/class-zinn-connector-settings.php:94
+#: includes/class-zinn-connector-settings.php:98
 msgid "Disconnect this site"
 msgstr "ຕັດການເຊື່ອມຕໍ່ເວັບໄຊນີ້"
 
-#: includes/class-zinn-connector-settings.php:96
+#: includes/class-zinn-connector-settings.php:100
 msgid "This revokes the credential Zinn Digital® uses, so we can no longer publish to this site. Anything already published stays. Continue?"
 msgstr "ການດຳເນີນການນີ້ຈະຖອນຂໍ້ມູນປະຈຳຕົວທີ່ Zinn Digital® ໃຊ້, ດັ່ງນັ້ນພວກເຮົາຈຶ່ງບໍ່ສາມາດເຜີຍແຜ່ລົງໃນເວັບໄຊນີ້ໄດ້ອີກຕໍ່ໄປ. ສິ່ງໃດກໍຕາມທີ່ໄດ້ເຜີຍແຜ່ໄປແລ້ວຈະຍັງຄົງຢູ່. ຕ້ອງການສືບຕໍ່ບໍ?"
 
-#: includes/class-zinn-connector-settings.php:123
+#: includes/class-zinn-connector-settings.php:127
 msgid "What we may do on this site"
 msgstr "ສິ່ງທີ່ພວກເຮົາອາດຈະເຮັດຢູ່ໃນເວັບໄຊນີ້"
 
-#: includes/class-zinn-connector-settings.php:124
+#: includes/class-zinn-connector-settings.php:128
 msgid "The credential we hold is an ordinary WordPress application password, so WordPress itself decides what is possible. These narrow it further, on your side."
 msgstr "ຂໍ້ມູນປະຈຳຕົວທີ່ພວກເຮົາເກັບໄວ້ແມ່ນລະຫັດຜ່ານແອັບພລິເຄຊັນ WordPress ທຳມະດາ, ດັ່ງນັ້ນ WordPress ເອງຈະເປັນຜູ້ກຳນົດວ່າສິ່ງໃດສາມາດເຮັດໄດ້. ສິ່ງເຫຼົ່ານີ້ຈະຈຳກັດໃຫ້ແຄບລົງຕື່ມອີກ, ຢູ່ໃນຝັ່ງຂອງທ່ານ."
 
-#: includes/class-zinn-connector-settings.php:129
+#: includes/class-zinn-connector-settings.php:133
 msgid "Publish articles as"
 msgstr "ເຜີຍແຜ່ບົດຄວາມເປັນ"
 
-#: includes/class-zinn-connector-settings.php:130
+#: includes/class-zinn-connector-settings.php:134
 msgid "Choose “a draft” if you would rather read everything before it goes live."
 msgstr "ເລືອກ \"ຮ່າງ\" ຖ້າທ່ານຕ້ອງການອ່ານທຸກຢ່າງກ່ອນທີ່ມັນຈະເຜີຍແຜ່."
 
-#: includes/class-zinn-connector-settings.php:132
+#: includes/class-zinn-connector-settings.php:136
 msgid "Published straight away"
 msgstr "ເຜີຍແຜ່ທັນທີ"
 
-#: includes/class-zinn-connector-settings.php:133
+#: includes/class-zinn-connector-settings.php:137
 msgid "A draft, for me to review"
 msgstr "ສະບັບຮ່າງ, ສໍາລັບໃຫ້ຂ້ອຍກວດກາ"
 
-#: includes/class-zinn-connector-settings.php:134
+#: includes/class-zinn-connector-settings.php:138
 msgid "Pending review"
 msgstr "ລໍຖ້າການກວດສອບ"
 
-#: includes/class-zinn-connector-settings.php:135
+#: includes/class-zinn-connector-settings.php:139
 msgid "Scheduled, using the date we send"
 msgstr "ກຳນົດເວລາແລ້ວ, ໂດຍໃຊ້ມື້ທີ່ພວກເຮົາສົ່ງ"
 
-#: includes/class-zinn-connector-settings.php:142
+#: includes/class-zinn-connector-settings.php:146
 msgid "Show the author as"
 msgstr "ສະແດງຜູ້ຂຽນເປັນ"
 
-#: includes/class-zinn-connector-settings.php:143
+#: includes/class-zinn-connector-settings.php:147
 msgid "Which of your users appears as the author. This does not change who we sign in as."
 msgstr "ຜູ້ໃຊ້ຄົນໃດຂອງທ່ານທີ່ສະແດງເປັນຜູ້ຂຽນ. ສິ່ງນີ້ບໍ່ໄດ້ປ່ຽນແປງວ່າເຮົາເຂົ້າສູ່ລະບົບໃນນາມໃຜ."
 
-#: includes/class-zinn-connector-settings.php:150
+#: includes/class-zinn-connector-settings.php:154
 msgid "Put articles in"
 msgstr "ໃສ່ບົດຄວາມໃນ"
 
-#: includes/class-zinn-connector-settings.php:157
+#: includes/class-zinn-connector-settings.php:161
 msgid "Allow images"
 msgstr "ອະນຸຍາດຮູບພາບ"
 
-#: includes/class-zinn-connector-settings.php:158
+#: includes/class-zinn-connector-settings.php:162
 msgid "Let Zinn Digital® upload images into this site’s media library"
 msgstr "ອະນຸຍາດໃຫ້ Zinn Digital® ອັບໂຫຼດຮູບພາບໃສ່ຫ້ອງສະໝຸດສື່ຂອງເວັບໄຊນີ້"
 
-#: includes/class-zinn-connector-settings.php:159
+#: includes/class-zinn-connector-settings.php:163
 msgid "Turn this off and articles arrive without their images. Nothing already uploaded is removed."
 msgstr "ປິດສິ່ງນີ້ ແລ້ວບົດຄວາມຈະມາຮອດໂດຍບໍ່ມີຮູບພາບຂອງພວກມັນ. ບໍ່ມີສິ່ງໃດທີ່ອັບໂຫຼດແລ້ວຈະຖືກລຶບອອກ."
 
-#: includes/class-zinn-connector-settings.php:165
+#: includes/class-zinn-connector-settings.php:169
 msgid "Allow edits"
 msgstr "ອະນຸຍາດໃຫ້ແກ້ໄຂ"
 
-#: includes/class-zinn-connector-settings.php:166
+#: includes/class-zinn-connector-settings.php:170
 msgid "Let Zinn Digital® update an article it published before"
 msgstr "ອະນຸຍາດໃຫ້ Zinn Digital® ອັບເດດບົດຄວາມທີ່ເຄີຍເຜີຍແຜ່ຜ່ານມາ"
 
-#: includes/class-zinn-connector-settings.php:167
+#: includes/class-zinn-connector-settings.php:171
 msgid "Used for corrections and re-optimisation. It never touches anything you wrote yourself."
 msgstr "ໃຊ້ສຳລັບການແກ້ໄຂ ແລະ ການປັບປຸງປະສິດທິພາບຄືນໃໝ່. ມັນຈະບໍ່ແຕະຕ້ອງສິ່ງທີ່ທ່ານຂຽນເອງເລີຍ."
 
-#: includes/class-zinn-connector-settings.php:173
+#: includes/class-zinn-connector-settings.php:177
 msgid "Tell me when something is published"
 msgstr "ແຈ້ງເຕືອນຂ້ອຍເມື່ອມີບາງສິ່ງຖືກເຜີຍແຜ່"
 
-#: includes/class-zinn-connector-settings.php:174
+#: includes/class-zinn-connector-settings.php:178
 msgid "Leave blank for no email. One message per article, from your own site."
 msgstr "ປະຫວ່າງໄວ້ເພື່ອບໍ່ຮັບອີເມວ. ຫນຶ່ງຂໍ້ຄວາມຕໍ່ບົດຄວາມ, ຈາກເວັບໄຊຂອງທ່ານເອງ."
 
-#: includes/class-zinn-connector-settings.php:190
+#: includes/class-zinn-connector-settings.php:194
 msgid "Off-site backups"
 msgstr "ການສຳຮອງຂໍ້ມູນນອກສະຖານທີ່"
 
-#: includes/class-zinn-connector-settings.php:191
+#: includes/class-zinn-connector-settings.php:195
 msgid "This site sends its own backup straight to Zinn® storage. Nothing passes through our servers on the way."
 msgstr "ເວັບໄຊນີ້ສົ່ງການສຳຮອງຂໍ້ມູນຂອງຕົນເອງໄປຍັງບ່ອນຈັດເກັບຂໍ້ມູນ Zinn® ໂດຍກົງ. ບໍ່ມີສິ່ງໃດຜ່ານເຊີບເວີຂອງພວກເຮົາໃນລະຫວ່າງທາງ."
 
-#: includes/class-zinn-connector-settings.php:197
+#: includes/class-zinn-connector-settings.php:201
 msgid "Back this site up to Zinn Digital®"
 msgstr "ສຳຮອງຂໍ້ມູນເວັບໄຊນີ້ໄປທີ່ Zinn Digital®"
 
-#: includes/class-zinn-connector-settings.php:204
+#: includes/class-zinn-connector-settings.php:208
 msgid "Backup token"
 msgstr "ໂທເຄັນສຳຮອງ"
 
-#: includes/class-zinn-connector-settings.php:205
+#: includes/class-zinn-connector-settings.php:209
 msgid "Paste the token shown on this site’s Backups tab in your Zinn Digital® dashboard when you chose the plugin connection. It is shown there only once; saving the connection again issues a new one."
 msgstr "ວາງໂທເຄັນທີ່ສະແດງຢູ່ໃນແຖບ «ສຳຮອງຂໍ້ມູນ» ຂອງເວັບໄຊນີ້ໃນແຜງໜ້າປັດ Zinn Digital® ຂອງທ່ານເມື່ອທ່ານເລືອກການເຊື່ອມຕໍ່ປລັກອິນ. ມັນຈະສະແດງຢູ່ທີ່ນັ້ນພຽງຄັ້ງດຽວເທົ່ານັ້ນ; ການບັນທຶກການເຊື່ອມຕໍ່ອີກຄັ້ງຈະອອກອັນໃໝ່."
 
-#: includes/class-zinn-connector-settings.php:213
+#: includes/class-zinn-connector-settings.php:217
 msgid "Leave these out"
 msgstr "ຍົກເວັ້ນສິ່ງເຫຼົ່ານີ້"
 
-#: includes/class-zinn-connector-settings.php:214
+#: includes/class-zinn-connector-settings.php:218
 msgid "One path per line, relative to wp-content — for example <code>cache</code> or <code>uploads/backups</code>. Caches and other backup plugins’ folders are the usual candidates."
 msgstr "ໜຶ່ງເສັ້ນທາງຕໍ່ແຖວ, ທຽບກັບ wp-content — ຕົວຢ່າງ <code>cache</code> ຫຼື <code>uploads/backups</code>. ແຄຊ໌ ແລະ ໂຟນເດີຂອງປລັກອິນສຳຮອງຂໍ້ມູນອື່ນໆ ແມ່ນຕົວເລືອກທົ່ວໄປ."
 
-#: includes/class-zinn-connector-settings.php:222
+#: includes/class-zinn-connector-settings.php:226
 msgid "Stop if the archive would exceed"
 msgstr "ຢຸດຖ້າແຟ້ມຈັດເກັບເກີນ"
 
-#: includes/class-zinn-connector-settings.php:223
+#: includes/class-zinn-connector-settings.php:227
 msgid "Megabytes. A shared host will usually kill a very large archive part-way; a bound turns that into a message instead of a silent failure."
 msgstr "ເມກາໄບ. ໂຮສຕ໌ທີ່ໃຊ້ຮ່ວມກັນມັກຈະຍຸດຕິການຈັດເກັບໄຟລ໌ຂະໜາດໃຫຍ່ຫຼາຍໄວ້ກາງຄັນ; ການກຳນົດຂອບເຂດຈະປ່ຽນສິ່ງນັ້ນໃຫ້ເປັນຂໍ້ຄວາມ ແທນທີ່ຈະເປັນຄວາມລົ້ມເຫຼວແບບງຽບໆ."
 
-#: includes/class-zinn-connector-settings.php:243
+#: includes/class-zinn-connector-settings.php:247
 msgid "Detailed logging"
 msgstr "ການບັນທຶກຂໍ້ມູນລະອຽດ"
 
-#: includes/class-zinn-connector-settings.php:244
+#: includes/class-zinn-connector-settings.php:248
 msgid "Record what this plugin does, for support"
 msgstr "ບັນທຶກສິ່ງທີ່ປລັກອິນນີ້ເຮັດ, ສໍາລັບການຊ່ວຍເຫຼືອ"
 
-#: includes/class-zinn-connector-settings.php:245
+#: includes/class-zinn-connector-settings.php:249
 msgid "Kept on this site, capped at the last 50 entries, and included in a diagnostics report. Turn it on before reproducing a problem."
 msgstr "ຖືກເກັບໄວ້ໃນເວັບໄຊນີ້, ຈຳກັດຢູ່ທີ່ 50 ລາຍການຫຼ້າສຸດ, ແລະ ລວມຢູ່ໃນລາຍງານການວິນິດໄສ. ເປີດມັນກ່ອນທີ່ຈະສ້າງບັນຫາຄືນໃໝ່."
 
-#: includes/class-zinn-connector-settings.php:251
+#: includes/class-zinn-connector-settings.php:255
 msgid "On uninstall"
 msgstr "ເມື່ອຖອນການຕິດຕັ້ງ"
 
-#: includes/class-zinn-connector-settings.php:252
+#: includes/class-zinn-connector-settings.php:256
 msgid "Delete this plugin’s settings when it is uninstalled"
 msgstr "ລຶບການຕັ້ງຄ່າຂອງປລັກອິນນີ້ເມື່ອມັນຖືກຖອນການຕິດຕັ້ງ"
 
-#: includes/class-zinn-connector-settings.php:253
+#: includes/class-zinn-connector-settings.php:257
 msgid "Uninstalling never revokes the application password — that is deliberate, so uninstalling to try something else does not break your publishing. Use Disconnect above if you want the credential gone."
 msgstr "ການຖອນການຕິດຕັ້ງບໍ່ເຄີຍຍົກເລີກລະຫັດຜ່ານແອັບພລິເຄຊັນ — ນີ້ແມ່ນຄວາມຕັ້ງໃຈ, ດັ່ງນັ້ນການຖອນການຕິດຕັ້ງເພື່ອທົດລອງສິ່ງອື່ນຈຶ່ງບໍ່ລົບກວນການເຜີຍແຜ່ຂອງທ່ານ. ໃຊ້ ຕັດການເຊື່ອມຕໍ່ ຢູ່ຂ້າງເທິງ ຖ້າທ່ານຕ້ອງການໃຫ້ຂໍ້ມູນປະຈໍາຕົວຖືກລຶບອອກ."
 
-#: includes/class-zinn-connector-settings.php:269
+#: includes/class-zinn-connector-settings.php:273
 msgid "The user we sign in as"
 msgstr "ຜູ້ໃຊ້ທີ່ພວກເຮົາເຂົ້າສູ່ລະບົບໃນນາມ"
 
-#: includes/class-zinn-connector-settings.php:290
+#: includes/class-zinn-connector-settings.php:294
 msgid "The site’s default category"
 msgstr "ໝວດໝູ່ເລີ່ມຕົ້ນຂອງເວັບໄຊ"
 
-#: includes/class-zinn-connector-settings.php:339
+#: includes/class-zinn-connector-settings.php:343
 #: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "ເຊື່ອມຕໍ່ເວັບໄຊນີ້ອີກຄັ້ງ"
 
-#: includes/class-zinn-connector-settings.php:339
-#: includes/class-zinn-connector-settings.php:373
+#: includes/class-zinn-connector-settings.php:343
+#: includes/class-zinn-connector-settings.php:377
 msgid "Connect this site"
 msgstr "ເຊື່ອມຕໍ່ເວັບໄຊນີ້"
 
-#: includes/class-zinn-connector-settings.php:341
+#: includes/class-zinn-connector-settings.php:345
 msgid "Open your Zinn Digital® dashboard, go to Content → Other sites, and press “Get a pairing code”. Paste it below."
 msgstr "ເປີດແຜງໜ້າປັດ Zinn Digital® ຂອງທ່ານ, ໄປທີ່ ເນື້ອຫາ → ເວັບໄຊອື່ນໆ, ແລະ ກົດ “ຮັບລະຫັດຈັບຄູ່”. ວາງມັນໃສ່ຂ້າງລຸ່ມ."
 
-#: includes/class-zinn-connector-settings.php:345
+#: includes/class-zinn-connector-settings.php:349
 msgid "Connecting again creates a fresh credential and leaves the old one in place — use Disconnect first if you want the old one gone."
 msgstr "ການເຊື່ອມຕໍ່ອີກຄັ້ງຈະສ້າງຂໍ້ມູນປະຈຳຕົວໃໝ່ ແລະ ປະອັນເກົ່າໄວ້ຢູ່ບ່ອນເດີມ — ໃຫ້ໃຊ້ ຕັດການເຊື່ອມຕໍ່ ກ່ອນ ຫາກທ່ານຕ້ອງການລຶບອັນເກົ່າອອກ."
 
-#: includes/class-zinn-connector-settings.php:355
+#: includes/class-zinn-connector-settings.php:359
 msgid "Pairing code"
 msgstr "ລະຫັດຈັບຄູ່"
 
-#: includes/class-zinn-connector-settings.php:368
+#: includes/class-zinn-connector-settings.php:372
 msgid "It expires thirty minutes after you generate it, and can only be used once."
 msgstr "ມັນຈະໝົດອາຍຸສາມສິບນາທີຫຼັງຈາກທີ່ທ່ານສ້າງມັນ, ແລະສາມາດນຳໃຊ້ໄດ້ພຽງຄັ້ງດຽວເທົ່ານັ້ນ."
 
-#: includes/class-zinn-connector-settings.php:388
+#: includes/class-zinn-connector-settings.php:392
 msgid "You are not allowed to connect this site."
 msgstr "ທ່ານບໍ່ໄດ້ຮັບອະນຸຍາດໃຫ້ເຊື່ອມຕໍ່ເວັບໄຊນີ້."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:278
+#, php-format
+msgid "Last post sent to Zinn® Social: %s."
+msgstr "ໂພສຫຼ້າສຸດທີ່ສົ່ງໄປ Zinn® Social: %s."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:281
+#, php-format
+msgid "Zinn® Social did not recognise this hook address on %s. Make a new hook in your Zinn® Social dashboard and paste its address here."
+msgstr "Zinn® Social ບໍ່ຮູ້ຈັກທີ່ຢູ່ hook ນີ້ໃນ %s. ສ້າງ hook ໃໝ່ໃນໜ້າປັດ Zinn® Social ຂອງທ່ານ ແລະ ວາງທີ່ຢູ່ຂອງມັນໃສ່ທີ່ນີ້."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:284
+#, php-format
+msgid "Zinn® Social refused the last post on %s. Your plan may no longer include webhooks, or the hook has no connected channels. Your Zinn® Social dashboard says why."
+msgstr "Zinn® Social ໄດ້ປະຕິເສດໂພສຫຼ້າສຸດເມື່ອ %s. ແພັກເກດ ຂອງທ່ານອາດຈະບໍ່ລວມ ເວັບຮຸກ ອີກຕໍ່ໄປ, ຫຼື ຮຸກບໍ່ມີຊ່ອງທີ່ເຊື່ອມຕໍ່. ໜ້າປັດ Zinn® Social ຂອງທ່ານບອກເຫດຜົນ."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:287
+#, php-format
+msgid "Zinn® Social could not be reached on %s. The post will be tried again."
+msgstr "ບໍ່ສາມາດຕິດຕໍ່ Zinn® Social ໄດ້ໃນ %s. ໂພສຈະຖືກລອງໃໝ່ອີກຄັ້ງ."
+
+#: includes/class-zinn-connector-social.php:301
+msgid "Post to Zinn® Social on publish"
+msgstr "ໂພສລົງ Zinn® Social ເມື່ອເຜີຍແຜ່"
+
+#: includes/class-zinn-connector-social.php:302
+msgid "Each new post you publish is sent to Zinn® Social with its title, a short excerpt and its link, and Zinn® Social posts it to the channels you chose there. Updates to a post are never sent again."
+msgstr "ແຕ່ລະໂພສໃໝ່ທີ່ທ່ານເຜີຍແຜ່ຈະຖືກສົ່ງໄປທີ່ Zinn® Social ພ້ອມກັບຫົວຂໍ້, ຂໍ້ຄວາມຫຍໍ້ສັ້ນໆ ແລະ ລິ້ງຂອງມັນ, ແລະ Zinn® Social ຈະໂພສມັນໄປຍັງຊ່ອງທີ່ທ່ານເລືອກໄວ້ຢູ່ທີ່ນັ້ນ. ການອັບເດດໂພສຈະບໍ່ຖືກສົ່ງອີກຕໍ່ໄປ."
+
+#: includes/class-zinn-connector-social.php:308
+msgid "Send new posts to Zinn® Social"
+msgstr "ສົ່ງໂພສໃໝ່ໄປທີ່ Zinn® Social"
+
+#: includes/class-zinn-connector-social.php:315
+msgid "Hook address"
+msgstr "ທີ່ຢູ່ຮຸກ"
+
+#: includes/class-zinn-connector-social.php:316
+msgid "In your Zinn® Social dashboard open Webhooks, make an inbound hook with the channels and the mode you want (draft, queue or post now), and paste its address here. Webhooks are part of the Pro and Agency plans."
+msgstr "ຢູ່ໃນໜ້າປັດ Zinn® Social ຂອງທ່ານ, ໃຫ້ເປີດ ເວັບຮຸກ, ສ້າງ inbound hook ພ້ອມກັບຊ່ອງທາງ ແລະ ຮູບແບບທີ່ທ່ານຕ້ອງການ (ຮ່າງ, ຄິວ ຫຼື ໂພສຕອນນີ້), ແລະ ວາງທີ່ຢູ່ຂອງມັນໃສ່ທີ່ນີ້. ເວັບຮຸກແມ່ນສ່ວນໜຶ່ງຂອງແພັກເກດ Pro ແລະ ຕົວແທນ."
+
+#: includes/class-zinn-connector-social.php:323
+msgid "Post types"
+msgstr "ປະເພດໂພສ"
+
+#: includes/class-zinn-connector-social.php:324
+msgid "Only these types are sent."
+msgstr "ສົ່ງສະເພາະປະເພດເຫຼົ່ານີ້ເທົ່ານັ້ນ."
+
+#: includes/class-zinn-connector-social.php:332
+msgid "Categories"
+msgstr "ໝວດໝູ່"
+
+#: includes/class-zinn-connector-social.php:333
+msgid "Only posts in one of these categories are sent. Leave empty to send every category."
+msgstr "ສະເພາະໂພສທີ່ຢູ່ໃນໝວດໝູ່ເຫຼົ່ານີ້ເທົ່ານັ້ນທີ່ຈະຖືກສົ່ງ. ປະຫວ່າງໄວ້ເພື່ອສົ່ງທຸກໝວດໝູ່."
 
 #: includes/class-zinn-connector-status.php:61
 msgid "This site is not connected to Zinn Digital®."

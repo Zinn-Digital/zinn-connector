@@ -341,26 +341,26 @@ msgstr "A Zinn Digital® az imént nem tudta fogadni a jelentést – a hiba a m
 msgid "The report was refused (HTTP %d). Copy it above and open a ticket, quoting that number."
 msgstr "A jelentés elutasításra került (HTTP %d). Másolja a fentiekből, és nyisson egy hibajegyet a szám megadásával."
 
-#: includes/class-zinn-connector-guard.php:156
+#: includes/class-zinn-connector-guard.php:158
 msgid "This site’s owner has turned off image uploads for Zinn Digital® in the Zinn® Connector settings."
 msgstr "A webhely tulajdonosa kikapcsolta a képfeltöltést a(z) Zinn Digital® számára a(z) Zinn® Connector beállításaiban."
 
-#: includes/class-zinn-connector-guard.php:169
-msgid "Zinn Digital® can only read this site’s plugins, themes, settings and users. Make changes to them in wp-admin."
-msgstr "A Zinn Digital® csak olvasni tudja az oldal bővítményeit, sablonjait, beállításait és felhasználóit. A módosításokat a wp-admin felületén lehet elvégezni."
-
-#: includes/class-zinn-connector-guard.php:180
+#: includes/class-zinn-connector-guard.php:179
 msgid "This site’s owner has turned off edits to existing articles for Zinn Digital® in the Zinn® Connector settings."
 msgstr "A webhely tulajdonosa kikapcsolta a meglévő cikkek szerkesztését a(z) Zinn Digital® számára a(z) Zinn® Connector beállításaiban."
 
+#: includes/class-zinn-connector-guard.php:239
+msgid "Zinn Digital® can only read this site’s plugins, themes, settings and users. Make changes to them in wp-admin."
+msgstr "A Zinn Digital® csak olvasni tudja az oldal bővítményeit, sablonjait, beállításait és felhasználóit. A módosításokat a wp-admin felületén lehet elvégezni."
+
 #. translators: %s: the title of the article that was published.
-#: includes/class-zinn-connector-guard.php:228
+#: includes/class-zinn-connector-guard.php:300
 #, php-format
 msgid "New article on your site: %s"
 msgstr "Új cikk a honlapon: %s"
 
 #. translators: 1: article title, 2: link to edit it, 3: its status.
-#: includes/class-zinn-connector-guard.php:233
+#: includes/class-zinn-connector-guard.php:305
 #, php-format
 msgid ""
 "Zinn Digital® has added an article to your site.\n"
@@ -439,7 +439,7 @@ msgid "Connector"
 msgstr "Összekötő"
 
 #: includes/class-zinn-connector-settings.php:61
-#: includes/class-zinn-connector-settings.php:81
+#: includes/class-zinn-connector-settings.php:85
 msgid "Connection"
 msgstr "Kapcsolat"
 
@@ -448,199 +448,264 @@ msgid "Publishing"
 msgstr "Közzététel"
 
 #: includes/class-zinn-connector-settings.php:69
-#: includes/class-zinn-connector-settings.php:196
+#: includes/class-zinn-connector-settings.php:200
 msgid "Backups"
 msgstr "Biztonsági mentések"
 
 #: includes/class-zinn-connector-settings.php:73
+#: includes/class-zinn-connector-social.php:307
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-connector-settings.php:77
 msgid "Advanced"
 msgstr "Haladó"
 
-#: includes/class-zinn-connector-settings.php:89
+#: includes/class-zinn-connector-settings.php:93
 msgid "Check the connection now"
 msgstr "Kapcsolat ellenőrzése most"
 
-#: includes/class-zinn-connector-settings.php:94
+#: includes/class-zinn-connector-settings.php:98
 msgid "Disconnect this site"
 msgstr "A webhely lekapcsolása"
 
-#: includes/class-zinn-connector-settings.php:96
+#: includes/class-zinn-connector-settings.php:100
 msgid "This revokes the credential Zinn Digital® uses, so we can no longer publish to this site. Anything already published stays. Continue?"
 msgstr "Ez visszavonja a(z) Zinn Digital® által használt hitelesítő adatot, így a továbbiakban már nem lehet közzétenni ezen az oldalon. Minden korábban közzétett tartalom megmarad. Folytatjuk?"
 
-#: includes/class-zinn-connector-settings.php:123
+#: includes/class-zinn-connector-settings.php:127
 msgid "What we may do on this site"
 msgstr "Mit tehetünk ezen a webhelyen"
 
-#: includes/class-zinn-connector-settings.php:124
+#: includes/class-zinn-connector-settings.php:128
 msgid "The credential we hold is an ordinary WordPress application password, so WordPress itself decides what is possible. These narrow it further, on your side."
 msgstr "A nálunk lévő hitelesítési adat egy normál WordPress alkalmazásjelszó, így maga a WordPress dönti el, mi lehetséges. Ezek a felhasználói oldalon tovább szűkítik a lehetőségeket."
 
-#: includes/class-zinn-connector-settings.php:129
+#: includes/class-zinn-connector-settings.php:133
 msgid "Publish articles as"
 msgstr "Cikkek közzététele mint"
 
-#: includes/class-zinn-connector-settings.php:130
+#: includes/class-zinn-connector-settings.php:134
 msgid "Choose “a draft” if you would rather read everything before it goes live."
 msgstr "A „vázlat” lehetőség választandó, ha jobb mindent elolvasni a közzététel előtt."
 
-#: includes/class-zinn-connector-settings.php:132
+#: includes/class-zinn-connector-settings.php:136
 msgid "Published straight away"
 msgstr "Azonnal közzétéve"
 
-#: includes/class-zinn-connector-settings.php:133
+#: includes/class-zinn-connector-settings.php:137
 msgid "A draft, for me to review"
 msgstr "Egy vázlat áttekintésre"
 
-#: includes/class-zinn-connector-settings.php:134
+#: includes/class-zinn-connector-settings.php:138
 msgid "Pending review"
 msgstr "Áttekintésre vár"
 
-#: includes/class-zinn-connector-settings.php:135
+#: includes/class-zinn-connector-settings.php:139
 msgid "Scheduled, using the date we send"
 msgstr "Ütemezve, a küldés dátumát használva"
 
-#: includes/class-zinn-connector-settings.php:142
+#: includes/class-zinn-connector-settings.php:146
 msgid "Show the author as"
 msgstr "Szerző megjelenítése mint"
 
-#: includes/class-zinn-connector-settings.php:143
+#: includes/class-zinn-connector-settings.php:147
 msgid "Which of your users appears as the author. This does not change who we sign in as."
 msgstr "Melyik felhasználó jelenjen meg szerzőként. Ez nem változtatja meg a bejelentkezéshez használt fiókot."
 
-#: includes/class-zinn-connector-settings.php:150
+#: includes/class-zinn-connector-settings.php:154
 msgid "Put articles in"
 msgstr "Cikkek elhelyezése itt:"
 
-#: includes/class-zinn-connector-settings.php:157
+#: includes/class-zinn-connector-settings.php:161
 msgid "Allow images"
 msgstr "Képek engedélyezése"
 
-#: includes/class-zinn-connector-settings.php:158
+#: includes/class-zinn-connector-settings.php:162
 msgid "Let Zinn Digital® upload images into this site’s media library"
 msgstr "A(z) Zinn Digital® képeket tölthet fel a webhely médiatárába"
 
-#: includes/class-zinn-connector-settings.php:159
+#: includes/class-zinn-connector-settings.php:163
 msgid "Turn this off and articles arrive without their images. Nothing already uploaded is removed."
 msgstr "Ennek kikapcsolásakor a cikkek képek nélkül érkeznek. A már feltöltött elemek közül semmi sem kerül eltávolításra."
 
-#: includes/class-zinn-connector-settings.php:165
+#: includes/class-zinn-connector-settings.php:169
 msgid "Allow edits"
 msgstr "Szerkesztések engedélyezése"
 
-#: includes/class-zinn-connector-settings.php:166
+#: includes/class-zinn-connector-settings.php:170
 msgid "Let Zinn Digital® update an article it published before"
 msgstr "A(z) Zinn Digital® frissítheti a korábban közzétett cikket"
 
-#: includes/class-zinn-connector-settings.php:167
+#: includes/class-zinn-connector-settings.php:171
 msgid "Used for corrections and re-optimisation. It never touches anything you wrote yourself."
 msgstr "Javításokra és újraoptimalizálásra szolgál. Soha nem módosítja a közvetlenül beírt tartalmat."
 
-#: includes/class-zinn-connector-settings.php:173
+#: includes/class-zinn-connector-settings.php:177
 msgid "Tell me when something is published"
 msgstr "Értesítés küldése új közzétételkor"
 
-#: includes/class-zinn-connector-settings.php:174
+#: includes/class-zinn-connector-settings.php:178
 msgid "Leave blank for no email. One message per article, from your own site."
 msgstr "Hagyja üresen, ha nincs szükség e-mailre. Egy üzenet cikkenként, a saját webhelyről."
 
-#: includes/class-zinn-connector-settings.php:190
+#: includes/class-zinn-connector-settings.php:194
 msgid "Off-site backups"
 msgstr "Helyszínen kívüli biztonsági mentések"
 
-#: includes/class-zinn-connector-settings.php:191
+#: includes/class-zinn-connector-settings.php:195
 msgid "This site sends its own backup straight to Zinn® storage. Nothing passes through our servers on the way."
 msgstr "Ez a webhely közvetlenül a Zinn® tárhelyre küldi a saját biztonsági mentését. Útközben semmi sem halad át a szervereinken."
 
-#: includes/class-zinn-connector-settings.php:197
+#: includes/class-zinn-connector-settings.php:201
 msgid "Back this site up to Zinn Digital®"
 msgstr "A webhely biztonsági mentése ide: Zinn Digital®"
 
-#: includes/class-zinn-connector-settings.php:204
+#: includes/class-zinn-connector-settings.php:208
 msgid "Backup token"
 msgstr "Biztonsági mentési token"
 
-#: includes/class-zinn-connector-settings.php:205
+#: includes/class-zinn-connector-settings.php:209
 msgid "Paste the token shown on this site’s Backups tab in your Zinn Digital® dashboard when you chose the plugin connection. It is shown there only once; saving the connection again issues a new one."
 msgstr "Illessze be a bővítménykapcsolat kiválasztásakor a Zinn Digital® vezérlőpultján, az adott webhely „Biztonsági mentések” fülén megjelenő tokent. Ez csak egyszer jelenik meg ott; a kapcsolat ismételt mentésekor új token generálódik."
 
-#: includes/class-zinn-connector-settings.php:213
+#: includes/class-zinn-connector-settings.php:217
 msgid "Leave these out"
 msgstr "Ezek kihagyása"
 
-#: includes/class-zinn-connector-settings.php:214
+#: includes/class-zinn-connector-settings.php:218
 msgid "One path per line, relative to wp-content — for example <code>cache</code> or <code>uploads/backups</code>. Caches and other backup plugins’ folders are the usual candidates."
 msgstr "Soronként egy útvonal, a wp-content könyvtárhoz viszonyítva — például <code>cache</code> vagy <code>uploads/backups</code>. A gyorsítótárak és más biztonsági mentési bővítmények mappái a szokásos jelöltek."
 
-#: includes/class-zinn-connector-settings.php:222
+#: includes/class-zinn-connector-settings.php:226
 msgid "Stop if the archive would exceed"
 msgstr "Leállítás, ha az archívum mérete meghaladná a következőt:"
 
-#: includes/class-zinn-connector-settings.php:223
+#: includes/class-zinn-connector-settings.php:227
 msgid "Megabytes. A shared host will usually kill a very large archive part-way; a bound turns that into a message instead of a silent failure."
 msgstr "Megabájt. Az osztott tárhelyek általában megszakítják a túl nagy archívumok létrehozását a folyamat közben; a korlát beállítása révén a néma hiba helyett hibaüzenet jelenik meg."
 
-#: includes/class-zinn-connector-settings.php:243
+#: includes/class-zinn-connector-settings.php:247
 msgid "Detailed logging"
 msgstr "Részletes naplózás"
 
-#: includes/class-zinn-connector-settings.php:244
+#: includes/class-zinn-connector-settings.php:248
 msgid "Record what this plugin does, for support"
 msgstr "A bővítmény tevékenységének naplózása támogatási célokra"
 
-#: includes/class-zinn-connector-settings.php:245
+#: includes/class-zinn-connector-settings.php:249
 msgid "Kept on this site, capped at the last 50 entries, and included in a diagnostics report. Turn it on before reproducing a problem."
 msgstr "Ezen a webhelyen tárolva, az utolsó 50 bejegyzésre korlátozva, és szerepel a diagnosztikai jelentésben. Kapcsoljuk be a probléma reprodukálása előtt."
 
-#: includes/class-zinn-connector-settings.php:251
+#: includes/class-zinn-connector-settings.php:255
 msgid "On uninstall"
 msgstr "Eltávolításkor"
 
-#: includes/class-zinn-connector-settings.php:252
+#: includes/class-zinn-connector-settings.php:256
 msgid "Delete this plugin’s settings when it is uninstalled"
 msgstr "A bővítmény beállításainak törlése annak eltávolításakor"
 
-#: includes/class-zinn-connector-settings.php:253
+#: includes/class-zinn-connector-settings.php:257
 msgid "Uninstalling never revokes the application password — that is deliberate, so uninstalling to try something else does not break your publishing. Use Disconnect above if you want the credential gone."
 msgstr "Az eltávolítás soha nem vonja vissza az alkalmazásjelszót — ez szándékos, hogy a más lehetőség kipróbálása céljából végzett eltávolítás ne szakítsa meg a közzétételt. A fenti Szétkapcsolás lehetőséggel törölhetők a hitelesítési adatok."
 
-#: includes/class-zinn-connector-settings.php:269
+#: includes/class-zinn-connector-settings.php:273
 msgid "The user we sign in as"
 msgstr "A felhasználó, akinek a nevében bejelentkezünk"
 
-#: includes/class-zinn-connector-settings.php:290
+#: includes/class-zinn-connector-settings.php:294
 msgid "The site’s default category"
 msgstr "A webhely alapértelmezett kategóriája"
 
-#: includes/class-zinn-connector-settings.php:339
+#: includes/class-zinn-connector-settings.php:343
 #: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "Honlap újracsatlakoztatása"
 
-#: includes/class-zinn-connector-settings.php:339
-#: includes/class-zinn-connector-settings.php:373
+#: includes/class-zinn-connector-settings.php:343
+#: includes/class-zinn-connector-settings.php:377
 msgid "Connect this site"
 msgstr "A webhely összekapcsolása"
 
-#: includes/class-zinn-connector-settings.php:341
+#: includes/class-zinn-connector-settings.php:345
 msgid "Open your Zinn Digital® dashboard, go to Content → Other sites, and press “Get a pairing code”. Paste it below."
 msgstr "Nyissuk meg a Zinn Digital® vezérlőpultot, lépjünk a Tartalom → Egyéb oldalak menüpontra, majd nyomjuk meg a „Párosítási kód kérése” gombot. Illesszük be alább."
 
-#: includes/class-zinn-connector-settings.php:345
+#: includes/class-zinn-connector-settings.php:349
 msgid "Connecting again creates a fresh credential and leaves the old one in place — use Disconnect first if you want the old one gone."
 msgstr "Az újbóli csatlakozás új hitelesítési adatot hoz létre, és a régit helyben hagyja — a régi eltávolításához előbb a Szétkapcsolás funkciót célszerű használni."
 
-#: includes/class-zinn-connector-settings.php:355
+#: includes/class-zinn-connector-settings.php:359
 msgid "Pairing code"
 msgstr "Párosítási kód"
 
-#: includes/class-zinn-connector-settings.php:368
+#: includes/class-zinn-connector-settings.php:372
 msgid "It expires thirty minutes after you generate it, and can only be used once."
 msgstr "A létrehozást követően harminc perc múlva lejár, és csak egyszer használható fel."
 
-#: includes/class-zinn-connector-settings.php:388
+#: includes/class-zinn-connector-settings.php:392
 msgid "You are not allowed to connect this site."
 msgstr "Nincs jogosultság az oldal összekapcsolására."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:278
+#, php-format
+msgid "Last post sent to Zinn® Social: %s."
+msgstr "A Zinn® Social felületre küldött utolsó bejegyzés: %s."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:281
+#, php-format
+msgid "Zinn® Social did not recognise this hook address on %s. Make a new hook in your Zinn® Social dashboard and paste its address here."
+msgstr "A Zinn® Social nem ismerte fel ezt a hook címet ezen: %s. Hozzon létre egy új hookot a Zinn® Social vezérlőpultján, és illessze be a címét ide."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:284
+#, php-format
+msgid "Zinn® Social refused the last post on %s. Your plan may no longer include webhooks, or the hook has no connected channels. Your Zinn® Social dashboard says why."
+msgstr "A Zinn® Social elutasította a legutóbbi bejegyzést ekkor: %s. Előfordulhat, hogy a csomag már nem tartalmaz webhookok funkciót, vagy a hookhoz nem tartoznak kapcsolódó csatornák. A Zinn® Social vezérlőpult megmutatja az okot."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:287
+#, php-format
+msgid "Zinn® Social could not be reached on %s. The post will be tried again."
+msgstr "A Zinn® Social nem volt elérhető ekkor: %s. A bejegyzés közzététele újra meg lesz kísérelve."
+
+#: includes/class-zinn-connector-social.php:301
+msgid "Post to Zinn® Social on publish"
+msgstr "Közzététel a Zinn® Social felületén közzétételkor"
+
+#: includes/class-zinn-connector-social.php:302
+msgid "Each new post you publish is sent to Zinn® Social with its title, a short excerpt and its link, and Zinn® Social posts it to the channels you chose there. Updates to a post are never sent again."
+msgstr "Minden újonnan közzétett bejegyzés elküldésre kerül a Zinn® Social felé a címével, egy rövid kivonattal és a hivatkozásával együtt, és a Zinn® Social közzéteszi az ott kiválasztott csatornákon. A bejegyzések frissítései soha többé nem kerülnek elküldésre."
+
+#: includes/class-zinn-connector-social.php:308
+msgid "Send new posts to Zinn® Social"
+msgstr "Új bejegyzések küldése a(z) Zinn® Social felületre"
+
+#: includes/class-zinn-connector-social.php:315
+msgid "Hook address"
+msgstr "Hook címe"
+
+#: includes/class-zinn-connector-social.php:316
+msgid "In your Zinn® Social dashboard open Webhooks, make an inbound hook with the channels and the mode you want (draft, queue or post now), and paste its address here. Webhooks are part of the Pro and Agency plans."
+msgstr "A Zinn® Social vezérlőpultján nyissuk meg a Webhookok menüpontot, hozzunk létre egy bejövő hookot a kívánt csatornákkal és móddal (vázlat, várólista vagy közzététel most), majd illesszük be a címét ide. A webhookok a Pro és Ügynökség csomagok részét képezik."
+
+#: includes/class-zinn-connector-social.php:323
+msgid "Post types"
+msgstr "Bejegyzéstípusok"
+
+#: includes/class-zinn-connector-social.php:324
+msgid "Only these types are sent."
+msgstr "Csak ezek a típusok kerülnek elküldésre."
+
+#: includes/class-zinn-connector-social.php:332
+msgid "Categories"
+msgstr "Kategóriák"
+
+#: includes/class-zinn-connector-social.php:333
+msgid "Only posts in one of these categories are sent. Leave empty to send every category."
+msgstr "Csak az ezen kategóriák valamelyikébe tartozó bejegyzések kerülnek elküldésre. Hagyja üresen az összes kategória elküldéséhez."
 
 #: includes/class-zinn-connector-status.php:61
 msgid "This site is not connected to Zinn Digital®."

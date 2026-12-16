@@ -440,7 +440,7 @@ msgid "Connector"
 msgstr "Conector"
 
 #: includes/class-zinn-connector-settings.php:61
-#: includes/class-zinn-connector-settings.php:81
+#: includes/class-zinn-connector-settings.php:85
 msgid "Connection"
 msgstr "Ligação"
 
@@ -449,199 +449,264 @@ msgid "Publishing"
 msgstr "A publicar"
 
 #: includes/class-zinn-connector-settings.php:69
-#: includes/class-zinn-connector-settings.php:196
+#: includes/class-zinn-connector-settings.php:200
 msgid "Backups"
 msgstr "Cópias de segurança"
 
 #: includes/class-zinn-connector-settings.php:73
+#: includes/class-zinn-connector-social.php:307
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-connector-settings.php:77
 msgid "Advanced"
 msgstr "Avançado"
 
-#: includes/class-zinn-connector-settings.php:89
+#: includes/class-zinn-connector-settings.php:93
 msgid "Check the connection now"
 msgstr "Verificar a ligação agora"
 
-#: includes/class-zinn-connector-settings.php:94
+#: includes/class-zinn-connector-settings.php:98
 msgid "Disconnect this site"
 msgstr "Desligar este site"
 
-#: includes/class-zinn-connector-settings.php:96
+#: includes/class-zinn-connector-settings.php:100
 msgid "This revokes the credential Zinn Digital® uses, so we can no longer publish to this site. Anything already published stays. Continue?"
 msgstr "Isto revoga a credencial que a Zinn Digital® utiliza, pelo que já não poderemos publicar neste site. Tudo o que já foi publicado permanecerá. Continuar?"
 
-#: includes/class-zinn-connector-settings.php:123
+#: includes/class-zinn-connector-settings.php:127
 msgid "What we may do on this site"
 msgstr "O que podemos fazer neste site"
 
-#: includes/class-zinn-connector-settings.php:124
+#: includes/class-zinn-connector-settings.php:128
 msgid "The credential we hold is an ordinary WordPress application password, so WordPress itself decides what is possible. These narrow it further, on your side."
 msgstr "A credencial que guardamos é uma senha de aplicação normal do WordPress, pelo que o próprio WordPress decide o que é possível. Estas opções restringem-no ainda mais, do seu lado."
 
-#: includes/class-zinn-connector-settings.php:129
+#: includes/class-zinn-connector-settings.php:133
 msgid "Publish articles as"
 msgstr "Publicar artigos como"
 
-#: includes/class-zinn-connector-settings.php:130
+#: includes/class-zinn-connector-settings.php:134
 msgid "Choose “a draft” if you would rather read everything before it goes live."
 msgstr "Escolha «um rascunho» se preferir ler tudo antes de ser publicado."
 
-#: includes/class-zinn-connector-settings.php:132
+#: includes/class-zinn-connector-settings.php:136
 msgid "Published straight away"
 msgstr "Publicado imediatamente"
 
-#: includes/class-zinn-connector-settings.php:133
+#: includes/class-zinn-connector-settings.php:137
 msgid "A draft, for me to review"
 msgstr "Um rascunho, para eu rever"
 
-#: includes/class-zinn-connector-settings.php:134
+#: includes/class-zinn-connector-settings.php:138
 msgid "Pending review"
 msgstr "Pendente de revisão"
 
-#: includes/class-zinn-connector-settings.php:135
+#: includes/class-zinn-connector-settings.php:139
 msgid "Scheduled, using the date we send"
 msgstr "Agendado, utilizando a data de envio"
 
-#: includes/class-zinn-connector-settings.php:142
+#: includes/class-zinn-connector-settings.php:146
 msgid "Show the author as"
 msgstr "Mostrar o autor como"
 
-#: includes/class-zinn-connector-settings.php:143
+#: includes/class-zinn-connector-settings.php:147
 msgid "Which of your users appears as the author. This does not change who we sign in as."
 msgstr "Qual dos seus utilizadores aparece como autor. Isto não altera com quem iniciamos sessão."
 
-#: includes/class-zinn-connector-settings.php:150
+#: includes/class-zinn-connector-settings.php:154
 msgid "Put articles in"
 msgstr "Colocar artigos em"
 
-#: includes/class-zinn-connector-settings.php:157
+#: includes/class-zinn-connector-settings.php:161
 msgid "Allow images"
 msgstr "Permitir imagens"
 
-#: includes/class-zinn-connector-settings.php:158
+#: includes/class-zinn-connector-settings.php:162
 msgid "Let Zinn Digital® upload images into this site’s media library"
 msgstr "Permita que o Zinn Digital® carregue imagens para a biblioteca de multimédia deste site"
 
-#: includes/class-zinn-connector-settings.php:159
+#: includes/class-zinn-connector-settings.php:163
 msgid "Turn this off and articles arrive without their images. Nothing already uploaded is removed."
 msgstr "Desative isto e os artigos chegarão sem as respetivas imagens. Nada do que já foi carregado é removido."
 
-#: includes/class-zinn-connector-settings.php:165
+#: includes/class-zinn-connector-settings.php:169
 msgid "Allow edits"
 msgstr "Permitir edições"
 
-#: includes/class-zinn-connector-settings.php:166
+#: includes/class-zinn-connector-settings.php:170
 msgid "Let Zinn Digital® update an article it published before"
 msgstr "Permita que a Zinn Digital® atualize um artigo que publicou anteriormente"
 
-#: includes/class-zinn-connector-settings.php:167
+#: includes/class-zinn-connector-settings.php:171
 msgid "Used for corrections and re-optimisation. It never touches anything you wrote yourself."
 msgstr "Utilizado para correções e reotimização. Nunca altera nada do que escreveu."
 
-#: includes/class-zinn-connector-settings.php:173
+#: includes/class-zinn-connector-settings.php:177
 msgid "Tell me when something is published"
 msgstr "Avisar-me quando algo for publicado"
 
-#: includes/class-zinn-connector-settings.php:174
+#: includes/class-zinn-connector-settings.php:178
 msgid "Leave blank for no email. One message per article, from your own site."
 msgstr "Deixe em branco para não receber e-mails. Uma mensagem por artigo, a partir do seu próprio site."
 
-#: includes/class-zinn-connector-settings.php:190
+#: includes/class-zinn-connector-settings.php:194
 msgid "Off-site backups"
 msgstr "Cópias de segurança externas"
 
-#: includes/class-zinn-connector-settings.php:191
+#: includes/class-zinn-connector-settings.php:195
 msgid "This site sends its own backup straight to Zinn® storage. Nothing passes through our servers on the way."
 msgstr "Este site envia a sua própria cópia de segurança diretamente para o armazenamento do Zinn®. Nada passa pelos nossos servidores pelo caminho."
 
-#: includes/class-zinn-connector-settings.php:197
+#: includes/class-zinn-connector-settings.php:201
 msgid "Back this site up to Zinn Digital®"
 msgstr "Faça uma cópia de segurança deste site para o Zinn Digital®"
 
-#: includes/class-zinn-connector-settings.php:204
+#: includes/class-zinn-connector-settings.php:208
 msgid "Backup token"
 msgstr "Token de cópia de segurança"
 
-#: includes/class-zinn-connector-settings.php:205
+#: includes/class-zinn-connector-settings.php:209
 msgid "Paste the token shown on this site’s Backups tab in your Zinn Digital® dashboard when you chose the plugin connection. It is shown there only once; saving the connection again issues a new one."
 msgstr "Cole o token apresentado no separador Cópias de segurança deste site no seu painel da Zinn Digital® quando escolheu a ligação do plugin. Este é apresentado aí apenas uma vez; guardar a ligação novamente emite um novo."
 
-#: includes/class-zinn-connector-settings.php:213
+#: includes/class-zinn-connector-settings.php:217
 msgid "Leave these out"
 msgstr "Excluir estes"
 
-#: includes/class-zinn-connector-settings.php:214
+#: includes/class-zinn-connector-settings.php:218
 msgid "One path per line, relative to wp-content — for example <code>cache</code> or <code>uploads/backups</code>. Caches and other backup plugins’ folders are the usual candidates."
 msgstr "Um caminho por linha, relativo a wp-content — por exemplo <code>cache</code> ou <code>uploads/backups</code>. As pastas de cache e de outros plugins de cópias de segurança são os candidatos habituais."
 
-#: includes/class-zinn-connector-settings.php:222
+#: includes/class-zinn-connector-settings.php:226
 msgid "Stop if the archive would exceed"
 msgstr "Parar se o arquivo exceder"
 
-#: includes/class-zinn-connector-settings.php:223
+#: includes/class-zinn-connector-settings.php:227
 msgid "Megabytes. A shared host will usually kill a very large archive part-way; a bound turns that into a message instead of a silent failure."
 msgstr "Megabytes. Um alojamento partilhado normalmente interrompe um arquivo muito grande a meio do processo; um limite transforma isso numa mensagem em vez de uma falha silenciosa."
 
-#: includes/class-zinn-connector-settings.php:243
+#: includes/class-zinn-connector-settings.php:247
 msgid "Detailed logging"
 msgstr "Registo detalhado"
 
-#: includes/class-zinn-connector-settings.php:244
+#: includes/class-zinn-connector-settings.php:248
 msgid "Record what this plugin does, for support"
 msgstr "Registar o que este plugin faz, para efeitos de suporte"
 
-#: includes/class-zinn-connector-settings.php:245
+#: includes/class-zinn-connector-settings.php:249
 msgid "Kept on this site, capped at the last 50 entries, and included in a diagnostics report. Turn it on before reproducing a problem."
 msgstr "Mantido neste site, limitado às últimas 50 entradas e incluído num relatório de diagnóstico. Ative-o antes de reproduzir um problema."
 
-#: includes/class-zinn-connector-settings.php:251
+#: includes/class-zinn-connector-settings.php:255
 msgid "On uninstall"
 msgstr "Ao desinstalar"
 
-#: includes/class-zinn-connector-settings.php:252
+#: includes/class-zinn-connector-settings.php:256
 msgid "Delete this plugin’s settings when it is uninstalled"
 msgstr "Eliminar as definições deste plugin quando for desinstalado"
 
-#: includes/class-zinn-connector-settings.php:253
+#: includes/class-zinn-connector-settings.php:257
 msgid "Uninstalling never revokes the application password — that is deliberate, so uninstalling to try something else does not break your publishing. Use Disconnect above if you want the credential gone."
 msgstr "A desinstalação nunca revoga a palavra-passe da aplicação — isto é intencional, para que desinstalar para experimentar outra coisa não interrompa a sua publicação. Utilize Desassociar acima se quiser remover a credencial."
 
-#: includes/class-zinn-connector-settings.php:269
+#: includes/class-zinn-connector-settings.php:273
 msgid "The user we sign in as"
 msgstr "O utilizador com o qual iniciamos sessão"
 
-#: includes/class-zinn-connector-settings.php:290
+#: includes/class-zinn-connector-settings.php:294
 msgid "The site’s default category"
 msgstr "A categoria predefinida do site"
 
-#: includes/class-zinn-connector-settings.php:339
+#: includes/class-zinn-connector-settings.php:343
 #: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "Volte a ligar este site"
 
-#: includes/class-zinn-connector-settings.php:339
-#: includes/class-zinn-connector-settings.php:373
+#: includes/class-zinn-connector-settings.php:343
+#: includes/class-zinn-connector-settings.php:377
 msgid "Connect this site"
 msgstr "Ligar este site"
 
-#: includes/class-zinn-connector-settings.php:341
+#: includes/class-zinn-connector-settings.php:345
 msgid "Open your Zinn Digital® dashboard, go to Content → Other sites, and press “Get a pairing code”. Paste it below."
 msgstr "Abra o seu painel da Zinn Digital®, aceda a Conteúdo → Outros sites e prima “Obter um código de emparelhamento”. Cole-o abaixo."
 
-#: includes/class-zinn-connector-settings.php:345
+#: includes/class-zinn-connector-settings.php:349
 msgid "Connecting again creates a fresh credential and leaves the old one in place — use Disconnect first if you want the old one gone."
 msgstr "Ligar novamente cria uma nova credencial e mantém a antiga — use Desligar primeiro se pretender remover a antiga."
 
-#: includes/class-zinn-connector-settings.php:355
+#: includes/class-zinn-connector-settings.php:359
 msgid "Pairing code"
 msgstr "Código de emparelhamento"
 
-#: includes/class-zinn-connector-settings.php:368
+#: includes/class-zinn-connector-settings.php:372
 msgid "It expires thirty minutes after you generate it, and can only be used once."
 msgstr "Expira trinta minutos após ser gerado e só pode ser utilizado uma vez."
 
-#: includes/class-zinn-connector-settings.php:388
+#: includes/class-zinn-connector-settings.php:392
 msgid "You are not allowed to connect this site."
 msgstr "Não tem permissão para associar este site."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:278
+#, php-format
+msgid "Last post sent to Zinn® Social: %s."
+msgstr "Último artigo enviado para Zinn® Social: %s."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:281
+#, php-format
+msgid "Zinn® Social did not recognise this hook address on %s. Make a new hook in your Zinn® Social dashboard and paste its address here."
+msgstr "O Zinn® Social não reconheceu este endereço de hook em %s. Crie um novo hook no seu painel de controlo do Zinn® Social e cole o endereço aqui."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:284
+#, php-format
+msgid "Zinn® Social refused the last post on %s. Your plan may no longer include webhooks, or the hook has no connected channels. Your Zinn® Social dashboard says why."
+msgstr "O Zinn® Social recusou a última publicação em %s. O seu plano pode já não incluir webhooks ou o hook não tem canais ligados. O seu painel de controlo do Zinn® Social indica o motivo."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:287
+#, php-format
+msgid "Zinn® Social could not be reached on %s. The post will be tried again."
+msgstr "Não foi possível contactar o Zinn® Social a %s. O artigo será tentado novamente."
+
+#: includes/class-zinn-connector-social.php:301
+msgid "Post to Zinn® Social on publish"
+msgstr "Publicar no Zinn® Social ao publicar"
+
+#: includes/class-zinn-connector-social.php:302
+msgid "Each new post you publish is sent to Zinn® Social with its title, a short excerpt and its link, and Zinn® Social posts it to the channels you chose there. Updates to a post are never sent again."
+msgstr "Cada novo artigo que publicar é enviado para o Zinn® Social com o respetivo título, um pequeno resumo e a sua hiperligação, e o Zinn® Social publica-o nos canais que aí tiver escolhido. As atualizações de um artigo nunca são enviadas novamente."
+
+#: includes/class-zinn-connector-social.php:308
+msgid "Send new posts to Zinn® Social"
+msgstr "Enviar novos artigos para o Zinn® Social"
+
+#: includes/class-zinn-connector-social.php:315
+msgid "Hook address"
+msgstr "Endereço do hook"
+
+#: includes/class-zinn-connector-social.php:316
+msgid "In your Zinn® Social dashboard open Webhooks, make an inbound hook with the channels and the mode you want (draft, queue or post now), and paste its address here. Webhooks are part of the Pro and Agency plans."
+msgstr "No seu painel de controlo do Zinn® Social, abra Webhooks, crie um hook de entrada com os canais e o modo que pretender (rascunho, fila ou publicar agora) e cole o respetivo endereço aqui. Os webhooks fazem parte dos planos Pro e Agência."
+
+#: includes/class-zinn-connector-social.php:323
+msgid "Post types"
+msgstr "Tipos de artigo"
+
+#: includes/class-zinn-connector-social.php:324
+msgid "Only these types are sent."
+msgstr "Apenas estes tipos são enviados."
+
+#: includes/class-zinn-connector-social.php:332
+msgid "Categories"
+msgstr "Categorias"
+
+#: includes/class-zinn-connector-social.php:333
+msgid "Only posts in one of these categories are sent. Leave empty to send every category."
+msgstr "Apenas os artigos de uma destas categorias são enviados. Deixe em branco para enviar todas as categorias."
 
 #: includes/class-zinn-connector-status.php:61
 msgid "This site is not connected to Zinn Digital®."

@@ -69,6 +69,10 @@ class Zinn_Connector_Settings {
 						'title'  => __( 'Backups', 'zinn-connector' ),
 						'fields' => array( __CLASS__, 'backup_fields' ),
 					),
+					'social'     => array(
+						'title'  => __( 'Zinn® Social', 'zinn-connector' ),
+						'fields' => array( 'Zinn_Connector_Social', 'fields' ),
+					),
 					'advanced'   => array(
 						'title'  => __( 'Advanced', 'zinn-connector' ),
 						'fields' => array( __CLASS__, 'advanced_fields' ),

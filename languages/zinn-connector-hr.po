@@ -342,26 +342,26 @@ msgstr "Zinn Digital® upravo nije mogao prihvatiti izvještaj — problem je s 
 msgid "The report was refused (HTTP %d). Copy it above and open a ticket, quoting that number."
 msgstr "Izvještaj je odbijen (HTTP %d). Kopirajte ga iznad i otvorite nalog navodeći taj broj."
 
-#: includes/class-zinn-connector-guard.php:156
+#: includes/class-zinn-connector-guard.php:158
 msgid "This site’s owner has turned off image uploads for Zinn Digital® in the Zinn® Connector settings."
 msgstr "Vlasnik ovog web-mjesta isključio je prijenos slika za Zinn Digital® u postavkama Zinn® Connector."
 
-#: includes/class-zinn-connector-guard.php:169
-msgid "Zinn Digital® can only read this site’s plugins, themes, settings and users. Make changes to them in wp-admin."
-msgstr "Zinn Digital® može samo čitati priključke, teme, postavke i korisnike ove web-stranice. Promjene na njima unosite u wp-admin."
-
-#: includes/class-zinn-connector-guard.php:180
+#: includes/class-zinn-connector-guard.php:179
 msgid "This site’s owner has turned off edits to existing articles for Zinn Digital® in the Zinn® Connector settings."
 msgstr "Vlasnik ove web-stranice isključio je uređivanje postojećih članaka za Zinn Digital® u postavkama za Zinn® Connector."
 
+#: includes/class-zinn-connector-guard.php:239
+msgid "Zinn Digital® can only read this site’s plugins, themes, settings and users. Make changes to them in wp-admin."
+msgstr "Zinn Digital® može samo čitati priključke, teme, postavke i korisnike ove web-stranice. Promjene na njima unosite u wp-admin."
+
 #. translators: %s: the title of the article that was published.
-#: includes/class-zinn-connector-guard.php:228
+#: includes/class-zinn-connector-guard.php:300
 #, php-format
 msgid "New article on your site: %s"
 msgstr "Novi članak na vašoj web-stranici: %s"
 
 #. translators: 1: article title, 2: link to edit it, 3: its status.
-#: includes/class-zinn-connector-guard.php:233
+#: includes/class-zinn-connector-guard.php:305
 #, php-format
 msgid ""
 "Zinn Digital® has added an article to your site.\n"
@@ -440,7 +440,7 @@ msgid "Connector"
 msgstr "Poveznik"
 
 #: includes/class-zinn-connector-settings.php:61
-#: includes/class-zinn-connector-settings.php:81
+#: includes/class-zinn-connector-settings.php:85
 msgid "Connection"
 msgstr "Veza"
 
@@ -449,199 +449,264 @@ msgid "Publishing"
 msgstr "Objavljivanje"
 
 #: includes/class-zinn-connector-settings.php:69
-#: includes/class-zinn-connector-settings.php:196
+#: includes/class-zinn-connector-settings.php:200
 msgid "Backups"
 msgstr "Sigurnosne kopije"
 
 #: includes/class-zinn-connector-settings.php:73
+#: includes/class-zinn-connector-social.php:307
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-connector-settings.php:77
 msgid "Advanced"
 msgstr "Napredno"
 
-#: includes/class-zinn-connector-settings.php:89
+#: includes/class-zinn-connector-settings.php:93
 msgid "Check the connection now"
 msgstr "Provjerite vezu sada"
 
-#: includes/class-zinn-connector-settings.php:94
+#: includes/class-zinn-connector-settings.php:98
 msgid "Disconnect this site"
 msgstr "Odspojite ovo web-mjesto"
 
-#: includes/class-zinn-connector-settings.php:96
+#: includes/class-zinn-connector-settings.php:100
 msgid "This revokes the credential Zinn Digital® uses, so we can no longer publish to this site. Anything already published stays. Continue?"
 msgstr "Oime se opozivaju vjerodajnice koje koristi Zinn Digital®, pa više nećemo moći objavljivati na ovom web-mjestu. Sve što je već objavljeno ostaje. Želite li nastaviti?"
 
-#: includes/class-zinn-connector-settings.php:123
+#: includes/class-zinn-connector-settings.php:127
 msgid "What we may do on this site"
 msgstr "Što možemo raditi na ovom web-mjestu"
 
-#: includes/class-zinn-connector-settings.php:124
+#: includes/class-zinn-connector-settings.php:128
 msgid "The credential we hold is an ordinary WordPress application password, so WordPress itself decides what is possible. These narrow it further, on your side."
 msgstr "Vjerodajnica koju imamo obična je lozinka za WordPress aplikaciju, pa sam WordPress odlučuje što je moguće. Ove je dodatno sužavaju s Vaše strane."
 
-#: includes/class-zinn-connector-settings.php:129
+#: includes/class-zinn-connector-settings.php:133
 msgid "Publish articles as"
 msgstr "Objavi članke kao"
 
-#: includes/class-zinn-connector-settings.php:130
+#: includes/class-zinn-connector-settings.php:134
 msgid "Choose “a draft” if you would rather read everything before it goes live."
 msgstr "Odaberite „skica” ako želite sve pročitati prije objavljivanja."
 
-#: includes/class-zinn-connector-settings.php:132
+#: includes/class-zinn-connector-settings.php:136
 msgid "Published straight away"
 msgstr "Objavljeno odmah"
 
-#: includes/class-zinn-connector-settings.php:133
+#: includes/class-zinn-connector-settings.php:137
 msgid "A draft, for me to review"
 msgstr "Skica, za moj pregled"
 
-#: includes/class-zinn-connector-settings.php:134
+#: includes/class-zinn-connector-settings.php:138
 msgid "Pending review"
 msgstr "Čeka pregled"
 
-#: includes/class-zinn-connector-settings.php:135
+#: includes/class-zinn-connector-settings.php:139
 msgid "Scheduled, using the date we send"
 msgstr "Zakazano, koristeći datum slanja"
 
-#: includes/class-zinn-connector-settings.php:142
+#: includes/class-zinn-connector-settings.php:146
 msgid "Show the author as"
 msgstr "Prikaži autora kao"
 
-#: includes/class-zinn-connector-settings.php:143
+#: includes/class-zinn-connector-settings.php:147
 msgid "Which of your users appears as the author. This does not change who we sign in as."
 msgstr "Koji se od vaših korisnika prikazuje kao autor. To ne mijenja korisnika s kojim se prijavljujemo."
 
-#: includes/class-zinn-connector-settings.php:150
+#: includes/class-zinn-connector-settings.php:154
 msgid "Put articles in"
 msgstr "Smjesti članke u"
 
-#: includes/class-zinn-connector-settings.php:157
+#: includes/class-zinn-connector-settings.php:161
 msgid "Allow images"
 msgstr "Dopusti slike"
 
-#: includes/class-zinn-connector-settings.php:158
+#: includes/class-zinn-connector-settings.php:162
 msgid "Let Zinn Digital® upload images into this site’s media library"
 msgstr "Dopustite Zinn Digital® prijenos slika u biblioteku medija ovog web-mjesta"
 
-#: includes/class-zinn-connector-settings.php:159
+#: includes/class-zinn-connector-settings.php:163
 msgid "Turn this off and articles arrive without their images. Nothing already uploaded is removed."
 msgstr "Isključite ovo i članci će stizati bez svojih slika. Ništa što je već preneseno neće biti uklonjeno."
 
-#: includes/class-zinn-connector-settings.php:165
+#: includes/class-zinn-connector-settings.php:169
 msgid "Allow edits"
 msgstr "Dopusti uređivanja"
 
-#: includes/class-zinn-connector-settings.php:166
+#: includes/class-zinn-connector-settings.php:170
 msgid "Let Zinn Digital® update an article it published before"
 msgstr "Dopustite platformi Zinn Digital® ažuriranje članka koji je prethodno objavila"
 
-#: includes/class-zinn-connector-settings.php:167
+#: includes/class-zinn-connector-settings.php:171
 msgid "Used for corrections and re-optimisation. It never touches anything you wrote yourself."
 msgstr "Koristi se za ispravke i ponovnu optimizaciju. Nikada ne dira ništa što ste sami napisali."
 
-#: includes/class-zinn-connector-settings.php:173
+#: includes/class-zinn-connector-settings.php:177
 msgid "Tell me when something is published"
 msgstr "Obavijestite me kada se nešto objavi"
 
-#: includes/class-zinn-connector-settings.php:174
+#: includes/class-zinn-connector-settings.php:178
 msgid "Leave blank for no email. One message per article, from your own site."
 msgstr "Ostavite prazno ako ne želite e-poštu. Jedna poruka po članku, s Vašeg vlastitog web-mjesta."
 
-#: includes/class-zinn-connector-settings.php:190
+#: includes/class-zinn-connector-settings.php:194
 msgid "Off-site backups"
 msgstr "Sigurnosne kopije izvan lokacije"
 
-#: includes/class-zinn-connector-settings.php:191
+#: includes/class-zinn-connector-settings.php:195
 msgid "This site sends its own backup straight to Zinn® storage. Nothing passes through our servers on the way."
 msgstr "Ovo web-mjesto šalje vlastitu sigurnosnu kopiju izravno u Zinn® pohranu. Na tom putu ništa ne prolazi kroz naše poslužitelje."
 
-#: includes/class-zinn-connector-settings.php:197
+#: includes/class-zinn-connector-settings.php:201
 msgid "Back this site up to Zinn Digital®"
 msgstr "Stvorite sigurnosnu kopiju ovog web-mjesta na Zinn Digital®"
 
-#: includes/class-zinn-connector-settings.php:204
+#: includes/class-zinn-connector-settings.php:208
 msgid "Backup token"
 msgstr "Sigurnosni token"
 
-#: includes/class-zinn-connector-settings.php:205
+#: includes/class-zinn-connector-settings.php:209
 msgid "Paste the token shown on this site’s Backups tab in your Zinn Digital® dashboard when you chose the plugin connection. It is shown there only once; saving the connection again issues a new one."
 msgstr "Zalijepite token prikazan na kartici Sigurnosne kopije ove web-stranice na vašoj nadzornoj ploči Zinn Digital® kada ste odabrali povezivanje priključka. Tamo se prikazuje samo jednom; ponovno spremanje veze izdaje novi."
 
-#: includes/class-zinn-connector-settings.php:213
+#: includes/class-zinn-connector-settings.php:217
 msgid "Leave these out"
 msgstr "Izostavite ovo"
 
-#: includes/class-zinn-connector-settings.php:214
+#: includes/class-zinn-connector-settings.php:218
 msgid "One path per line, relative to wp-content — for example <code>cache</code> or <code>uploads/backups</code>. Caches and other backup plugins’ folders are the usual candidates."
 msgstr "Jedna staza po retku, relativna u odnosu na wp-content — na primjer <code>cache</code> ili <code>uploads/backups</code>. Predmemorije i mape drugih priključaka za sigurnosne kopije uobičajeni su kandidati."
 
-#: includes/class-zinn-connector-settings.php:222
+#: includes/class-zinn-connector-settings.php:226
 msgid "Stop if the archive would exceed"
 msgstr "Zaustavi ako bi arhiva premašila"
 
-#: includes/class-zinn-connector-settings.php:223
+#: includes/class-zinn-connector-settings.php:227
 msgid "Megabytes. A shared host will usually kill a very large archive part-way; a bound turns that into a message instead of a silent failure."
 msgstr "Megabajti. Dijeljeni poslužitelj obično će prekinuti vrlo veliku arhivu na pola puta; ograničenje to pretvara u poruku umjesto tihog neuspjeha."
 
-#: includes/class-zinn-connector-settings.php:243
+#: includes/class-zinn-connector-settings.php:247
 msgid "Detailed logging"
 msgstr "Detaljno bilježenje"
 
-#: includes/class-zinn-connector-settings.php:244
+#: includes/class-zinn-connector-settings.php:248
 msgid "Record what this plugin does, for support"
 msgstr "Zabilježite što ovaj priključak radi, radi podrške"
 
-#: includes/class-zinn-connector-settings.php:245
+#: includes/class-zinn-connector-settings.php:249
 msgid "Kept on this site, capped at the last 50 entries, and included in a diagnostics report. Turn it on before reproducing a problem."
 msgstr "Pohranjeno na ovom web-mjestu, ograničeno na zadnjih 50 unosa i uključeno u dijagnostički izvještaj. Uključite ga prije repliciranja problema."
 
-#: includes/class-zinn-connector-settings.php:251
+#: includes/class-zinn-connector-settings.php:255
 msgid "On uninstall"
 msgstr "Prilikom deinstalacije"
 
-#: includes/class-zinn-connector-settings.php:252
+#: includes/class-zinn-connector-settings.php:256
 msgid "Delete this plugin’s settings when it is uninstalled"
 msgstr "Izbrišite postavke ovog priključka kada se deinstalira"
 
-#: includes/class-zinn-connector-settings.php:253
+#: includes/class-zinn-connector-settings.php:257
 msgid "Uninstalling never revokes the application password — that is deliberate, so uninstalling to try something else does not break your publishing. Use Disconnect above if you want the credential gone."
 msgstr "Deinstalacija nikada ne opoziva zaporku aplikacije — to je namjerno, kako deinstalacija radi isprobavanja nečeg drugog ne bi prekinula Vaše objavljivanje. Upotrijebite „Prekini vezu” iznad ako želite da se vjerodajnica ukloni."
 
-#: includes/class-zinn-connector-settings.php:269
+#: includes/class-zinn-connector-settings.php:273
 msgid "The user we sign in as"
 msgstr "Korisnik pod kojim se prijavljujemo"
 
-#: includes/class-zinn-connector-settings.php:290
+#: includes/class-zinn-connector-settings.php:294
 msgid "The site’s default category"
 msgstr "Zadana kategorija web-mjesta"
 
-#: includes/class-zinn-connector-settings.php:339
+#: includes/class-zinn-connector-settings.php:343
 #: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "Ponovno povežite ovo web-mjesto"
 
-#: includes/class-zinn-connector-settings.php:339
-#: includes/class-zinn-connector-settings.php:373
+#: includes/class-zinn-connector-settings.php:343
+#: includes/class-zinn-connector-settings.php:377
 msgid "Connect this site"
 msgstr "Povežite ovu web-stranicu"
 
-#: includes/class-zinn-connector-settings.php:341
+#: includes/class-zinn-connector-settings.php:345
 msgid "Open your Zinn Digital® dashboard, go to Content → Other sites, and press “Get a pairing code”. Paste it below."
 msgstr "Otvorite svoju Zinn Digital® nadzornu ploču, idite na Sadržaj → Druge stranice i pritisnite „Zatražite kod za uparivanje”. Zalijepite ga u nastavku."
 
-#: includes/class-zinn-connector-settings.php:345
+#: includes/class-zinn-connector-settings.php:349
 msgid "Connecting again creates a fresh credential and leaves the old one in place — use Disconnect first if you want the old one gone."
 msgstr "Ponovno povezivanje stvara novu vjerodajnicu i ostavlja staru na mjestu — najprije upotrijebite Prekini vezu ako želite ukloniti staru."
 
-#: includes/class-zinn-connector-settings.php:355
+#: includes/class-zinn-connector-settings.php:359
 msgid "Pairing code"
 msgstr "Kôd za uparivanje"
 
-#: includes/class-zinn-connector-settings.php:368
+#: includes/class-zinn-connector-settings.php:372
 msgid "It expires thirty minutes after you generate it, and can only be used once."
 msgstr "Istječe trideset minuta nakon što ga generirate i može se upotrijebiti samo jednom."
 
-#: includes/class-zinn-connector-settings.php:388
+#: includes/class-zinn-connector-settings.php:392
 msgid "You are not allowed to connect this site."
 msgstr "Nije vam dopušteno povezati ovo web-mjesto."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:278
+#, php-format
+msgid "Last post sent to Zinn® Social: %s."
+msgstr "Zadnja objava poslana na Zinn® Social: %s."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:281
+#, php-format
+msgid "Zinn® Social did not recognise this hook address on %s. Make a new hook in your Zinn® Social dashboard and paste its address here."
+msgstr "Zinn® Social nije prepoznao ovu hook adresu na %s. Stvorite novi hook na svojoj Zinn® Social nadzornoj ploči i zalijepite njegovu adresu ovdje."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:284
+#, php-format
+msgid "Zinn® Social refused the last post on %s. Your plan may no longer include webhooks, or the hook has no connected channels. Your Zinn® Social dashboard says why."
+msgstr "Zinn® Social je odbio zadnju objavu dana %s. Vaš paket možda više ne uključuje webhookovi ili kuka nema povezanih kanala. Vaša Zinn® Social nadzorna ploča navodi razlog."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:287
+#, php-format
+msgid "Zinn® Social could not be reached on %s. The post will be tried again."
+msgstr "Povezivanje sa Zinn® Social nije uspjelo %s. Pokušat će se ponovno poslati objava."
+
+#: includes/class-zinn-connector-social.php:301
+msgid "Post to Zinn® Social on publish"
+msgstr "Objavite na Zinn® Social prilikom objavljivanja"
+
+#: includes/class-zinn-connector-social.php:302
+msgid "Each new post you publish is sent to Zinn® Social with its title, a short excerpt and its link, and Zinn® Social posts it to the channels you chose there. Updates to a post are never sent again."
+msgstr "Svaka nova objava koju objavite šalje se na Zinn® Social sa svojim naslovom, kratkim izvatkom i svojom poveznicom, a Zinn® Social je objavljuje na kanalima koje ste ondje odabrali. Ažuriranja objave nikada se više ne šalju."
+
+#: includes/class-zinn-connector-social.php:308
+msgid "Send new posts to Zinn® Social"
+msgstr "Pošaljite nove objave na Zinn® Social"
+
+#: includes/class-zinn-connector-social.php:315
+msgid "Hook address"
+msgstr "Adresa kuke"
+
+#: includes/class-zinn-connector-social.php:316
+msgid "In your Zinn® Social dashboard open Webhooks, make an inbound hook with the channels and the mode you want (draft, queue or post now), and paste its address here. Webhooks are part of the Pro and Agency plans."
+msgstr "U svojoj Zinn® Social nadzornoj ploči otvorite Webhookovi, stvorite dolazni hook sa željenim kanalima i načinom rada (skica, red čekanja ili objavi sada) i zalijepite njegovu adresu ovdje. Webhookovi su dio paketa Pro i Agencija."
+
+#: includes/class-zinn-connector-social.php:323
+msgid "Post types"
+msgstr "Vrste objava"
+
+#: includes/class-zinn-connector-social.php:324
+msgid "Only these types are sent."
+msgstr "Šalju se samo ove vrste."
+
+#: includes/class-zinn-connector-social.php:332
+msgid "Categories"
+msgstr "Kategorije"
+
+#: includes/class-zinn-connector-social.php:333
+msgid "Only posts in one of these categories are sent. Leave empty to send every category."
+msgstr "Šalju se samo objave u jednoj od ovih kategorija. Ostavite prazno kako biste poslali svaku kategoriju."
 
 #: includes/class-zinn-connector-status.php:61
 msgid "This site is not connected to Zinn Digital®."

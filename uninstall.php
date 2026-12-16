@@ -52,6 +52,7 @@ const ZINN_CONNECTOR_UNINSTALL_OPTIONAL = array(
 	'zinn_connector_settings_schema',
 	'zinn_connector_backup_token',
 	'zinn_connector_log',
+	'zinn_connector_social_last',
 );
 
 /**

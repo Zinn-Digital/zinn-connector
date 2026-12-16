@@ -340,26 +340,26 @@ msgstr "Zinn Digital® tidak dapat menerima laporan saat ini — kendala ada di 
 msgid "The report was refused (HTTP %d). Copy it above and open a ticket, quoting that number."
 msgstr "Laporan ditolak (HTTP %d). Salin di atas dan buat tiket dengan menyebutkan nomor tersebut."
 
-#: includes/class-zinn-connector-guard.php:156
+#: includes/class-zinn-connector-guard.php:158
 msgid "This site’s owner has turned off image uploads for Zinn Digital® in the Zinn® Connector settings."
 msgstr "Pemilik situs ini telah menonaktifkan unggahan gambar untuk Zinn Digital® di pengaturan Zinn® Connector."
 
-#: includes/class-zinn-connector-guard.php:169
-msgid "Zinn Digital® can only read this site’s plugins, themes, settings and users. Make changes to them in wp-admin."
-msgstr "Zinn Digital® hanya dapat membaca plugin, tema, pengaturan, dan pengguna situs ini. Lakukan perubahan pada item tersebut di wp-admin."
-
-#: includes/class-zinn-connector-guard.php:180
+#: includes/class-zinn-connector-guard.php:179
 msgid "This site’s owner has turned off edits to existing articles for Zinn Digital® in the Zinn® Connector settings."
 msgstr "Pemilik situs ini telah menonaktifkan pengeditan pada artikel yang ada untuk Zinn Digital® di pengaturan Zinn® Connector."
 
+#: includes/class-zinn-connector-guard.php:239
+msgid "Zinn Digital® can only read this site’s plugins, themes, settings and users. Make changes to them in wp-admin."
+msgstr "Zinn Digital® hanya dapat membaca plugin, tema, pengaturan, dan pengguna situs ini. Lakukan perubahan pada item tersebut di wp-admin."
+
 #. translators: %s: the title of the article that was published.
-#: includes/class-zinn-connector-guard.php:228
+#: includes/class-zinn-connector-guard.php:300
 #, php-format
 msgid "New article on your site: %s"
 msgstr "Artikel baru di situs Anda: %s"
 
 #. translators: 1: article title, 2: link to edit it, 3: its status.
-#: includes/class-zinn-connector-guard.php:233
+#: includes/class-zinn-connector-guard.php:305
 #, php-format
 msgid ""
 "Zinn Digital® has added an article to your site.\n"
@@ -438,7 +438,7 @@ msgid "Connector"
 msgstr "Konektor"
 
 #: includes/class-zinn-connector-settings.php:61
-#: includes/class-zinn-connector-settings.php:81
+#: includes/class-zinn-connector-settings.php:85
 msgid "Connection"
 msgstr "Koneksi"
 
@@ -447,199 +447,264 @@ msgid "Publishing"
 msgstr "Menerbitkan"
 
 #: includes/class-zinn-connector-settings.php:69
-#: includes/class-zinn-connector-settings.php:196
+#: includes/class-zinn-connector-settings.php:200
 msgid "Backups"
 msgstr "Cadangan"
 
 #: includes/class-zinn-connector-settings.php:73
+#: includes/class-zinn-connector-social.php:307
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-connector-settings.php:77
 msgid "Advanced"
 msgstr "Tingkat Lanjut"
 
-#: includes/class-zinn-connector-settings.php:89
+#: includes/class-zinn-connector-settings.php:93
 msgid "Check the connection now"
 msgstr "Periksa koneksi sekarang"
 
-#: includes/class-zinn-connector-settings.php:94
+#: includes/class-zinn-connector-settings.php:98
 msgid "Disconnect this site"
 msgstr "Putuskan sambungan situs ini"
 
-#: includes/class-zinn-connector-settings.php:96
+#: includes/class-zinn-connector-settings.php:100
 msgid "This revokes the credential Zinn Digital® uses, so we can no longer publish to this site. Anything already published stays. Continue?"
 msgstr "Ini akan mencabut kredensial yang digunakan Zinn Digital®, sehingga kami tidak dapat lagi memublikasikan ke situs ini. Semua yang sudah dipublikasikan akan tetap ada. Lanjutkan?"
 
-#: includes/class-zinn-connector-settings.php:123
+#: includes/class-zinn-connector-settings.php:127
 msgid "What we may do on this site"
 msgstr "Apa yang dapat kami lakukan di situs ini"
 
-#: includes/class-zinn-connector-settings.php:124
+#: includes/class-zinn-connector-settings.php:128
 msgid "The credential we hold is an ordinary WordPress application password, so WordPress itself decides what is possible. These narrow it further, on your side."
 msgstr "Kredensial yang kami simpan adalah kata sandi aplikasi WordPress biasa, jadi WordPress itu sendiri yang menentukan apa yang dimungkinkan. Hal-hal ini mempersempitnya lebih jauh, di sisi Anda."
 
-#: includes/class-zinn-connector-settings.php:129
+#: includes/class-zinn-connector-settings.php:133
 msgid "Publish articles as"
 msgstr "Publikasikan artikel sebagai"
 
-#: includes/class-zinn-connector-settings.php:130
+#: includes/class-zinn-connector-settings.php:134
 msgid "Choose “a draft” if you would rather read everything before it goes live."
 msgstr "Pilih \"draf\" jika Anda lebih suka membaca semuanya sebelum dipublikasikan."
 
-#: includes/class-zinn-connector-settings.php:132
+#: includes/class-zinn-connector-settings.php:136
 msgid "Published straight away"
 msgstr "Segera diterbitkan"
 
-#: includes/class-zinn-connector-settings.php:133
+#: includes/class-zinn-connector-settings.php:137
 msgid "A draft, for me to review"
 msgstr "Draf, untuk saya tinjau"
 
-#: includes/class-zinn-connector-settings.php:134
+#: includes/class-zinn-connector-settings.php:138
 msgid "Pending review"
 msgstr "Menunggu peninjauan"
 
-#: includes/class-zinn-connector-settings.php:135
+#: includes/class-zinn-connector-settings.php:139
 msgid "Scheduled, using the date we send"
 msgstr "Dijadwalkan, menggunakan tanggal yang kami kirim"
 
-#: includes/class-zinn-connector-settings.php:142
+#: includes/class-zinn-connector-settings.php:146
 msgid "Show the author as"
 msgstr "Tampilkan penulis sebagai"
 
-#: includes/class-zinn-connector-settings.php:143
+#: includes/class-zinn-connector-settings.php:147
 msgid "Which of your users appears as the author. This does not change who we sign in as."
 msgstr "Pengguna Anda yang mana yang ditampilkan sebagai penulis. Ini tidak mengubah identitas akun yang digunakan untuk masuk."
 
-#: includes/class-zinn-connector-settings.php:150
+#: includes/class-zinn-connector-settings.php:154
 msgid "Put articles in"
 msgstr "Masukkan artikel ke"
 
-#: includes/class-zinn-connector-settings.php:157
+#: includes/class-zinn-connector-settings.php:161
 msgid "Allow images"
 msgstr "Izinkan gambar"
 
-#: includes/class-zinn-connector-settings.php:158
+#: includes/class-zinn-connector-settings.php:162
 msgid "Let Zinn Digital® upload images into this site’s media library"
 msgstr "Izinkan Zinn Digital® mengunggah gambar ke pustaka media situs ini"
 
-#: includes/class-zinn-connector-settings.php:159
+#: includes/class-zinn-connector-settings.php:163
 msgid "Turn this off and articles arrive without their images. Nothing already uploaded is removed."
 msgstr "Matikan ini dan artikel akan masuk tanpa gambarnya. Tidak ada yang sudah diunggah yang akan dihapus."
 
-#: includes/class-zinn-connector-settings.php:165
+#: includes/class-zinn-connector-settings.php:169
 msgid "Allow edits"
 msgstr "Izinkan pengeditan"
 
-#: includes/class-zinn-connector-settings.php:166
+#: includes/class-zinn-connector-settings.php:170
 msgid "Let Zinn Digital® update an article it published before"
 msgstr "Izinkan Zinn Digital® memperbarui artikel yang telah dipublikasikan sebelumnya"
 
-#: includes/class-zinn-connector-settings.php:167
+#: includes/class-zinn-connector-settings.php:171
 msgid "Used for corrections and re-optimisation. It never touches anything you wrote yourself."
 msgstr "Digunakan untuk koreksi dan pengoptimalan ulang. Ini tidak pernah mengubah apa pun yang Anda tulis sendiri."
 
-#: includes/class-zinn-connector-settings.php:173
+#: includes/class-zinn-connector-settings.php:177
 msgid "Tell me when something is published"
 msgstr "Beri tahu saya jika ada sesuatu yang diterbitkan"
 
-#: includes/class-zinn-connector-settings.php:174
+#: includes/class-zinn-connector-settings.php:178
 msgid "Leave blank for no email. One message per article, from your own site."
 msgstr "Biarkan kosong jika tidak ingin menerima email. Satu pesan per artikel, dari situs Anda sendiri."
 
-#: includes/class-zinn-connector-settings.php:190
+#: includes/class-zinn-connector-settings.php:194
 msgid "Off-site backups"
 msgstr "Cadangan di luar lokasi"
 
-#: includes/class-zinn-connector-settings.php:191
+#: includes/class-zinn-connector-settings.php:195
 msgid "This site sends its own backup straight to Zinn® storage. Nothing passes through our servers on the way."
 msgstr "Situs ini mengirimkan cadangannya sendiri langsung ke penyimpanan Zinn®. Tidak ada yang melewati server kami dalam prosesnya."
 
-#: includes/class-zinn-connector-settings.php:197
+#: includes/class-zinn-connector-settings.php:201
 msgid "Back this site up to Zinn Digital®"
 msgstr "Cadangkan situs ini ke Zinn Digital®"
 
-#: includes/class-zinn-connector-settings.php:204
+#: includes/class-zinn-connector-settings.php:208
 msgid "Backup token"
 msgstr "Token cadangan"
 
-#: includes/class-zinn-connector-settings.php:205
+#: includes/class-zinn-connector-settings.php:209
 msgid "Paste the token shown on this site’s Backups tab in your Zinn Digital® dashboard when you chose the plugin connection. It is shown there only once; saving the connection again issues a new one."
 msgstr "Tempelkan token yang ditampilkan pada tab Pencadangan situs ini di dasbor Zinn Digital® Anda saat Anda memilih koneksi plugin. Token tersebut hanya ditampilkan sekali di sana; menyimpan ulang koneksi akan menerbitkan token baru."
 
-#: includes/class-zinn-connector-settings.php:213
+#: includes/class-zinn-connector-settings.php:217
 msgid "Leave these out"
 msgstr "Abaikan ini"
 
-#: includes/class-zinn-connector-settings.php:214
+#: includes/class-zinn-connector-settings.php:218
 msgid "One path per line, relative to wp-content — for example <code>cache</code> or <code>uploads/backups</code>. Caches and other backup plugins’ folders are the usual candidates."
 msgstr "Satu jalur per baris, relatif terhadap wp-content — misalnya <code>cache</code> atau <code>uploads/backups</code>. Cache dan folder plugin pencadangan lainnya adalah kandidat umum."
 
-#: includes/class-zinn-connector-settings.php:222
+#: includes/class-zinn-connector-settings.php:226
 msgid "Stop if the archive would exceed"
 msgstr "Hentikan jika arsip akan melebihi"
 
-#: includes/class-zinn-connector-settings.php:223
+#: includes/class-zinn-connector-settings.php:227
 msgid "Megabytes. A shared host will usually kill a very large archive part-way; a bound turns that into a message instead of a silent failure."
 msgstr "Megabita. Layanan hosting bersama biasanya akan menghentikan arsip yang sangat besar di tengah jalan; batasan akan mengubahnya menjadi pesan alih-alih kegagalan tanpa peringatan."
 
-#: includes/class-zinn-connector-settings.php:243
+#: includes/class-zinn-connector-settings.php:247
 msgid "Detailed logging"
 msgstr "Pencatatan detail"
 
-#: includes/class-zinn-connector-settings.php:244
+#: includes/class-zinn-connector-settings.php:248
 msgid "Record what this plugin does, for support"
 msgstr "Catat tindakan plugin ini, untuk keperluan dukungan"
 
-#: includes/class-zinn-connector-settings.php:245
+#: includes/class-zinn-connector-settings.php:249
 msgid "Kept on this site, capped at the last 50 entries, and included in a diagnostics report. Turn it on before reproducing a problem."
 msgstr "Disimpan di situs ini, dibatasi hingga 50 entri terakhir, dan disertakan dalam laporan diagnostik. Aktifkan sebelum mereproduksi masalah."
 
-#: includes/class-zinn-connector-settings.php:251
+#: includes/class-zinn-connector-settings.php:255
 msgid "On uninstall"
 msgstr "Saat menghapus instalasi"
 
-#: includes/class-zinn-connector-settings.php:252
+#: includes/class-zinn-connector-settings.php:256
 msgid "Delete this plugin’s settings when it is uninstalled"
 msgstr "Hapus pengaturan plugin ini saat dicopot pemasangannya"
 
-#: includes/class-zinn-connector-settings.php:253
+#: includes/class-zinn-connector-settings.php:257
 msgid "Uninstalling never revokes the application password — that is deliberate, so uninstalling to try something else does not break your publishing. Use Disconnect above if you want the credential gone."
 msgstr "Mencopot pemasangan tidak pernah mencabut kata sandi aplikasi — ini disengaja, sehingga mencopot pemasangan untuk mencoba hal lain tidak menghentikan penerbitan Anda. Gunakan Putuskan Sambungan di atas jika Anda ingin kredensial dihapus."
 
-#: includes/class-zinn-connector-settings.php:269
+#: includes/class-zinn-connector-settings.php:273
 msgid "The user we sign in as"
 msgstr "Pengguna yang kita gunakan untuk masuk"
 
-#: includes/class-zinn-connector-settings.php:290
+#: includes/class-zinn-connector-settings.php:294
 msgid "The site’s default category"
 msgstr "Kategori bawaan situs"
 
-#: includes/class-zinn-connector-settings.php:339
+#: includes/class-zinn-connector-settings.php:343
 #: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "Hubungkan kembali situs ini"
 
-#: includes/class-zinn-connector-settings.php:339
-#: includes/class-zinn-connector-settings.php:373
+#: includes/class-zinn-connector-settings.php:343
+#: includes/class-zinn-connector-settings.php:377
 msgid "Connect this site"
 msgstr "Hubungkan situs ini"
 
-#: includes/class-zinn-connector-settings.php:341
+#: includes/class-zinn-connector-settings.php:345
 msgid "Open your Zinn Digital® dashboard, go to Content → Other sites, and press “Get a pairing code”. Paste it below."
 msgstr "Buka dasbor Zinn Digital® Anda, buka Konten → Situs lainnya, dan tekan “Dapatkan kode penyambungan”. Tempelkan di bawah."
 
-#: includes/class-zinn-connector-settings.php:345
+#: includes/class-zinn-connector-settings.php:349
 msgid "Connecting again creates a fresh credential and leaves the old one in place — use Disconnect first if you want the old one gone."
 msgstr "Menghubungkan kembali akan membuat kredensial baru dan membiarkan kredensial lama tetap ada — gunakan Putuskan koneksi terlebih dahulu jika Anda ingin menghapus kredensial lama."
 
-#: includes/class-zinn-connector-settings.php:355
+#: includes/class-zinn-connector-settings.php:359
 msgid "Pairing code"
 msgstr "Kode penyandingan"
 
-#: includes/class-zinn-connector-settings.php:368
+#: includes/class-zinn-connector-settings.php:372
 msgid "It expires thirty minutes after you generate it, and can only be used once."
 msgstr "Masa berlakunya habis tiga puluh menit setelah Anda membuatnya, dan hanya dapat digunakan satu kali."
 
-#: includes/class-zinn-connector-settings.php:388
+#: includes/class-zinn-connector-settings.php:392
 msgid "You are not allowed to connect this site."
 msgstr "Anda tidak diizinkan untuk menghubungkan situs ini."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:278
+#, php-format
+msgid "Last post sent to Zinn® Social: %s."
+msgstr "Pos terakhir yang dikirim ke Zinn® Social: %s."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:281
+#, php-format
+msgid "Zinn® Social did not recognise this hook address on %s. Make a new hook in your Zinn® Social dashboard and paste its address here."
+msgstr "Zinn® Social tidak mengenali alamat hook ini di %s. Buat hook baru di dasbor Zinn® Social Anda dan tempel alamatnya di sini."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:284
+#, php-format
+msgid "Zinn® Social refused the last post on %s. Your plan may no longer include webhooks, or the hook has no connected channels. Your Zinn® Social dashboard says why."
+msgstr "Zinn® Social menolak kiriman terakhir pada %s. Paket Anda mungkin tidak lagi menyertakan webhook, atau hook tidak memiliki saluran yang terhubung. Dasbor Zinn® Social Anda menyatakan alasannya."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:287
+#, php-format
+msgid "Zinn® Social could not be reached on %s. The post will be tried again."
+msgstr "Zinn® Social tidak dapat dijangkau pada %s. Pos akan dicoba lagi."
+
+#: includes/class-zinn-connector-social.php:301
+msgid "Post to Zinn® Social on publish"
+msgstr "Posting ke Zinn® Social saat diterbitkan"
+
+#: includes/class-zinn-connector-social.php:302
+msgid "Each new post you publish is sent to Zinn® Social with its title, a short excerpt and its link, and Zinn® Social posts it to the channels you chose there. Updates to a post are never sent again."
+msgstr "Setiap pos baru yang Anda terbitkan dikirim ke Zinn® Social beserta judul, kutipan singkat, dan tautannya, lalu Zinn® Social mengeposkannya ke saluran yang Anda pilih di sana. Pembaruan pada suatu pos tidak akan pernah dikirim lagi."
+
+#: includes/class-zinn-connector-social.php:308
+msgid "Send new posts to Zinn® Social"
+msgstr "Kirim pos baru ke Zinn® Social"
+
+#: includes/class-zinn-connector-social.php:315
+msgid "Hook address"
+msgstr "Alamat hook"
+
+#: includes/class-zinn-connector-social.php:316
+msgid "In your Zinn® Social dashboard open Webhooks, make an inbound hook with the channels and the mode you want (draft, queue or post now), and paste its address here. Webhooks are part of the Pro and Agency plans."
+msgstr "Di dasbor Zinn® Social Anda, buka Webhook, buat hook masuk dengan saluran dan mode yang Anda inginkan (draf, antrean, atau posting sekarang), dan tempelkan alamatnya di sini. Webhook adalah bagian dari paket Pro dan Agensi."
+
+#: includes/class-zinn-connector-social.php:323
+msgid "Post types"
+msgstr "Tipe postingan"
+
+#: includes/class-zinn-connector-social.php:324
+msgid "Only these types are sent."
+msgstr "Hanya jenis ini yang dikirim."
+
+#: includes/class-zinn-connector-social.php:332
+msgid "Categories"
+msgstr "Kategori"
+
+#: includes/class-zinn-connector-social.php:333
+msgid "Only posts in one of these categories are sent. Leave empty to send every category."
+msgstr "Hanya pos di salah satu kategori ini yang dikirim. Biarkan kosong untuk mengirim setiap kategori."
 
 #: includes/class-zinn-connector-status.php:61
 msgid "This site is not connected to Zinn Digital®."

@@ -7,7 +7,7 @@ Tags: auto post, publishing, backup, application passwords, seo
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.5.24
+Stable tag: 1.5.25
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -21,9 +21,9 @@ If you write your articles in Zinn Digital® and this WordPress site is hosted s
 
 Paste a pairing code from your Zinn Digital® dashboard and the plugin creates a WordPress **application password** for itself and hands it to Zinn Digital®. You never see or copy the credential, so it cannot be pasted into the wrong window or left in a support ticket.
 
-The plugin does not change your site. It adds no endpoint, no shortcode and nothing to your public pages, and it makes no outbound request at all until you pair it.
+The plugin does not change your site. It adds no endpoint, no shortcode and nothing to your public pages, and it makes no outbound request at all until you pair it or switch on Post to Zinn® Social.
 
-Everything it sends is listed under **External services** below. In short: one request when you press Connect, a connection-status check for its own screen, and — only if you switch scheduled backups on in your Zinn Digital® dashboard — an hourly check for a due backup, plus the upload itself when one is due.
+Everything it sends is listed under **External services** below. In short: one request when you press Connect, a connection-status check for its own screen, and — only if you switch scheduled backups on in your Zinn Digital® dashboard — an hourly check for a due backup, plus the upload itself when one is due — and, only if you switch on Post to Zinn® Social, one request per newly published post.
 
 = What you can do with it =
 
@@ -33,6 +33,7 @@ Everything it sends is listed under **External services** below. In short: one r
 * **See whether the connection works.** The status panel says whether the site is paired and, when something is wrong, what is wrong and what to do about it — with a button to check again.
 * **Disconnect for real.** "Disconnect this site" deletes the application password, so the credential Zinn Digital® holds stops working at once.
 * **Back the site up off-site (optional).** Files and database are archived and streamed in fixed-size chunks straight to object storage, so memory use does not grow with the site. Leave folders out, set a size limit, and a backup is skipped rather than started when the disk has no room for it.
+* **Post new articles to social media (optional).** Switch on Post to Zinn® Social, paste a hook address from your Zinn® Social dashboard, and each new post of the types and categories you pick is sent once to Zinn® Social, which drafts, queues or posts it on the channels you chose there.
 * **Ask for help without exposing secrets.** A support report shows you the exact, already-redacted payload before anything is sent.
 * **Use it in your language.** Every screen is translated into 58 languages, right-to-left included.
 
@@ -110,9 +111,17 @@ published to this site. It is useless without that service, and it only ever tal
   settings or users: those changes are yours to make in wp-admin.
 * **Update checks.** The plugin asks Zinn Digital® whether a newer version of itself exists.
   Only the plugin's own slug and version are sent.
+* **Post to Zinn® Social on publish — only after you switch it on and paste a hook address on the
+  plugin's Zinn® Social tab.** When you then publish a new post of a type (and, if you chose
+  some, a category) you selected, a WordPress cron event sends that post's **title, a short
+  excerpt and its address** to `https://api.zinndigital.com/v1/social/hooks/<your hook>`, once.
+  Zinn® Social then makes a draft, queues it or posts it to the social channels you chose for
+  that hook. Updates to a post, password-protected posts, imported posts and back-dated posts
+  are never sent.
 
-**No content, visitor data or analytics are transmitted.** The plugin makes no outbound request
-of any kind until you pair it.
+**No visitor data or analytics are transmitted, and no post content leaves your site unless you
+switch on Post to Zinn® Social.** The plugin makes no outbound request of any kind until you pair
+it or switch that on.
 
 Service terms: https://zinndigital.com/legal/terms
 Privacy policy: https://zinndigital.com/legal/privacy
@@ -199,6 +208,9 @@ Digital® and it happens **after** the page has been sent to the visitor, so it 
 anybody. With backups off, the plugin never runs on a front-end request.
 
 == Changelog ==
+
+= 1.5.25 =
+* New: Post to Zinn® Social on publish. Each new post of the types and categories you pick is sent once to a Zinn® Social inbound hook (draft, queue or post now on the channels chosen there).
 
 = 1.5.24 =
 * Tested up to WordPress 7.2.

@@ -5,7 +5,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: vi\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Domain: zinn-connector\n"
 "X-Generator: scripts/wp-i18n-translate.py\n"
 
@@ -180,7 +180,8 @@ msgstr "Tệp đó đã được xuất từ một plugin khác (%s), vì vậy 
 #, php-format
 msgid "%d setting imported. Passwords and API keys are never in an export, so enter those again."
 msgid_plural "%d settings imported. Passwords and API keys are never in an export, so enter those again."
-msgstr[0] "Đã nhập %d cài đặt. Mật khẩu và khóa API không bao giờ có trong tệp xuất, vì vậy vui lòng nhập lại các thông tin đó."
+msgstr[0] "Đã nhập %d cài đặt. Mật khẩu và khóa API không bao giờ có trong tệp xuất, vì vậy hãy nhập lại chúng."
+msgstr[1] "Đã nhập %d cài đặt. Mật khẩu và khóa API không bao giờ có trong tệp xuất, vì vậy hãy nhập lại chúng."
 
 #. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
 #: includes/class-zinn-connector-backup.php:213
@@ -340,26 +341,26 @@ msgstr "Zinn Digital® hiện không thể chấp nhận báo cáo — lỗi là
 msgid "The report was refused (HTTP %d). Copy it above and open a ticket, quoting that number."
 msgstr "Báo cáo đã bị từ chối (HTTP %d). Hãy sao chép nó ở trên và mở một phiếu hỗ trợ, kèm theo số đó."
 
-#: includes/class-zinn-connector-guard.php:156
+#: includes/class-zinn-connector-guard.php:158
 msgid "This site’s owner has turned off image uploads for Zinn Digital® in the Zinn® Connector settings."
 msgstr "Chủ sở hữu trang web này đã tắt tính năng tải lên hình ảnh cho Zinn Digital® trong phần cài đặt của Zinn® Connector."
 
-#: includes/class-zinn-connector-guard.php:169
-msgid "Zinn Digital® can only read this site’s plugins, themes, settings and users. Make changes to them in wp-admin."
-msgstr "Zinn Digital® chỉ có thể đọc các plugin, giao diện, cài đặt và người dùng của trang web này. Hãy thực hiện các thay đổi đối với chúng trong wp-admin."
-
-#: includes/class-zinn-connector-guard.php:180
+#: includes/class-zinn-connector-guard.php:179
 msgid "This site’s owner has turned off edits to existing articles for Zinn Digital® in the Zinn® Connector settings."
 msgstr "Chủ sở hữu trang web này đã tắt tính năng chỉnh sửa các bài viết hiện có cho Zinn Digital® trong phần cài đặt Zinn® Connector."
 
+#: includes/class-zinn-connector-guard.php:239
+msgid "Zinn Digital® can only read this site’s plugins, themes, settings and users. Make changes to them in wp-admin."
+msgstr "Zinn Digital® chỉ có thể đọc các plugin, giao diện, cài đặt và người dùng của trang web này. Hãy thực hiện các thay đổi đối với chúng trong wp-admin."
+
 #. translators: %s: the title of the article that was published.
-#: includes/class-zinn-connector-guard.php:228
+#: includes/class-zinn-connector-guard.php:300
 #, php-format
 msgid "New article on your site: %s"
 msgstr "Bài viết mới trên trang web của bạn: %s"
 
 #. translators: 1: article title, 2: link to edit it, 3: its status.
-#: includes/class-zinn-connector-guard.php:233
+#: includes/class-zinn-connector-guard.php:305
 #, php-format
 msgid ""
 "Zinn Digital® has added an article to your site.\n"
@@ -438,7 +439,7 @@ msgid "Connector"
 msgstr "Trình kết nối"
 
 #: includes/class-zinn-connector-settings.php:61
-#: includes/class-zinn-connector-settings.php:81
+#: includes/class-zinn-connector-settings.php:85
 msgid "Connection"
 msgstr "Kết nối"
 
@@ -447,199 +448,264 @@ msgid "Publishing"
 msgstr "Đang đăng"
 
 #: includes/class-zinn-connector-settings.php:69
-#: includes/class-zinn-connector-settings.php:196
+#: includes/class-zinn-connector-settings.php:200
 msgid "Backups"
 msgstr "Bản sao lưu"
 
 #: includes/class-zinn-connector-settings.php:73
+#: includes/class-zinn-connector-social.php:307
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-connector-settings.php:77
 msgid "Advanced"
 msgstr "Nâng cao"
 
-#: includes/class-zinn-connector-settings.php:89
+#: includes/class-zinn-connector-settings.php:93
 msgid "Check the connection now"
 msgstr "Kiểm tra kết nối ngay"
 
-#: includes/class-zinn-connector-settings.php:94
+#: includes/class-zinn-connector-settings.php:98
 msgid "Disconnect this site"
 msgstr "Ngắt kết nối trang web này"
 
-#: includes/class-zinn-connector-settings.php:96
+#: includes/class-zinn-connector-settings.php:100
 msgid "This revokes the credential Zinn Digital® uses, so we can no longer publish to this site. Anything already published stays. Continue?"
 msgstr "Thao tác này sẽ thu hồi thông tin xác thực mà Zinn Digital® sử dụng, vì vậy chúng tôi không thể đăng lên trang web này nữa. Mọi nội dung đã đăng vẫn được giữ nguyên. Bạn có muốn tiếp tục không?"
 
-#: includes/class-zinn-connector-settings.php:123
+#: includes/class-zinn-connector-settings.php:127
 msgid "What we may do on this site"
 msgstr "Những gì chúng tôi có thể làm trên trang web này"
 
-#: includes/class-zinn-connector-settings.php:124
+#: includes/class-zinn-connector-settings.php:128
 msgid "The credential we hold is an ordinary WordPress application password, so WordPress itself decides what is possible. These narrow it further, on your side."
 msgstr "Thông tin xác thực mà chúng tôi nắm giữ là mật khẩu ứng dụng WordPress thông thường, vì vậy chính WordPress sẽ quyết định những gì có thể thực hiện. Những điều này sẽ thu hẹp phạm vi hơn nữa về phía bạn."
 
-#: includes/class-zinn-connector-settings.php:129
+#: includes/class-zinn-connector-settings.php:133
 msgid "Publish articles as"
 msgstr "Đăng bài viết dưới tên"
 
-#: includes/class-zinn-connector-settings.php:130
+#: includes/class-zinn-connector-settings.php:134
 msgid "Choose “a draft” if you would rather read everything before it goes live."
 msgstr "Chọn “bản nháp” nếu bạn muốn đọc lại mọi thứ trước khi xuất bản."
 
-#: includes/class-zinn-connector-settings.php:132
+#: includes/class-zinn-connector-settings.php:136
 msgid "Published straight away"
 msgstr "Đã xuất bản ngay"
 
-#: includes/class-zinn-connector-settings.php:133
+#: includes/class-zinn-connector-settings.php:137
 msgid "A draft, for me to review"
 msgstr "Một bản nháp, để tôi xem lại"
 
-#: includes/class-zinn-connector-settings.php:134
+#: includes/class-zinn-connector-settings.php:138
 msgid "Pending review"
 msgstr "Đang chờ xem xét"
 
-#: includes/class-zinn-connector-settings.php:135
+#: includes/class-zinn-connector-settings.php:139
 msgid "Scheduled, using the date we send"
 msgstr "Đã lên lịch, sử dụng ngày chúng tôi gửi"
 
-#: includes/class-zinn-connector-settings.php:142
+#: includes/class-zinn-connector-settings.php:146
 msgid "Show the author as"
 msgstr "Hiển thị tác giả là"
 
-#: includes/class-zinn-connector-settings.php:143
+#: includes/class-zinn-connector-settings.php:147
 msgid "Which of your users appears as the author. This does not change who we sign in as."
 msgstr "Người dùng nào của bạn xuất hiện với tư cách là tác giả. Điều này không làm thay đổi việc chúng tôi đăng nhập bằng tài khoản nào."
 
-#: includes/class-zinn-connector-settings.php:150
+#: includes/class-zinn-connector-settings.php:154
 msgid "Put articles in"
 msgstr "Đưa bài viết vào"
 
-#: includes/class-zinn-connector-settings.php:157
+#: includes/class-zinn-connector-settings.php:161
 msgid "Allow images"
 msgstr "Cho phép hình ảnh"
 
-#: includes/class-zinn-connector-settings.php:158
+#: includes/class-zinn-connector-settings.php:162
 msgid "Let Zinn Digital® upload images into this site’s media library"
 msgstr "Cho phép Zinn Digital® tải hình ảnh lên thư viện đa phương tiện của trang web này"
 
-#: includes/class-zinn-connector-settings.php:159
+#: includes/class-zinn-connector-settings.php:163
 msgid "Turn this off and articles arrive without their images. Nothing already uploaded is removed."
 msgstr "Tắt tính năng này và các bài viết sẽ được chuyển đến mà không có hình ảnh. Những gì đã được tải lên sẽ không bị xóa."
 
-#: includes/class-zinn-connector-settings.php:165
+#: includes/class-zinn-connector-settings.php:169
 msgid "Allow edits"
 msgstr "Cho phép chỉnh sửa"
 
-#: includes/class-zinn-connector-settings.php:166
+#: includes/class-zinn-connector-settings.php:170
 msgid "Let Zinn Digital® update an article it published before"
 msgstr "Cho phép Zinn Digital® cập nhật bài viết đã xuất bản trước đó"
 
-#: includes/class-zinn-connector-settings.php:167
+#: includes/class-zinn-connector-settings.php:171
 msgid "Used for corrections and re-optimisation. It never touches anything you wrote yourself."
 msgstr "Được dùng để sửa lỗi và tối ưu hóa lại. Tính năng này không bao giờ can thiệp vào bất cứ nội dung nào bạn tự viết."
 
-#: includes/class-zinn-connector-settings.php:173
+#: includes/class-zinn-connector-settings.php:177
 msgid "Tell me when something is published"
 msgstr "Báo cho tôi biết khi có nội dung được xuất bản"
 
-#: includes/class-zinn-connector-settings.php:174
+#: includes/class-zinn-connector-settings.php:178
 msgid "Leave blank for no email. One message per article, from your own site."
 msgstr "Để trống nếu không muốn nhận email. Một thông báo cho mỗi bài viết, từ chính trang web của bạn."
 
-#: includes/class-zinn-connector-settings.php:190
+#: includes/class-zinn-connector-settings.php:194
 msgid "Off-site backups"
 msgstr "Bản sao lưu ngoài trang web"
 
-#: includes/class-zinn-connector-settings.php:191
+#: includes/class-zinn-connector-settings.php:195
 msgid "This site sends its own backup straight to Zinn® storage. Nothing passes through our servers on the way."
 msgstr "Trang web này gửi bản sao lưu của chính nó trực tiếp đến bộ lưu trữ Zinn®. Không có gì đi qua các máy chủ của chúng tôi trên đường đi."
 
-#: includes/class-zinn-connector-settings.php:197
+#: includes/class-zinn-connector-settings.php:201
 msgid "Back this site up to Zinn Digital®"
 msgstr "Sao lưu trang web này vào Zinn Digital®"
 
-#: includes/class-zinn-connector-settings.php:204
+#: includes/class-zinn-connector-settings.php:208
 msgid "Backup token"
 msgstr "Mã dự phòng"
 
-#: includes/class-zinn-connector-settings.php:205
+#: includes/class-zinn-connector-settings.php:209
 msgid "Paste the token shown on this site’s Backups tab in your Zinn Digital® dashboard when you chose the plugin connection. It is shown there only once; saving the connection again issues a new one."
 msgstr "Dán mã thông báo hiển thị trên tab Bản sao lưu của trang web này trong bảng điều khiển Zinn Digital® của bạn khi bạn chọn kết nối plugin. Nó chỉ được hiển thị ở đó một lần; việc lưu lại kết nối sẽ cấp một mã mới."
 
-#: includes/class-zinn-connector-settings.php:213
+#: includes/class-zinn-connector-settings.php:217
 msgid "Leave these out"
 msgstr "Bỏ qua các mục này"
 
-#: includes/class-zinn-connector-settings.php:214
+#: includes/class-zinn-connector-settings.php:218
 msgid "One path per line, relative to wp-content — for example <code>cache</code> or <code>uploads/backups</code>. Caches and other backup plugins’ folders are the usual candidates."
 msgstr "Mỗi dòng một đường dẫn, tương đối với wp-content — ví dụ <code>cache</code> hoặc <code>uploads/backups</code>. Bộ nhớ đệm và các thư mục của plugin sao lưu khác là những lựa chọn phổ biến."
 
-#: includes/class-zinn-connector-settings.php:222
+#: includes/class-zinn-connector-settings.php:226
 msgid "Stop if the archive would exceed"
 msgstr "Dừng nếu bản lưu trữ vượt quá"
 
-#: includes/class-zinn-connector-settings.php:223
+#: includes/class-zinn-connector-settings.php:227
 msgid "Megabytes. A shared host will usually kill a very large archive part-way; a bound turns that into a message instead of a silent failure."
 msgstr "Megabyte. Máy chủ chia sẻ thường sẽ chấm dứt tiến trình của một tệp lưu trữ quá lớn giữa chừng; một giới hạn sẽ biến điều đó thành một thông báo thay vì một lỗi ngầm."
 
-#: includes/class-zinn-connector-settings.php:243
+#: includes/class-zinn-connector-settings.php:247
 msgid "Detailed logging"
 msgstr "Ghi nhật ký chi tiết"
 
-#: includes/class-zinn-connector-settings.php:244
+#: includes/class-zinn-connector-settings.php:248
 msgid "Record what this plugin does, for support"
 msgstr "Ghi lại những gì plugin này thực hiện, để phục vụ hỗ trợ"
 
-#: includes/class-zinn-connector-settings.php:245
+#: includes/class-zinn-connector-settings.php:249
 msgid "Kept on this site, capped at the last 50 entries, and included in a diagnostics report. Turn it on before reproducing a problem."
 msgstr "Được lưu trên trang web này, giới hạn ở 50 mục gần nhất và được đưa vào báo cáo chẩn đoán. Bật tính năng này trước khi tái hiện sự cố."
 
-#: includes/class-zinn-connector-settings.php:251
+#: includes/class-zinn-connector-settings.php:255
 msgid "On uninstall"
 msgstr "Khi gỡ cài đặt"
 
-#: includes/class-zinn-connector-settings.php:252
+#: includes/class-zinn-connector-settings.php:256
 msgid "Delete this plugin’s settings when it is uninstalled"
 msgstr "Xóa cài đặt của tiện ích này khi tiện ích được gỡ cài đặt"
 
-#: includes/class-zinn-connector-settings.php:253
+#: includes/class-zinn-connector-settings.php:257
 msgid "Uninstalling never revokes the application password — that is deliberate, so uninstalling to try something else does not break your publishing. Use Disconnect above if you want the credential gone."
 msgstr "Việc gỡ cài đặt không bao giờ thu hồi mật khẩu ứng dụng — điều này là có chủ đích, để việc gỡ cài đặt nhằm thử một thứ khác không làm gián đoạn quá trình xuất bản của bạn. Hãy sử dụng Ngắt kết nối ở trên nếu bạn muốn xóa thông tin xác thực."
 
-#: includes/class-zinn-connector-settings.php:269
+#: includes/class-zinn-connector-settings.php:273
 msgid "The user we sign in as"
 msgstr "Người dùng mà chúng ta đăng nhập với tư cách"
 
-#: includes/class-zinn-connector-settings.php:290
+#: includes/class-zinn-connector-settings.php:294
 msgid "The site’s default category"
 msgstr "Chuyên mục mặc định của trang"
 
-#: includes/class-zinn-connector-settings.php:339
+#: includes/class-zinn-connector-settings.php:343
 #: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "Kết nối lại trang web này"
 
-#: includes/class-zinn-connector-settings.php:339
-#: includes/class-zinn-connector-settings.php:373
+#: includes/class-zinn-connector-settings.php:343
+#: includes/class-zinn-connector-settings.php:377
 msgid "Connect this site"
 msgstr "Kết nối trang này"
 
-#: includes/class-zinn-connector-settings.php:341
+#: includes/class-zinn-connector-settings.php:345
 msgid "Open your Zinn Digital® dashboard, go to Content → Other sites, and press “Get a pairing code”. Paste it below."
 msgstr "Mở bảng điều khiển Zinn Digital® của bạn, đi tới Nội dung → Các trang web khác và nhấn “Lấy mã ghép nối”. Dán mã đó vào bên dưới."
 
-#: includes/class-zinn-connector-settings.php:345
+#: includes/class-zinn-connector-settings.php:349
 msgid "Connecting again creates a fresh credential and leaves the old one in place — use Disconnect first if you want the old one gone."
 msgstr "Việc kết nối lại sẽ tạo thông tin xác thực mới và giữ nguyên thông tin cũ — hãy sử dụng Ngắt kết nối trước nếu bạn muốn xóa thông tin cũ."
 
-#: includes/class-zinn-connector-settings.php:355
+#: includes/class-zinn-connector-settings.php:359
 msgid "Pairing code"
 msgstr "Mã ghép đôi"
 
-#: includes/class-zinn-connector-settings.php:368
+#: includes/class-zinn-connector-settings.php:372
 msgid "It expires thirty minutes after you generate it, and can only be used once."
 msgstr "Mã sẽ hết hạn ba mươi phút sau khi bạn tạo và chỉ có thể được sử dụng một lần."
 
-#: includes/class-zinn-connector-settings.php:388
+#: includes/class-zinn-connector-settings.php:392
 msgid "You are not allowed to connect this site."
 msgstr "Bạn không được phép kết nối trang web này."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:278
+#, php-format
+msgid "Last post sent to Zinn® Social: %s."
+msgstr "Bài viết cuối cùng đã gửi đến Zinn® Social: %s."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:281
+#, php-format
+msgid "Zinn® Social did not recognise this hook address on %s. Make a new hook in your Zinn® Social dashboard and paste its address here."
+msgstr "Zinn® Social không nhận ra địa chỉ hook này trên %s. Hãy tạo một hook mới trong bảng điều khiển Zinn® Social của bạn và dán địa chỉ của nó vào đây."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:284
+#, php-format
+msgid "Zinn® Social refused the last post on %s. Your plan may no longer include webhooks, or the hook has no connected channels. Your Zinn® Social dashboard says why."
+msgstr "Zinn® Social đã từ chối bài đăng gần nhất vào %s. Gói dịch vụ của bạn có thể không còn bao gồm webhook, hoặc hook không có kênh kết nối nào. Bảng điều khiển Zinn® Social của bạn nêu rõ lý do."
+
+#. translators: %s: date and time.
+#: includes/class-zinn-connector-social.php:287
+#, php-format
+msgid "Zinn® Social could not be reached on %s. The post will be tried again."
+msgstr "Không thể kết nối với Zinn® Social vào %s. Bài viết sẽ được thử lại."
+
+#: includes/class-zinn-connector-social.php:301
+msgid "Post to Zinn® Social on publish"
+msgstr "Đăng lên Zinn® Social khi xuất bản"
+
+#: includes/class-zinn-connector-social.php:302
+msgid "Each new post you publish is sent to Zinn® Social with its title, a short excerpt and its link, and Zinn® Social posts it to the channels you chose there. Updates to a post are never sent again."
+msgstr "Mỗi bài viết mới bạn xuất bản sẽ được gửi tới Zinn® Social cùng với tiêu đề, một đoạn trích ngắn và liên kết của bài viết đó, rồi Zinn® Social sẽ đăng bài lên các kênh bạn đã chọn ở đó. Các nội dung cập nhật cho bài viết sẽ không bao giờ được gửi lại."
+
+#: includes/class-zinn-connector-social.php:308
+msgid "Send new posts to Zinn® Social"
+msgstr "Gửi các bài viết mới tới Zinn® Social"
+
+#: includes/class-zinn-connector-social.php:315
+msgid "Hook address"
+msgstr "Địa chỉ hook"
+
+#: includes/class-zinn-connector-social.php:316
+msgid "In your Zinn® Social dashboard open Webhooks, make an inbound hook with the channels and the mode you want (draft, queue or post now), and paste its address here. Webhooks are part of the Pro and Agency plans."
+msgstr "Trong bảng điều khiển Zinn® Social của bạn, hãy mở Webhook, tạo một hook gửi đến với các kênh và chế độ bạn muốn (bản nháp, hàng đợi hoặc đăng ngay bây giờ) và dán địa chỉ của nó vào đây. Webhook là một phần của các gói cước Pro và Đại lý."
+
+#: includes/class-zinn-connector-social.php:323
+msgid "Post types"
+msgstr "Các loại bài viết"
+
+#: includes/class-zinn-connector-social.php:324
+msgid "Only these types are sent."
+msgstr "Chỉ những loại này được gửi."
+
+#: includes/class-zinn-connector-social.php:332
+msgid "Categories"
+msgstr "Chuyên mục"
+
+#: includes/class-zinn-connector-social.php:333
+msgid "Only posts in one of these categories are sent. Leave empty to send every category."
+msgstr "Chỉ các bài viết trong một trong các chuyên mục này mới được gửi. Để trống để gửi mọi chuyên mục."
 
 #: includes/class-zinn-connector-status.php:61
 msgid "This site is not connected to Zinn Digital®."
