@@ -143,6 +143,13 @@ class Zinn_Connector_Claim {
 			false
 		);
 
+		// P5-214: this site's own bearer token, so a paid malware scan runs without backups.
+		// Not autoloaded: it is read only by the daily scan poll.
+		$site_token = is_array( $body ) && isset( $body['connector_token'] ) ? (string) $body['connector_token'] : '';
+		if ( '' !== $site_token ) {
+			update_option( 'zinn_connector_site_token', sanitize_text_field( $site_token ), false );
+		}
+
 		// ANS-209: the face this site wears from now on. Kept BEFORE the sentence below is
 		// translated, so a branded reseller's client reads the reseller's name in it.
 		Zinn_Connector_Brand::remember( is_array( $body ) ? ( $body['brand'] ?? null ) : null );

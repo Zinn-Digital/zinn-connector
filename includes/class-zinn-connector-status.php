@@ -435,6 +435,7 @@ class Zinn_Connector_Status {
 
 		delete_option( 'zinn_connector_state' );
 		delete_option( 'zinn_connector_backup_token' );
+		delete_option( 'zinn_connector_site_token' );
 		delete_transient( self::CACHE_KEY );
 
 		/**

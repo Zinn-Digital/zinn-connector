@@ -7,7 +7,7 @@ Tags: auto post, publishing, backup, application passwords, seo
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.5.27
+Stable tag: 1.5.28
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -104,6 +104,15 @@ published to this site. It is useless without that service, and it only ever tal
   — the archive never passes through Zinn Digital®'s own servers — and then posts the outcome
   to `/v1/connector/backup/complete`. Until you paste a backup token, that hourly event finds no
   token and returns without contacting anything.
+* **Malware scanning — only scans when the site has the malware-scan add-on in your Zinn Digital®
+  account.** Once the site is connected, a daily WordPress cron event asks
+  `https://api.zinndigital.com/v1/connector/malware/claim` whether a scan is due, presenting the
+  site token it received when you connected (and your site URL). Without the add-on the answer is
+  always "no" and nothing else happens. When a scan is due the answer carries the list of patterns
+  to look for; the plugin reads this site's code files (PHP, JavaScript, HTML and a few file types often used to hide code) **on your own server** and
+  posts only the result to `https://api.zinndigital.com/v1/connector/malware/report`: how many
+  files were read, which top-level folders, and for each match its path and the pattern it
+  matched. File contents never leave your site. Disconnecting deletes the token and stops the poll.
 * **Reading your plugin and theme list.** With the same application password, Zinn Digital®
   reads (never changes) this site's installed plugins, themes and WordPress version, so your
   dashboard can show which updates are available. The plugin refuses any request made with that
@@ -208,6 +217,9 @@ Digital® and it happens **after** the page has been sent to the visitor, so it 
 anybody. With backups off, the plugin never runs on a front-end request.
 
 == Changelog ==
+
+= 1.5.28 =
+* Malware scanning now works on any connected site that has the malware-scan add-on, without plugin backups: the site keeps its own token from pairing. The readme lists the scan endpoints.
 
 = 1.5.27 =
 * New: Daily malware scan for sites hosted elsewhere (with the Zinn Digital® malware scan add-on). It reads the first 1 MB of each code file, matches it against signatures sent by Zinn Digital® and reports only the file path and the signature that matched. It never changes or deletes a file.
