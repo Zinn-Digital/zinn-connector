@@ -14,7 +14,7 @@ It is free, and it updates itself from WordPress.org like any directory plugin.
 
 | | |
 |---|---|
-| Version | `1.5.25` |
+| Version | `1.5.26` |
 | Requires WordPress | 6.6 or later |
 | Tested up to | WordPress **7.2** |
 | Requires PHP | 8.2 or later |

@@ -7,7 +7,7 @@ Tags: auto post, publishing, backup, application passwords, seo
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.5.25
+Stable tag: 1.5.26
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -208,6 +208,9 @@ Digital® and it happens **after** the page has been sent to the visitor, so it 
 anybody. With backups off, the plugin never runs on a front-end request.
 
 == Changelog ==
+
+= 1.5.26 =
+* The marketplace offer in the Zinn® panel now opens Zinn Hub®, where the marketplace lives.
 
 = 1.5.25 =
 * New: Post to Zinn® Social on publish. Each new post of the types and categories you pick is sent once to a Zinn® Social inbound hook (draft, queue or post now on the channels chosen there).
