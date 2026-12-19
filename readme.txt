@@ -7,7 +7,7 @@ Tags: auto post, publishing, backup, application passwords, seo
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.5.26
+Stable tag: 1.5.27
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -208,6 +208,9 @@ Digital® and it happens **after** the page has been sent to the visitor, so it 
 anybody. With backups off, the plugin never runs on a front-end request.
 
 == Changelog ==
+
+= 1.5.27 =
+* New: Daily malware scan for sites hosted elsewhere (with the Zinn Digital® malware scan add-on). It reads the first 1 MB of each code file, matches it against signatures sent by Zinn Digital® and reports only the file path and the signature that matched. It never changes or deletes a file.
 
 = 1.5.26 =
 * The marketplace offer in the Zinn® panel now opens Zinn Hub®, where the marketplace lives.
