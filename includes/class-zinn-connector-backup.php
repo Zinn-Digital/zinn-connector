@@ -68,6 +68,16 @@ class Zinn_Connector_Backup {
 	private const CHUNK_BYTES = 1048576;
 
 	/**
+	 * Whether the archive the last `build_archive()` wrote carries the database dump.
+	 *
+	 * ⭐ Reported with the completion so the engine can record `has_database` on the row. It
+	 * is the site's claim and stays a HINT: the restore still looks for the dump member itself.
+	 *
+	 * @var bool
+	 */
+	private $archived_database = false;
+
+	/**
 	 * Register the schedule. Called on plugin activation and on `init` as a self-heal.
 	 *
 	 * ⛔ Guarded, because `wp_schedule_event` with no guard queues a SECOND event every time
@@ -319,9 +329,11 @@ class Zinn_Connector_Backup {
 				$archive->buildFromDirectory( ABSPATH, $exclude );
 			}
 
-			$dump = $this->dump_database();
+			$dump                    = $this->dump_database();
+			$this->archived_database = false;
 			if ( null !== $dump ) {
 				$archive->addFile( $dump, self::DUMP_MEMBER );
+				$this->archived_database = true;
 				// ⛔ Removed the instant it is inside the archive. A dump left on disk is the
 				// entire database sitting in the filesystem of a machine we do not control.
 				wp_delete_file( $dump );
@@ -640,8 +652,9 @@ class Zinn_Connector_Backup {
 			$token,
 			$job_id,
 			array(
-				'status'     => 'uploaded',
-				'size_bytes' => $size,
+				'status'       => 'uploaded',
+				'size_bytes'   => $size,
+				'has_database' => $this->archived_database,
 			)
 		);
 	}
