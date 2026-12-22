@@ -184,34 +184,34 @@ msgstr[0] "%d அமைப்பு இறக்குமதி செய்ய�
 msgstr[1] "%d அமைப்புகள் இறக்குமதி செய்யப்பட்டன. கடவுச்சொற்களும் API விசைகளும் ஒருபோதும் ஏற்றுமதியில் இருக்காது, எனவே அவற்றை மீண்டும் உள்ளிடவும்."
 
 #. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
-#: includes/class-zinn-connector-backup.php:213
+#: includes/class-zinn-connector-backup.php:223
 #, php-format
 msgid "The archive would be %1$d MB, over the %2$d MB limit set on this site. Raise the limit, or exclude some folders, on the Zinn Digital® → Connector → Backups screen."
 msgstr "காப்பகம் %1$d MB ஆக இருக்கும், இது இந்த தளத்தில் அமைக்கப்பட்ட %2$d MB வரம்பை விட அதிகம். Zinn Digital® → Connector → Backups திரையில் வரம்பை உயர்த்தவும், அல்லது சில கோப்புறைகளைத் தவிர்க்கவும்."
 
-#: includes/class-zinn-connector-backup.php:291
+#: includes/class-zinn-connector-backup.php:301
 msgid "This site's PHP cannot create archives, so a backup could not be made."
 msgstr "இந்த தளத்தின் PHP காப்பகங்களை உருவாக்க முடியாது, எனவே காப்புப்பிரதியை உருவாக்க முடியவில்லை."
 
-#: includes/class-zinn-connector-backup.php:304
+#: includes/class-zinn-connector-backup.php:314
 msgid "Could not create a temporary file."
 msgstr "தற்காலிகக் கோப்பை உருவாக்க முடியவில்லை."
 
-#: includes/class-zinn-connector-backup.php:345
-#: includes/class-zinn-connector-backup.php:394
-#: includes/class-zinn-connector-backup.php:399
-#: includes/class-zinn-connector-backup.php:405
-#: includes/class-zinn-connector-backup.php:416
-#: includes/class-zinn-connector-backup.php:424
+#: includes/class-zinn-connector-backup.php:357
+#: includes/class-zinn-connector-backup.php:406
+#: includes/class-zinn-connector-backup.php:411
+#: includes/class-zinn-connector-backup.php:417
+#: includes/class-zinn-connector-backup.php:428
+#: includes/class-zinn-connector-backup.php:436
 msgid "This site's files could not be archived."
 msgstr "இந்தத் தளத்தின் கோப்புகளைக் காப்பகப்படுத்த முடியவில்லை."
 
-#: includes/class-zinn-connector-backup.php:384
+#: includes/class-zinn-connector-backup.php:396
 msgid "This site's PHP cannot compress archives, so a backup could not be made."
 msgstr "இந்த தளத்தின் PHP-ஆல் காப்பகங்களை சுருக்க முடியாது, எனவே காப்புப்பிரதியை உருவாக்க முடியவில்லை."
 
 #. translators: 1: space required, 2: space available.
-#: includes/class-zinn-connector-backup.php:476
+#: includes/class-zinn-connector-backup.php:488
 #, php-format
 msgid "A backup of this site needs about %1$s of temporary space and only %2$s is free, so it was not attempted."
 msgstr "இந்த தளத்தின் காப்புப்பிரதிக்கு தோராயமாக %1$s தற்காலிக இடம் தேவைப்படுகிறது மற்றும் %2$s மட்டுமே காலியாக உள்ளது, எனவே இது முயற்சிக்கப்படவில்லை."
@@ -240,7 +240,7 @@ msgstr "Zinn Digital® தளத்தால் இந்த தளத்தை 
 msgid "Zinn Digital® did not accept that pairing code. Nothing was connected. Generate a fresh code in your dashboard and try again."
 msgstr "Zinn Digital® அந்த இணைத்தல் குறியீட்டை ஏற்கவில்லை. எதுவும் இணைக்கப்படவில்லை. உங்கள் டாஷ்போர்டில் புதிய குறியீட்டை உருவாக்கி மீண்டும் முயற்சிக்கவும்."
 
-#: includes/class-zinn-connector-claim.php:152
+#: includes/class-zinn-connector-claim.php:159
 msgid "Connected. Zinn Digital® can now publish to this site."
 msgstr "இணைக்கப்பட்டது. Zinn Digital® இப்போது இந்தத் தளத்தில் வெளியிட முடியும்."
 
@@ -418,21 +418,95 @@ msgstr "WordPress-க்கான Zinn® ஹோஸ்டிங்"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, தினசரி காப்புப்பிரதிகள், இலவச இடம்பெயர்வு மற்றும் ஒன்றுக்கும் மேற்பட்ட தளங்களை நிர்வகிப்பவர்களுக்காக உருவாக்கப்பட்ட கட்டுப்பாட்டு பலகம்."
 
-#: includes/class-zinn-connector-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Zinn® சந்தை"
+#: includes/class-zinn-connector-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: வலைத்தளங்களை வாங்கவும் விற்கவும்"
 
-#: includes/class-zinn-connector-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "இரு தரப்பும் திருப்தி அடையும் வரை பணம் பாதுகாப்பாக வைத்திருக்கப்படும் நிலையில், நிறுவப்பட்ட தளங்கள், டொமைன்கள் மற்றும் இணைப்பு இடவமைப்புகளை வாங்கி விற்கவும்."
+#: includes/class-zinn-connector-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Zinn Hub® இல் நிறுவப்பட்ட வலைத்தளங்கள், ஆன்லைன் வணிகங்கள் மற்றும் டொமைன்கள் வாங்கவும் விற்கவும்."
 
-#: includes/class-zinn-connector-promo.php:617
+#: includes/class-zinn-connector-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — இதைத் தங்கள் வாழ்வாதாரமாகச் செய்யும் நபர்களை பணியமர்த்துங்கள்"
 
-#: includes/class-zinn-connector-promo.php:618
+#: includes/class-zinn-connector-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "எங்களின் உலகளாவிய ஃப்ரீலான்ஸ் சந்தை: எழுத்தாளர்கள், வடிவமைப்பாளர்கள், டெவெலப்பர்கள் மற்றும் SEO நிபுணர்களிடமிருந்து 10,000-க்கும் மேற்பட்ட ஆயத்த சேவைகளை உலாவுங்கள், அல்லது ஒரு திட்டத்தைப் பதிவிட்டு அவர்களை ஏலம் எடுக்க விடுங்கள்."
+
+#: includes/class-zinn-connector-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "எஸ்சிஓ ஆட்டோபைலட்: உங்களுக்காக செய்யப்பட்ட எஸ்சிஓ"
+
+#: includes/class-zinn-connector-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "பட்டியல்கள், விருந்தினர் பதிவுகள், இணைப்புகள் மற்றும் மாதாந்திர அறிக்கைகள், உங்களுக்காகக் கையாளப்படுகின்றன."
+
+#: includes/class-zinn-connector-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "AI தெரிவுநிலை கண்காணிப்பு"
+
+#: includes/class-zinn-connector-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "ChatGPT, Gemini மற்றும் பிற AI உதவியாளர்கள் உங்கள் தளத்தைப் பரிந்துரைக்கிறார்களா என்பதையும், எதைச் சரிசெய்ய வேண்டும் என்பதையும் பார்க்கவும்."
+
+#: includes/class-zinn-connector-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "RankLume எஸ்சிஓ தானியங்கி"
+
+#: includes/class-zinn-connector-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "உங்களுக்காக முழுமையாகச் செய்து முடிக்கப்படும் SEO மற்றும் AI தெரிவுநிலை: பட்டியல்கள், இணைப்புகள் மற்றும் AI குறிப்புகள். எந்தவொரு துறைக்கும் வரவேற்பு உண்டு."
+
+#: includes/class-zinn-connector-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-connector-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "AI மின்னஞ்சல், SMS மற்றும் WhatsApp பிரச்சாரங்கள், ஒவ்வொரு தொடர்பும் அவர்களின் சொந்த மொழியில் அவர்களுக்கு ஏற்ற சிறந்த நேரத்தில்."
+
+#: includes/class-zinn-connector-promo.php:670
+#: includes/class-zinn-connector-settings.php:73
+#: includes/class-zinn-connector-social.php:307
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-connector-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "AI மூலம் ஒரே காலெண்டரிலிருந்து ஒவ்வொரு சமூக வலைப்பின்னலுக்கும் இடுகைகளைத் திட்டமிடுங்கள், எழுதுங்கள் மற்றும் வெளியிடுங்கள்."
+
+#: includes/class-zinn-connector-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-connector-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "இலவச செயலி ஹோஸ்டிங்: உங்கள் சொந்த டொமைன் உடன் நேரடி HTTPS முகவரிக்கு Git களஞ்சியம் அல்லது கொள்கலனைப் பயன்படுத்துங்கள்."
+
+#: includes/class-zinn-connector-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Zinn® கிளவுட் சேவையகங்கள்"
+
+#: includes/class-zinn-connector-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "root அணுகல், ஃபயர்வால் மற்றும் DDoS பாதுகாப்புடன் கூடிய கிளவுட் சேவையகங்கள்."
+
+#: includes/class-zinn-connector-promo.php:685
+msgid "Zinn® domains"
+msgstr "Zinn® டொமைன்கள்"
+
+#: includes/class-zinn-connector-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "ஒரே இடத்தில் நிர்வகிக்கப்படும் DNS உடன், டொமைன்களைப் பதிவுசெய்து இடமாற்றம் செய்யுங்கள்."
+
+#: includes/class-zinn-connector-promo.php:690
+msgid "Best Launch Directories"
+msgstr "சிறந்த தொடக்கக் கோப்பகங்கள்"
+
+#: includes/class-zinn-connector-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "ஒவ்வொரு வெளியீட்டு அடைவும் ஒரே அட்டவணையில், டொமைன் மதிப்பீடு, போக்குவரத்து, விலை விவரம் மற்றும் இணைக்கும் வகை ஆகியவற்றுடன்."
 
 #: includes/class-zinn-connector-settings.php:44
 msgid "Connector"
@@ -451,11 +525,6 @@ msgstr "வெளியிடுகிறது"
 #: includes/class-zinn-connector-settings.php:200
 msgid "Backups"
 msgstr "காப்புப்பிரதிகள்"
-
-#: includes/class-zinn-connector-settings.php:73
-#: includes/class-zinn-connector-social.php:307
-msgid "Zinn® Social"
-msgstr "Zinn® Social"
 
 #: includes/class-zinn-connector-settings.php:77
 msgid "Advanced"
@@ -811,7 +880,7 @@ msgstr "சரிபார்க்கப்பட்டது. இணைப்�
 msgid "We could not remove the application password, so this site is still connected. Delete “Zinn Digital® (publishing)” on your profile screen and try again — we have changed nothing."
 msgstr "எங்களால் பயன்பாட்டு கடவுச்சொல்லை நீக்க முடியவில்லை, எனவே இந்த தளம் இன்னும் இணைக்கப்பட்டுள்ளது. உங்கள் சுயவிவரத் திரையில் “Zinn Digital® (publishing)” என்பதை நீக்கிவிட்டு மீண்டும் முயற்சிக்கவும் — நாங்கள் எதையும் மாற்றவில்லை."
 
-#: includes/class-zinn-connector-status.php:451
+#: includes/class-zinn-connector-status.php:452
 msgid "Disconnected. The application password has been revoked, so Zinn Digital® can no longer publish to this site. Nothing already published was touched."
 msgstr "இணைப்பு துண்டிக்கப்பட்டது. பயன்பாட்டு கடவுச்சொல் திரும்பப் பெறப்பட்டதால், Zinn Digital® இனி இந்த தளத்தில் வெளியிட முடியாது. ஏற்கனவே வெளியிடப்பட்ட எதுவும் மாற்றப்படவில்லை."
 

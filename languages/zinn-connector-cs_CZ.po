@@ -186,34 +186,34 @@ msgstr[2] "Počet importovaných nastavení: %d. Hesla a API klíče se nikdy ne
 msgstr[3] "Bylo importováno %d nastavení. Hesla a klíče API se nikdy neexportují, zadejte je proto znovu."
 
 #. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
-#: includes/class-zinn-connector-backup.php:213
+#: includes/class-zinn-connector-backup.php:223
 #, php-format
 msgid "The archive would be %1$d MB, over the %2$d MB limit set on this site. Raise the limit, or exclude some folders, on the Zinn Digital® → Connector → Backups screen."
 msgstr "Archiv by měl velikost %1$d MB, což překračuje limit %2$d MB nastavený na tomto webu. Navyšte limit, nebo vylučte některé složky na obrazovce Zinn Digital® → Connector → Zálohy."
 
-#: includes/class-zinn-connector-backup.php:291
+#: includes/class-zinn-connector-backup.php:301
 msgid "This site's PHP cannot create archives, so a backup could not be made."
 msgstr "PHP tohoto webu nemůže vytvářet archivy, takže zálohu nebylo možné vytvořit."
 
-#: includes/class-zinn-connector-backup.php:304
+#: includes/class-zinn-connector-backup.php:314
 msgid "Could not create a temporary file."
 msgstr "Dočasný soubor se nepodařilo vytvořit."
 
-#: includes/class-zinn-connector-backup.php:345
-#: includes/class-zinn-connector-backup.php:394
-#: includes/class-zinn-connector-backup.php:399
-#: includes/class-zinn-connector-backup.php:405
-#: includes/class-zinn-connector-backup.php:416
-#: includes/class-zinn-connector-backup.php:424
+#: includes/class-zinn-connector-backup.php:357
+#: includes/class-zinn-connector-backup.php:406
+#: includes/class-zinn-connector-backup.php:411
+#: includes/class-zinn-connector-backup.php:417
+#: includes/class-zinn-connector-backup.php:428
+#: includes/class-zinn-connector-backup.php:436
 msgid "This site's files could not be archived."
 msgstr "Soubory tohoto webu se nepodařilo archivovat."
 
-#: includes/class-zinn-connector-backup.php:384
+#: includes/class-zinn-connector-backup.php:396
 msgid "This site's PHP cannot compress archives, so a backup could not be made."
 msgstr "PHP tohoto webu nedokáže komprimovat archivy, takže zálohu nebylo možné vytvořit."
 
 #. translators: 1: space required, 2: space available.
-#: includes/class-zinn-connector-backup.php:476
+#: includes/class-zinn-connector-backup.php:488
 #, php-format
 msgid "A backup of this site needs about %1$s of temporary space and only %2$s is free, so it was not attempted."
 msgstr "Záloha tohoto webu vyžaduje přibližně %1$s dočasného místa a k dispozici je pouze %2$s, takže k jejímu spuštění nedošlo."
@@ -242,7 +242,7 @@ msgstr "Aplikaci Zinn Digital® se nepodařilo dokončit připojení tohoto webu
 msgid "Zinn Digital® did not accept that pairing code. Nothing was connected. Generate a fresh code in your dashboard and try again."
 msgstr "Služba Zinn Digital® tento párovací kód nepřijala. Nic nebylo připojeno. Vygenerujte na své nástěnce nový kód a zkuste to znovu."
 
-#: includes/class-zinn-connector-claim.php:152
+#: includes/class-zinn-connector-claim.php:159
 msgid "Connected. Zinn Digital® can now publish to this site."
 msgstr "Připojeno. Zinn Digital® nyní může publikovat na tomto webu."
 
@@ -420,21 +420,95 @@ msgstr "Zinn® hosting pro WordPress"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, denní zálohy, bezplatná migrace a ovládací panel vytvořený pro lidi, kteří spravují více než jeden web."
 
-#: includes/class-zinn-connector-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Tržiště Zinn®"
+#: includes/class-zinn-connector-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: nakupujte a prodávejte webové stránky"
 
-#: includes/class-zinn-connector-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "Kupujte a prodávejte zavedené weby, domény a umístění odkazů s bezpečně uschovanými penězi, dokud nebudou obě strany spokojené."
+#: includes/class-zinn-connector-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Nakupujte a prodávejte zavedené webové stránky, online podniky a domény na Zinn Hub®."
 
-#: includes/class-zinn-connector-promo.php:617
+#: includes/class-zinn-connector-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — najměte si lidi, kteří se tímto živí"
 
-#: includes/class-zinn-connector-promo.php:618
+#: includes/class-zinn-connector-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "Naše globální tržiště na volné noze: procházejte více než 10 000 hotových služeb od textařů, designérů, vývojářů a SEO specialistů, nebo zadejte projekt a nechte je podat nabídku."
+
+#: includes/class-zinn-connector-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "SEO autopilot: SEO bez práce"
+
+#: includes/class-zinn-connector-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "Zápisy, příspěvky hostů, odkazy a měsíční přehledy, vyřízené pro vás."
+
+#: includes/class-zinn-connector-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "Sledování viditelnosti AI"
+
+#: includes/class-zinn-connector-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "Podívejte se, zda ChatGPT, Gemini a další asistenti s umělou inteligencí doporučují váš web, a co je třeba opravit."
+
+#: includes/class-zinn-connector-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "RankLume SEO autopilot"
+
+#: includes/class-zinn-connector-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "Kompletní SEO a viditelnost v AI na klíč: zápisy, odkazy a zmínky v AI. Vítán je jakýkoli obor."
+
+#: includes/class-zinn-connector-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-connector-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "AI e-mail, SMS a WhatsApp kampaně, každý kontakt v jeho vlastním jazyce a v jeho nejvhodnější hodinu."
+
+#: includes/class-zinn-connector-promo.php:670
+#: includes/class-zinn-connector-settings.php:73
+#: includes/class-zinn-connector-social.php:307
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-connector-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "Plánujte, pište a publikujte příspěvky na všechny sociální sítě z jednoho kalendáře pomocí AI."
+
+#: includes/class-zinn-connector-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-connector-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "Bezplatný hosting pro aplikace: nasaďte Git repozitář nebo kontejner na živou adresu HTTPS s vlastní doménou."
+
+#: includes/class-zinn-connector-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "cloudové servery Zinn®"
+
+#: includes/class-zinn-connector-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "Cloudové servery s přístupem root, firewallem a ochranou proti DDoS."
+
+#: includes/class-zinn-connector-promo.php:685
+msgid "Zinn® domains"
+msgstr "Domény Zinn®"
+
+#: includes/class-zinn-connector-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "Registrujte a převádějte domény se správou DNS na jednom místě."
+
+#: includes/class-zinn-connector-promo.php:690
+msgid "Best Launch Directories"
+msgstr "Nejlepší spouštěcí adresáře"
+
+#: includes/class-zinn-connector-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "Každý adresář pro spuštění v jedné tabulce, s hodnocením domény, návštěvností, ceníkem a typem odkazu."
 
 #: includes/class-zinn-connector-settings.php:44
 msgid "Connector"
@@ -453,11 +527,6 @@ msgstr "Publikování"
 #: includes/class-zinn-connector-settings.php:200
 msgid "Backups"
 msgstr "Zálohy"
-
-#: includes/class-zinn-connector-settings.php:73
-#: includes/class-zinn-connector-social.php:307
-msgid "Zinn® Social"
-msgstr "Zinn® Social"
 
 #: includes/class-zinn-connector-settings.php:77
 msgid "Advanced"
@@ -813,7 +882,7 @@ msgstr "Zkontrolováno. Připojení je aktivní."
 msgid "We could not remove the application password, so this site is still connected. Delete “Zinn Digital® (publishing)” on your profile screen and try again — we have changed nothing."
 msgstr "Heslo aplikace se nepodařilo odstranit, takže tento web je stále připojen. Smažte „Zinn Digital® (publishing)“ na obrazovce svého profilu a zkuste to znovu — nic jsme nezměnili."
 
-#: includes/class-zinn-connector-status.php:451
+#: includes/class-zinn-connector-status.php:452
 msgid "Disconnected. The application password has been revoked, so Zinn Digital® can no longer publish to this site. Nothing already published was touched."
 msgstr "Odpojeno. Heslo aplikace bylo odvoláno, takže Zinn Digital® již nemůže na tomto webu publikovat. Nic z již publikovaného obsahu nebylo změněno."
 

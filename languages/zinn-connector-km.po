@@ -183,34 +183,34 @@ msgid_plural "%d settings imported. Passwords and API keys are never in an expor
 msgstr[0] "ការកំណត់ %d ត្រូវបាននាំចូល។ ពាក្យសម្ងាត់ និងកូនសោ API មិនដែលត្រូវបានរួមបញ្ចូលក្នុងការនាំចេញនោះទេ ដូច្នេះសូមបញ្ចូលពួកវាឡើងវិញ។"
 
 #. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
-#: includes/class-zinn-connector-backup.php:213
+#: includes/class-zinn-connector-backup.php:223
 #, php-format
 msgid "The archive would be %1$d MB, over the %2$d MB limit set on this site. Raise the limit, or exclude some folders, on the Zinn Digital® → Connector → Backups screen."
 msgstr "ប័ណ្ណសារនឹងមានទំហំ %1$d MB ដែលលើសពីដែនកំណត់ %2$d MB ដែលបានកំណត់នៅលើគេហទំព័រនេះ។ សូមដំឡើងដែនកំណត់ ឬដកថតឯកសារមួយចំនួនចេញ នៅលើអេក្រង់ Zinn Digital® → Connector → Backups។"
 
-#: includes/class-zinn-connector-backup.php:291
+#: includes/class-zinn-connector-backup.php:301
 msgid "This site's PHP cannot create archives, so a backup could not be made."
 msgstr "PHP របស់គេហទំព័រនេះមិនអាចបង្កើតប័ណ្ណសារបានទេ ដូច្នេះមិនអាចបង្កើតការបម្រុងទុកបានឡើយ។"
 
-#: includes/class-zinn-connector-backup.php:304
+#: includes/class-zinn-connector-backup.php:314
 msgid "Could not create a temporary file."
 msgstr "មិនអាចបង្កើតឯកសារបណ្ដោះអាសន្នបានទេ។"
 
-#: includes/class-zinn-connector-backup.php:345
-#: includes/class-zinn-connector-backup.php:394
-#: includes/class-zinn-connector-backup.php:399
-#: includes/class-zinn-connector-backup.php:405
-#: includes/class-zinn-connector-backup.php:416
-#: includes/class-zinn-connector-backup.php:424
+#: includes/class-zinn-connector-backup.php:357
+#: includes/class-zinn-connector-backup.php:406
+#: includes/class-zinn-connector-backup.php:411
+#: includes/class-zinn-connector-backup.php:417
+#: includes/class-zinn-connector-backup.php:428
+#: includes/class-zinn-connector-backup.php:436
 msgid "This site's files could not be archived."
 msgstr "មិនអាចរក្សាទុកឯកសាររបស់គេហទំព័រនេះក្នុងប័ណ្ណសារបានទេ។"
 
-#: includes/class-zinn-connector-backup.php:384
+#: includes/class-zinn-connector-backup.php:396
 msgid "This site's PHP cannot compress archives, so a backup could not be made."
 msgstr "PHP របស់គេហទំព័រនេះមិនអាចបង្រួមប័ណ្ណសារបានទេ ដូច្នេះមិនអាចបង្កើតការបម្រុងទុកបានឡើយ។"
 
 #. translators: 1: space required, 2: space available.
-#: includes/class-zinn-connector-backup.php:476
+#: includes/class-zinn-connector-backup.php:488
 #, php-format
 msgid "A backup of this site needs about %1$s of temporary space and only %2$s is free, so it was not attempted."
 msgstr "ការបម្រុងទុកគេហទំព័រនេះត្រូវការទំហំផ្ទុកបណ្តោះអាសន្នប្រហែល %1$s ហើយមានទំហំទំនេរតែ %2$s ប៉ុណ្ណោះ ដូច្នេះវាមិនត្រូវបានដំណើរការឡើយ។"
@@ -239,7 +239,7 @@ msgstr "Zinn Digital® មិនអាចបញ្ចប់ការតភ្ជ
 msgid "Zinn Digital® did not accept that pairing code. Nothing was connected. Generate a fresh code in your dashboard and try again."
 msgstr "Zinn Digital® មិនបានទទួលយកកូដផ្គូផ្គងនោះទេ។ គ្មានអ្វីត្រូវបានតភ្ជាប់ឡើយ។ បង្កើតកូដថ្មីមួយនៅក្នុងផ្ទាំងគ្រប់គ្រងរបស់អ្នក ហើយព្យាយាមម្តងទៀត។"
 
-#: includes/class-zinn-connector-claim.php:152
+#: includes/class-zinn-connector-claim.php:159
 msgid "Connected. Zinn Digital® can now publish to this site."
 msgstr "បានភ្ជាប់។ ឥឡូវនេះ Zinn Digital® អាចផ្សព្វផ្សាយទៅកាន់គេហទំព័រនេះបានហើយ។"
 
@@ -417,21 +417,95 @@ msgstr "សេវាបង្ហោះ Zinn® សម្រាប់ WordPress"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed ការបម្រុងទុកប្រចាំថ្ងៃ ការផ្ទេរទិន្នន័យដោយឥតគិតថ្លៃ និងផ្ទាំងគ្រប់គ្រងដែលត្រូវបានបង្កើតឡើងសម្រាប់អ្នកដែលដំណើរការគេហទំព័រលើសពីមួយ។"
 
-#: includes/class-zinn-connector-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "ទីផ្សារ Zinn®"
+#: includes/class-zinn-connector-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: ទិញ និងលក់គេហទំព័រ"
 
-#: includes/class-zinn-connector-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "ទិញ និងលក់គេហទំព័រដែលបានបង្កើតឡើង ដែន និងការដាក់តំណ ដោយប្រាក់ត្រូវបានរក្សាទុកដោយសុវត្ថិភាពរហូតដល់ភាគីទាំងពីរពេញចិត្ត។"
+#: includes/class-zinn-connector-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "ទិញ និងលក់ គេហទំព័រ ដែលមានស្រាប់ អាជីវកម្មអនឡាញ និង ដូម៉ែន នៅលើ Zinn Hub®។"
 
-#: includes/class-zinn-connector-promo.php:617
+#: includes/class-zinn-connector-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — ជួលមនុស្សដែលធ្វើការងារនេះជាអាជីព"
 
-#: includes/class-zinn-connector-promo.php:618
+#: includes/class-zinn-connector-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "ទីផ្សារការងារឯករាជ្យសកលរបស់យើង៖ ស្វែងរកសេវាកម្មស្រេចៗជាង ១០.០០០ ពីអ្នកសរសេរ អ្នករចនា អ្នកអភិវឌ្ឍន៍ និងអ្នកជំនាញ SEO ឬបង្ហោះគម្រោងមួយ ហើយអនុញ្ញាតឱ្យពួកគេដាក់តម្លៃដេញថ្លៃ។"
+
+#: includes/class-zinn-connector-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "SEO ស្វ័យប្រវត្តិកម្ម៖ SEO រៀបចំជូនសម្រាប់អ្នក"
+
+#: includes/class-zinn-connector-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "បញ្ជីឈ្មោះ ការបង្ហោះរបស់ភ្ញៀវ តំណភ្ជាប់ និងរបាយការណ៍ប្រចាំខែ ត្រូវបានរៀបចំសម្រាប់លោកអ្នក។"
+
+#: includes/class-zinn-connector-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "ការតាមដានភាពមើលឃើញនៃ AI"
+
+#: includes/class-zinn-connector-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "មើលថាតើ ChatGPT, Gemini និងជំនួយការ AI ផ្សេងទៀតណែនាំគេហទំព័ររបស់អ្នកដែរឬទេ និងអ្វីដែលត្រូវជួសជុល។"
+
+#: includes/class-zinn-connector-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "ប្រព័ន្ធបើកបរស្វ័យប្រវត្តិ RankLume SEO"
+
+#: includes/class-zinn-connector-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "SEO និងការមើលឃើញតាមរយៈ AI ដែលធ្វើរួចរាល់សម្រាប់លោកអ្នក៖ បញ្ជីឈ្មោះ តំណភ្ជាប់ និងការលើកឡើងដោយ AI។ ស្វាគមន៍គ្រប់ផ្នែកជំនាញ។"
+
+#: includes/class-zinn-connector-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-connector-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "យុទ្ធនាការ AI តាមរយៈ អ៊ីមែល, SMS និង WhatsApp ដែលទំនាក់ទំនងនីមួយៗទទួលបានជា ភាសា ផ្ទាល់ខ្លួនរបស់ពួកគេនៅម៉ោងដ៏ល្អបំផុតរបស់ពួកគេ។"
+
+#: includes/class-zinn-connector-promo.php:670
+#: includes/class-zinn-connector-settings.php:73
+#: includes/class-zinn-connector-social.php:307
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-connector-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "រៀបចំផែនការ សរសេរ និងផ្សព្វផ្សាយការបង្ហោះទៅកាន់គ្រប់បណ្តាញសង្គមពីប្រតិទិនតែមួយ ជាមួយ AI។"
+
+#: includes/class-zinn-connector-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-connector-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "សេវាបង្ហោះ កម្មវិធីឥតគិតថ្លៃ៖ ដាក់ឱ្យដំណើរការឃ្លាំងផ្ទុក Git ឬកុងតឺន័រទៅកាន់អាសយដ្ឋាន HTTPS ផ្ទាល់ជាមួយ ដូម៉ែន ផ្ទាល់ខ្លួនរបស់អ្នក។"
+
+#: includes/class-zinn-connector-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "ម៉ាស៊ីនបម្រើក្លោដ Zinn®"
+
+#: includes/class-zinn-connector-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "ម៉ាស៊ីនបម្រើក្លោដដែលមានសិទ្ធិចូលប្រើជា root ជញ្ជាំងភ្លើង និងការការពារ DDoS។"
+
+#: includes/class-zinn-connector-promo.php:685
+msgid "Zinn® domains"
+msgstr "ដូម៉ែន Zinn®"
+
+#: includes/class-zinn-connector-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "ចុះឈ្មោះ និងផ្ទេរដូម៉ែន ដោយមានការគ្រប់គ្រង DNS នៅកន្លែងតែមួយ។"
+
+#: includes/class-zinn-connector-promo.php:690
+msgid "Best Launch Directories"
+msgstr "ថតបើកដំណើរការល្អបំផុត"
+
+#: includes/class-zinn-connector-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "គ្រប់បញ្ជីចាប់ផ្តើមទាំងអស់នៅក្នុងតារាងតែមួយ ជាមួយចំណាត់ថ្នាក់ដូម៉ែន ចរាចរណ៍ តម្លៃ និងប្រភេទតំណ។"
 
 #: includes/class-zinn-connector-settings.php:44
 msgid "Connector"
@@ -450,11 +524,6 @@ msgstr "កំពុងផ្សាយ"
 #: includes/class-zinn-connector-settings.php:200
 msgid "Backups"
 msgstr "ការបម្រុងទុក"
-
-#: includes/class-zinn-connector-settings.php:73
-#: includes/class-zinn-connector-social.php:307
-msgid "Zinn® Social"
-msgstr "Zinn® Social"
 
 #: includes/class-zinn-connector-settings.php:77
 msgid "Advanced"
@@ -810,7 +879,7 @@ msgstr "បានពិនិត្យរួចរាល់។ ការតភ�
 msgid "We could not remove the application password, so this site is still connected. Delete “Zinn Digital® (publishing)” on your profile screen and try again — we have changed nothing."
 msgstr "យើងមិនអាចលុបពាក្យសម្ងាត់កម្មវិធីបានទេ ដូច្នេះគេហទំព័រនេះនៅតែត្រូវបានភ្ជាប់។ សូមលុប “Zinn Digital® (publishing)” នៅលើអេក្រង់ប្រវត្តិរូបរបស់អ្នក ហើយព្យាយាមម្តងទៀត — យើងមិនបានផ្លាស់ប្តូរអ្វីទាំងអស់។"
 
-#: includes/class-zinn-connector-status.php:451
+#: includes/class-zinn-connector-status.php:452
 msgid "Disconnected. The application password has been revoked, so Zinn Digital® can no longer publish to this site. Nothing already published was touched."
 msgstr "បានផ្ដាច់។ ពាក្យសម្ងាត់កម្មវិធីត្រូវបានដកហូត ដូច្នេះ Zinn Digital® មិនអាចផ្សាយលើគេហទំព័រនេះទៀតទេ។ គ្មានអ្វីដែលបានផ្សាយរួចត្រូវបានប៉ះពាល់ឡើយ។"
 

@@ -184,34 +184,34 @@ msgstr[0] "%d ترتیبات درآمد کر لی گئیں۔ پاس ورڈز ا�
 msgstr[1] "%d ترتیبات درآمد کر لی گئیں۔ پاس ورڈز اور API کیز کبھی بھی ایکسپورٹ میں شامل نہیں ہوتیں، اس لیے انہیں دوبارہ درج کریں۔"
 
 #. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
-#: includes/class-zinn-connector-backup.php:213
+#: includes/class-zinn-connector-backup.php:223
 #, php-format
 msgid "The archive would be %1$d MB, over the %2$d MB limit set on this site. Raise the limit, or exclude some folders, on the Zinn Digital® → Connector → Backups screen."
 msgstr "آرکائیو کا سائز %1$d MB ہوگا، جو اس سائٹ پر مقرر کردہ %2$d MB کی حد سے زیادہ ہے۔ Zinn Digital® ← Connector ← Backups اسکرین پر حد میں اضافہ کریں، یا کچھ فولڈرز کو خارج کریں۔"
 
-#: includes/class-zinn-connector-backup.php:291
+#: includes/class-zinn-connector-backup.php:301
 msgid "This site's PHP cannot create archives, so a backup could not be made."
 msgstr "اس سائٹ کا PHP آرکائیو نہیں بنا سکتا، اس لیے بیک اپ تیار نہیں کیا جا سکا۔"
 
-#: includes/class-zinn-connector-backup.php:304
+#: includes/class-zinn-connector-backup.php:314
 msgid "Could not create a temporary file."
 msgstr "عارضی فائل نہیں بنائی جا سکی۔"
 
-#: includes/class-zinn-connector-backup.php:345
-#: includes/class-zinn-connector-backup.php:394
-#: includes/class-zinn-connector-backup.php:399
-#: includes/class-zinn-connector-backup.php:405
-#: includes/class-zinn-connector-backup.php:416
-#: includes/class-zinn-connector-backup.php:424
+#: includes/class-zinn-connector-backup.php:357
+#: includes/class-zinn-connector-backup.php:406
+#: includes/class-zinn-connector-backup.php:411
+#: includes/class-zinn-connector-backup.php:417
+#: includes/class-zinn-connector-backup.php:428
+#: includes/class-zinn-connector-backup.php:436
 msgid "This site's files could not be archived."
 msgstr "اس سائٹ کی فائلوں کو محفوظ نہیں کیا جا سکا۔"
 
-#: includes/class-zinn-connector-backup.php:384
+#: includes/class-zinn-connector-backup.php:396
 msgid "This site's PHP cannot compress archives, so a backup could not be made."
 msgstr "اس سائٹ کا PHP آرکائیوز کو کمپریس نہیں کر سکتا، اس لیے بیک اپ نہیں بنایا جا سکا۔"
 
 #. translators: 1: space required, 2: space available.
-#: includes/class-zinn-connector-backup.php:476
+#: includes/class-zinn-connector-backup.php:488
 #, php-format
 msgid "A backup of this site needs about %1$s of temporary space and only %2$s is free, so it was not attempted."
 msgstr "اس سائٹ کے بیک اپ کے لیے تقریباً %1$s عارضی جگہ درکار ہے اور صرف %2$s خالی ہے، اس لیے اس کی کوشش نہیں کی گئی۔"
@@ -240,7 +240,7 @@ msgstr "Zinn Digital® اس سائٹ کو منسلک کرنے کا عمل مکم
 msgid "Zinn Digital® did not accept that pairing code. Nothing was connected. Generate a fresh code in your dashboard and try again."
 msgstr "Zinn Digital® نے وہ جوڑا بنانے کا کوڈ قبول نہیں کیا۔ کچھ بھی منسلک نہیں ہوا۔ اپنے ڈیش بورڈ میں ایک نیا کوڈ بنائیں اور دوبارہ کوشش کریں۔"
 
-#: includes/class-zinn-connector-claim.php:152
+#: includes/class-zinn-connector-claim.php:159
 msgid "Connected. Zinn Digital® can now publish to this site."
 msgstr "منسلک ہو گیا۔ Zinn Digital® اب اس سائٹ پر شائع کر سکتا ہے۔"
 
@@ -418,21 +418,95 @@ msgstr "WordPress کے لیے Zinn® ہوسٹنگ"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed، روزانہ بیک اپس، مفت منتقلی اور ایک سے زیادہ سائٹس چلانے والے افراد کے لیے بنایا گیا کنٹرول پینل۔"
 
-#: includes/class-zinn-connector-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Zinn® مارکیٹ پلیس"
+#: includes/class-zinn-connector-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: ویب سائٹس خریدیں اور بیچیں"
 
-#: includes/class-zinn-connector-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "قائم شدہ سائٹس، ڈومینز اور لنک پلیسمنٹس کی خرید و فروخت کریں، جب کہ رقم اس وقت تک محفوظ رکھی جاتی ہے جب تک دونوں فریق مطمئن نہ ہو جائیں۔"
+#: includes/class-zinn-connector-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Zinn Hub® پر قائم شدہ ویب سائٹس، آن لائن کاروبار اور ڈومینز خریدیں اور فروخت کریں۔"
 
-#: includes/class-zinn-connector-promo.php:617
+#: includes/class-zinn-connector-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — ایسے افراد کی خدمات حاصل کریں جن کا یہی ذریعہ معاش ہے"
 
-#: includes/class-zinn-connector-promo.php:618
+#: includes/class-zinn-connector-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "ہماری عالمی فری لانس مارکیٹ پلیس: مصنفین، ڈیزائنرز، ڈویلپرز اور SEO ماہرین کی 10,000 سے زیادہ تیار شدہ خدمات براؤز کریں، یا کوئی پروجیکٹ پوسٹ کریں اور انہیں بولیاں لگانے دیں۔"
+
+#: includes/class-zinn-connector-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "ایس ای او آٹو پائلٹ: آپ کے لیے تیار ایس ای او"
+
+#: includes/class-zinn-connector-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "فہرستیں، مہمان کی پوسٹس، روابط اور ماہانہ رپورٹس، آپ کے لیے سنبھالی گئیں۔"
+
+#: includes/class-zinn-connector-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "AI کی مرئیت کی نگرانی"
+
+#: includes/class-zinn-connector-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "دیکھیں کہ آیا ChatGPT، Gemini اور دیگر AI معاونین آپ کی سائٹ کی سفارش کرتے ہیں، اور کیا درست کرنا ہے۔"
+
+#: includes/class-zinn-connector-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "RankLume ایس ای او آٹو پائلٹ"
+
+#: includes/class-zinn-connector-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "آپ کے لیے مکمل تیار کردہ SEO اور AI پر نمائش: فہرستیں، روابط اور AI کے تذکرے۔ کسی بھی شعبے کا خیرمقدم ہے۔"
+
+#: includes/class-zinn-connector-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-connector-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "AI ای میل، SMS اور WhatsApp مہمات، ہر رابطہ اپنی زبان میں اپنے بہترین وقت پر۔"
+
+#: includes/class-zinn-connector-promo.php:670
+#: includes/class-zinn-connector-settings.php:73
+#: includes/class-zinn-connector-social.php:307
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-connector-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "AI کے ساتھ ایک ہی کیلنڈر سے ہر سوشل نیٹ ورک کے لیے پوسٹس کی منصوبہ بندی کریں، لکھیں اور شائع کریں۔"
+
+#: includes/class-zinn-connector-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-connector-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "مفت ایپ ہوسٹنگ: اپنے ڈومین کے ساتھ لائیو HTTPS ایڈریس پر Git ریپوزٹری یا کنٹینر تعینات کریں۔"
+
+#: includes/class-zinn-connector-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Zinn® کلاؤڈ سرورز"
+
+#: includes/class-zinn-connector-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "root رسائی، فائر وال اور DDoS حفاظت کے ساتھ کلاؤڈ سرورز۔"
+
+#: includes/class-zinn-connector-promo.php:685
+msgid "Zinn® domains"
+msgstr "Zinn® ڈومینز"
+
+#: includes/class-zinn-connector-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "ایک ہی جگہ پر منظم کردہ DNS کے ساتھ، ڈومینز کو رجسٹر اور منتقل کریں۔"
+
+#: includes/class-zinn-connector-promo.php:690
+msgid "Best Launch Directories"
+msgstr "بہترین لانچ ڈائریکٹریز"
+
+#: includes/class-zinn-connector-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "ہر لانچ ڈائرکٹری ایک جدول میں، ڈومین کی درجہ بندی، ٹریفک، قیمتیں اور لنک کی قسم کے ساتھ۔"
 
 #: includes/class-zinn-connector-settings.php:44
 msgid "Connector"
@@ -451,11 +525,6 @@ msgstr "شائع کیا جا رہا ہے"
 #: includes/class-zinn-connector-settings.php:200
 msgid "Backups"
 msgstr "بیک اپس"
-
-#: includes/class-zinn-connector-settings.php:73
-#: includes/class-zinn-connector-social.php:307
-msgid "Zinn® Social"
-msgstr "Zinn® Social"
 
 #: includes/class-zinn-connector-settings.php:77
 msgid "Advanced"
@@ -811,7 +880,7 @@ msgstr "جانچ پڑتال مکمل ہوئی۔ رابطہ فعال ہے۔"
 msgid "We could not remove the application password, so this site is still connected. Delete “Zinn Digital® (publishing)” on your profile screen and try again — we have changed nothing."
 msgstr "ہم ایپلیکیشن کا پاس ورڈ حذف نہیں کر سکے، اس لیے یہ سائٹ اب بھی منسلک ہے۔ اپنی پروفائل اسکرین پر “Zinn Digital® (publishing)” کو حذف کریں اور دوبارہ کوشش کریں — ہم نے کچھ بھی تبدیل نہیں کیا ہے۔"
 
-#: includes/class-zinn-connector-status.php:451
+#: includes/class-zinn-connector-status.php:452
 msgid "Disconnected. The application password has been revoked, so Zinn Digital® can no longer publish to this site. Nothing already published was touched."
 msgstr "رابطہ منقطع ہو گیا۔ ایپلیکیشن کا پاس ورڈ منسوخ کر دیا گیا ہے، اس لیے Zinn Digital® اب اس سائٹ پر کچھ شائع نہیں کر سکتا۔ پہلے سے شائع شدہ کسی بھی مواد میں کوئی رد و بدل نہیں کیا گیا۔"
 

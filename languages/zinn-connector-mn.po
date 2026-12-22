@@ -184,34 +184,34 @@ msgstr[0] "%d тохиргоог импортлов. Экспорт дотор �
 msgstr[1] "%d тохиргоог импортлов. Нууц үг болон API түлхүүрүүд экспортлогдсон файлд хэзээ ч ордоггүй тул тэдгээрийг дахин оруулна уу."
 
 #. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
-#: includes/class-zinn-connector-backup.php:213
+#: includes/class-zinn-connector-backup.php:223
 #, php-format
 msgid "The archive would be %1$d MB, over the %2$d MB limit set on this site. Raise the limit, or exclude some folders, on the Zinn Digital® → Connector → Backups screen."
 msgstr "Архивын хэмжээ %1$d МБ болох бөгөөд энэ нь тухайн сайтын %2$d МБ-ын хязгаараас хэтэрсэн байна. Zinn Digital® → Connector → Backups дэлгэц дээр хязгаарыг нэмэгдүүлэх эсвэл зарим хавтсыг хасна уу."
 
-#: includes/class-zinn-connector-backup.php:291
+#: includes/class-zinn-connector-backup.php:301
 msgid "This site's PHP cannot create archives, so a backup could not be made."
 msgstr "Энэ сайтын PHP нь архив үүсгэж чадахгүй байгаа тул нөөцлөлт хийх боломжгүй байлаа."
 
-#: includes/class-zinn-connector-backup.php:304
+#: includes/class-zinn-connector-backup.php:314
 msgid "Could not create a temporary file."
 msgstr "Түр зуурын файл үүсгэж чадсангүй."
 
-#: includes/class-zinn-connector-backup.php:345
-#: includes/class-zinn-connector-backup.php:394
-#: includes/class-zinn-connector-backup.php:399
-#: includes/class-zinn-connector-backup.php:405
-#: includes/class-zinn-connector-backup.php:416
-#: includes/class-zinn-connector-backup.php:424
+#: includes/class-zinn-connector-backup.php:357
+#: includes/class-zinn-connector-backup.php:406
+#: includes/class-zinn-connector-backup.php:411
+#: includes/class-zinn-connector-backup.php:417
+#: includes/class-zinn-connector-backup.php:428
+#: includes/class-zinn-connector-backup.php:436
 msgid "This site's files could not be archived."
 msgstr "Энэ сайтын файлуудыг архивлаж чадсангүй."
 
-#: includes/class-zinn-connector-backup.php:384
+#: includes/class-zinn-connector-backup.php:396
 msgid "This site's PHP cannot compress archives, so a backup could not be made."
 msgstr "Энэ сайтын PHP нь архивыг шахах боломжгүй байгаа тул нөөц хуулбар үүсгэж чадсангүй."
 
 #. translators: 1: space required, 2: space available.
-#: includes/class-zinn-connector-backup.php:476
+#: includes/class-zinn-connector-backup.php:488
 #, php-format
 msgid "A backup of this site needs about %1$s of temporary space and only %2$s is free, so it was not attempted."
 msgstr "Энэ сайтын нөөц хуулбарыг хийхэд ойролцоогоор %1$s түр зай шаардлагатай бөгөөд зөвхөн %2$s сул зай байгаа тул оролдлого хийсэнгүй."
@@ -240,7 +240,7 @@ msgstr "Zinn Digital® энэ сайтыг холбож дуусгаж чадс�
 msgid "Zinn Digital® did not accept that pairing code. Nothing was connected. Generate a fresh code in your dashboard and try again."
 msgstr "Zinn Digital® энэ хослуулах кодыг хүлээн авсангүй. Юу ч холбогдоогүй. Хянах самбартаа шинэ код үүсгээд дахин оролдоно уу."
 
-#: includes/class-zinn-connector-claim.php:152
+#: includes/class-zinn-connector-claim.php:159
 msgid "Connected. Zinn Digital® can now publish to this site."
 msgstr "Холбогдлоо. Zinn Digital® одоо энэ сайт дээр нийтлэх боломжтой."
 
@@ -418,21 +418,95 @@ msgstr "WordPress-д зориулсан Zinn® хостинг"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, өдөр тутмын нөөцлөлт, үнэгүй шилжүүлэг болон нэгээс олон сайт ажиллуулдаг хүмүүст зориулан бүтээсэн хяналтын самбар."
 
-#: includes/class-zinn-connector-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Zinn® зах зээл"
+#: includes/class-zinn-connector-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: вебсайтууд худалдаж авах болон зарах"
 
-#: includes/class-zinn-connector-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "Хоёр тал сэтгэл ханамжтай байх хүртэл мөнгийг найдвартай хадгалан, үйл ажиллагаа нь жигдэрсэн сайтууд, домэйнууд болон холбоос байршуулалтуудыг худалдан авч, худалдана уу."
+#: includes/class-zinn-connector-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Zinn Hub® дээр тогтсон вебсайтууд, онлайн бизнесүүд болон домэйнууд худалдаж авч, зараарай."
 
-#: includes/class-zinn-connector-promo.php:617
+#: includes/class-zinn-connector-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — үүнийг амьдралаа залгуулах ажил болгосон хүмүүсийг хөлслөөрэй"
 
-#: includes/class-zinn-connector-promo.php:618
+#: includes/class-zinn-connector-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "Манай дэлхийн фриланс зах зээл: зохиолчид, дизайнерууд, хөгжүүлэгчид болон SEO мэргэжилтнүүдийн 10,000 гаруй бэлэн үйлчилгээтэй танилцах эсвэл төсөл нийтэлж үнийн санал авна уу."
+
+#: includes/class-zinn-connector-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "SEO авто нисгэгч: танд зориулж хийсэн SEO"
+
+#: includes/class-zinn-connector-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "Жагсаалтууд, зочны нийтлэлүүд, холбоосууд болон сарын тайлангуудыг таны өмнөөс хариуцан шийдвэрлэнэ."
+
+#: includes/class-zinn-connector-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "ХИ-ийн харагдах байдлын мониторинг"
+
+#: includes/class-zinn-connector-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "ChatGPT, Gemini болон бусад AI туслахууд таны сайтыг санал болгож буй эсэх, мөн юуг засах шаардлагатайг харна уу."
+
+#: includes/class-zinn-connector-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "RankLume SEO автопилот"
+
+#: includes/class-zinn-connector-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "Танд зориулан бүрэн бэлтгэсэн SEO болон хиймэл оюун ухааны харагдах байдал: бүртгэлүүд, холбоосууд болон хиймэл оюун ухааны дурдлагууд. Ямар ч салбарт нээлттэй."
+
+#: includes/class-zinn-connector-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-connector-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "AI и-мэйл, SMS болон WhatsApp аянууд, харилцагч бүрд өөрийн хэл дээр хамгийн тохиромжтой цагт."
+
+#: includes/class-zinn-connector-promo.php:670
+#: includes/class-zinn-connector-settings.php:73
+#: includes/class-zinn-connector-social.php:307
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-connector-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "AI-ийн тусламжтайгаар нэг хуанлигаас бүх нийгмийн сүлжээнд зориулж нийтлэл төлөвлөж, бичиж, нийтлээрэй."
+
+#: includes/class-zinn-connector-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-connector-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "Үнэгүй апп хостинг: өөрийн домэйн ашиглан Git репозитор эсвэл контейнерийг шууд HTTPS хаяг руу байрлуулна уу."
+
+#: includes/class-zinn-connector-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Zinn® үүлэн серверүүд"
+
+#: includes/class-zinn-connector-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "root хандалттай, галт хана болон DDoS хамгаалалт бүхий үүлэн серверүүд."
+
+#: includes/class-zinn-connector-promo.php:685
+msgid "Zinn® domains"
+msgstr "Zinn® домэйнууд"
+
+#: includes/class-zinn-connector-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "DNS-ийг нэг дор удирдан, домэйнуудыг бүртгүүлж, шилжүүлээрэй."
+
+#: includes/class-zinn-connector-promo.php:690
+msgid "Best Launch Directories"
+msgstr "Шилдэг эхлүүлэх лавлахууд"
+
+#: includes/class-zinn-connector-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "Бүх нээлтийн лавлахыг нэг хүснэгтэд, домэйны үнэлгээ, хандалт, үнэ болон холбоосын төрөлтэй хамт."
 
 #: includes/class-zinn-connector-settings.php:44
 msgid "Connector"
@@ -451,11 +525,6 @@ msgstr "Нийтэлж байна"
 #: includes/class-zinn-connector-settings.php:200
 msgid "Backups"
 msgstr "Нөөцлөлтүүд"
-
-#: includes/class-zinn-connector-settings.php:73
-#: includes/class-zinn-connector-social.php:307
-msgid "Zinn® Social"
-msgstr "Zinn® Social"
 
 #: includes/class-zinn-connector-settings.php:77
 msgid "Advanced"
@@ -811,7 +880,7 @@ msgstr "Шалгасан. Холболт идэвхтэй байна."
 msgid "We could not remove the application password, so this site is still connected. Delete “Zinn Digital® (publishing)” on your profile screen and try again — we have changed nothing."
 msgstr "Бид аппликэйшний нууц үгийг устгаж чадсангүй, тиймээс энэ сайт холбогдсон хэвээр байна. Профайл дэлгэц дээрх “Zinn Digital® (publishing)”-ийг устгаад дахин оролдоно уу — бид юу ч өөрчлөөгүй."
 
-#: includes/class-zinn-connector-status.php:451
+#: includes/class-zinn-connector-status.php:452
 msgid "Disconnected. The application password has been revoked, so Zinn Digital® can no longer publish to this site. Nothing already published was touched."
 msgstr "Холболт тасарлаа. Хэрэглээний програмын нууц үгийг хүчингүй болгосон тул Zinn Digital® цаашид энэ сайталд нийтлэх боломжгүй. Өмнө нь нийтлэгдсэн зүйлсэд өөрчлөлт ороогүй."
 

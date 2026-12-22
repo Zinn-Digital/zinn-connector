@@ -184,34 +184,34 @@ msgstr[0] "%d баптау импортталды. Құпия сөздер ме�
 msgstr[1] "%d баптау импортталды. Құпия сөздер мен API кілттері ешқашан экспортқа қосылмайды, сондықтан оларды қайта енгізіңіз."
 
 #. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
-#: includes/class-zinn-connector-backup.php:213
+#: includes/class-zinn-connector-backup.php:223
 #, php-format
 msgid "The archive would be %1$d MB, over the %2$d MB limit set on this site. Raise the limit, or exclude some folders, on the Zinn Digital® → Connector → Backups screen."
 msgstr "Архив өлшемі %1$d МБ болады, бұл осы сайтта орнатылған %2$d МБ шегінен асады. Zinn Digital® → Connector → Сақтық көшірмелер экранында шекті арттырыңыз немесе кейбір папкаларды алып тастаңыз."
 
-#: includes/class-zinn-connector-backup.php:291
+#: includes/class-zinn-connector-backup.php:301
 msgid "This site's PHP cannot create archives, so a backup could not be made."
 msgstr "Бұл сайттың PHP архиві мұрағаттар жасай алмайды, сондықтан резервтік көшірме жасалмады."
 
-#: includes/class-zinn-connector-backup.php:304
+#: includes/class-zinn-connector-backup.php:314
 msgid "Could not create a temporary file."
 msgstr "Уақытша файлды жасау мүмкін болмады."
 
-#: includes/class-zinn-connector-backup.php:345
-#: includes/class-zinn-connector-backup.php:394
-#: includes/class-zinn-connector-backup.php:399
-#: includes/class-zinn-connector-backup.php:405
-#: includes/class-zinn-connector-backup.php:416
-#: includes/class-zinn-connector-backup.php:424
+#: includes/class-zinn-connector-backup.php:357
+#: includes/class-zinn-connector-backup.php:406
+#: includes/class-zinn-connector-backup.php:411
+#: includes/class-zinn-connector-backup.php:417
+#: includes/class-zinn-connector-backup.php:428
+#: includes/class-zinn-connector-backup.php:436
 msgid "This site's files could not be archived."
 msgstr "Бұл сайттың файлдарын мұрағаттау мүмкін болмады."
 
-#: includes/class-zinn-connector-backup.php:384
+#: includes/class-zinn-connector-backup.php:396
 msgid "This site's PHP cannot compress archives, so a backup could not be made."
 msgstr "Бұл сайттың PHP архиві сыға алмайды, сондықтан сақтық көшірме жасалмады."
 
 #. translators: 1: space required, 2: space available.
-#: includes/class-zinn-connector-backup.php:476
+#: includes/class-zinn-connector-backup.php:488
 #, php-format
 msgid "A backup of this site needs about %1$s of temporary space and only %2$s is free, so it was not attempted."
 msgstr "Бұл сайттың сақтық көшірмесі үшін шамамен %1$s уақытша орын қажет, бірақ бар болғаны %2$s бос орын бар, сондықтан әрекет жасалмады."
@@ -240,7 +240,7 @@ msgstr "Zinn Digital® бұл сайтты қосуды аяқтай алмад�
 msgid "Zinn Digital® did not accept that pairing code. Nothing was connected. Generate a fresh code in your dashboard and try again."
 msgstr "Zinn Digital® жұптастыру кодын қабылдамады. Ештеңе қосылмады. Басқару тақтаңызда жаңа код жасап, әрекетті қайталаңыз."
 
-#: includes/class-zinn-connector-claim.php:152
+#: includes/class-zinn-connector-claim.php:159
 msgid "Connected. Zinn Digital® can now publish to this site."
 msgstr "Қосылды. Zinn Digital® енді осы сайтта жариялай алады."
 
@@ -418,21 +418,95 @@ msgstr "WordPress үшін Zinn® хостингі"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, күнделікті сақтық көшірмелер, тегін көшіру және бірнеше сайтты басқаратын адамдарға арналған басқару панелі."
 
-#: includes/class-zinn-connector-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Zinn® сауда алаңы"
+#: includes/class-zinn-connector-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: веб-сайттарды сатып алыңыз және сатыңыз"
 
-#: includes/class-zinn-connector-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "Екі тарап та қанағаттанғанша қаражат қауіпсіз сақталатын қалыптасқан сайттарды, домендерді және сілтеме орналастыруларды сатып алыңыз және сатыңыз."
+#: includes/class-zinn-connector-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Zinn Hub® платформасында қалыптасқан веб-сайттар, онлайн бизнестер мен домендерді сатып алыңыз және сатыңыз."
 
-#: includes/class-zinn-connector-promo.php:617
+#: includes/class-zinn-connector-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — осы іспен кәсіби түрде айналысатын мамандарды жалдаңыз"
 
-#: includes/class-zinn-connector-promo.php:618
+#: includes/class-zinn-connector-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "Біздің жаһандық фриланс нарығымыз: жазушылардың, дизайнерлердің, әзірлеушілердің және SEO мамандарының 10 000-нан астам дайын қызметтерін қарап шығыңыз немесе жоба жариялап, олардың баға ұсынуына мүмкіндік беріңіз."
+
+#: includes/class-zinn-connector-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "SEO автопилоты: сіз үшін жасалған SEO"
+
+#: includes/class-zinn-connector-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "Тізімдер, қонақ жазбалары, сілтемелер және ай сайынғы есептер, сіз үшін реттелген."
+
+#: includes/class-zinn-connector-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "ЖИ көрінуін мониторингілеу"
+
+#: includes/class-zinn-connector-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "ChatGPT, Gemini және басқа AI көмекшілері сіздің сайтыңызды ұсына ма, соны және нені түзету керектігін көріңіз."
+
+#: includes/class-zinn-connector-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "RankLume SEO автопилоты"
+
+#: includes/class-zinn-connector-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "Сіз үшін толық дайындалған SEO және AI көрінуі: тізімдер, сілтемелер және AI атап өтулері. Кез келген бағытты құптаймыз."
+
+#: includes/class-zinn-connector-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-connector-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "Электрондық пошта, SMS және WhatsApp арқылы ЖИ науқандары, әрбір байланыс өз тілінде ең қолайлы уақытында."
+
+#: includes/class-zinn-connector-promo.php:670
+#: includes/class-zinn-connector-settings.php:73
+#: includes/class-zinn-connector-social.php:307
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-connector-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "ЖИ көмегімен бір күнтізбеден әрбір әлеуметтік желіге жазбаларды жоспарлаңыз, жазыңыз және жариялаңыз."
+
+#: includes/class-zinn-connector-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-connector-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "Қолданбаның тегін хостингі: Git репозиторийін немесе контейнерді жеке доменіңізбен тікелей HTTPS мекенжайына орналастырыңыз."
+
+#: includes/class-zinn-connector-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Zinn® бұлттық серверлері"
+
+#: includes/class-zinn-connector-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "root рұқсаты, брандмауэр және DDoS қорғанысы бар бұлттық серверлер."
+
+#: includes/class-zinn-connector-promo.php:685
+msgid "Zinn® domains"
+msgstr "Zinn® домендері"
+
+#: includes/class-zinn-connector-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "DNS-ті бір жерде басқара отырып, домендерді тіркеңіз және тасымалдаңыз."
+
+#: includes/class-zinn-connector-promo.php:690
+msgid "Best Launch Directories"
+msgstr "Үздік іске қосу каталогтары"
+
+#: includes/class-zinn-connector-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "Әрбір іске қосу анықтамалығы бір кестеде, домен рейтингі, трафик, бағалар және сілтеме түрімен бірге."
 
 #: includes/class-zinn-connector-settings.php:44
 msgid "Connector"
@@ -451,11 +525,6 @@ msgstr "Жариялануда"
 #: includes/class-zinn-connector-settings.php:200
 msgid "Backups"
 msgstr "Резервтік көшірмелер"
-
-#: includes/class-zinn-connector-settings.php:73
-#: includes/class-zinn-connector-social.php:307
-msgid "Zinn® Social"
-msgstr "Zinn® Social"
 
 #: includes/class-zinn-connector-settings.php:77
 msgid "Advanced"
@@ -811,7 +880,7 @@ msgstr "Тексерілді. Байланыс белсенді."
 msgid "We could not remove the application password, so this site is still connected. Delete “Zinn Digital® (publishing)” on your profile screen and try again — we have changed nothing."
 msgstr "Қолданба құпиясөзін өшіру мүмкін болмады, сондықтан бұл сайт әлі де байланысып тұр. Профиль экранында «Zinn Digital® (publishing)» жазбасын өшіріп, қайталап көріңіз — біз ештеңені өзгертпедік."
 
-#: includes/class-zinn-connector-status.php:451
+#: includes/class-zinn-connector-status.php:452
 msgid "Disconnected. The application password has been revoked, so Zinn Digital® can no longer publish to this site. Nothing already published was touched."
 msgstr "Байланыс үзілді. Қолданба құпиясөзі кері қайтарылды, сондықтан Zinn Digital® енді бұл сайтта жариялай алмайды. Бұрын жарияланған ешбір мазмұн өзгертілмеді."
 

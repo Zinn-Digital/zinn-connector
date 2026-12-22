@@ -185,34 +185,34 @@ msgstr[1] "S-au importat %d setări. Parolele și cheile API nu sunt niciodată 
 msgstr[2] "%d de setări au fost importate. Parolele și cheile API nu sunt incluse niciodată într-un export, așa că introdu-le din nou."
 
 #. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
-#: includes/class-zinn-connector-backup.php:213
+#: includes/class-zinn-connector-backup.php:223
 #, php-format
 msgid "The archive would be %1$d MB, over the %2$d MB limit set on this site. Raise the limit, or exclude some folders, on the Zinn Digital® → Connector → Backups screen."
 msgstr "Arhiva ar avea %1$d MB, depășind limita de %2$d MB stabilită pe acest site. Mărește limita sau exclude unele dosare din ecranul Zinn Digital® → Conector → Copii de siguranță."
 
-#: includes/class-zinn-connector-backup.php:291
+#: includes/class-zinn-connector-backup.php:301
 msgid "This site's PHP cannot create archives, so a backup could not be made."
 msgstr "Configurația PHP a acestui site nu poate crea arhive, așadar nu s-a putut face o copie de siguranță."
 
-#: includes/class-zinn-connector-backup.php:304
+#: includes/class-zinn-connector-backup.php:314
 msgid "Could not create a temporary file."
 msgstr "Nu s-a putut crea un fișier temporar."
 
-#: includes/class-zinn-connector-backup.php:345
-#: includes/class-zinn-connector-backup.php:394
-#: includes/class-zinn-connector-backup.php:399
-#: includes/class-zinn-connector-backup.php:405
-#: includes/class-zinn-connector-backup.php:416
-#: includes/class-zinn-connector-backup.php:424
+#: includes/class-zinn-connector-backup.php:357
+#: includes/class-zinn-connector-backup.php:406
+#: includes/class-zinn-connector-backup.php:411
+#: includes/class-zinn-connector-backup.php:417
+#: includes/class-zinn-connector-backup.php:428
+#: includes/class-zinn-connector-backup.php:436
 msgid "This site's files could not be archived."
 msgstr "Fișierele acestui site nu au putut fi arhivate."
 
-#: includes/class-zinn-connector-backup.php:384
+#: includes/class-zinn-connector-backup.php:396
 msgid "This site's PHP cannot compress archives, so a backup could not be made."
 msgstr "Versiunea PHP a acestui site nu poate comprima arhive, așa că nu a putut fi creată o copie de siguranță."
 
 #. translators: 1: space required, 2: space available.
-#: includes/class-zinn-connector-backup.php:476
+#: includes/class-zinn-connector-backup.php:488
 #, php-format
 msgid "A backup of this site needs about %1$s of temporary space and only %2$s is free, so it was not attempted."
 msgstr "O copie de siguranță a acestui site are nevoie de aproximativ %1$s de spațiu temporar și doar %2$s este liber, prin urmare nu s-a încercat crearea ei."
@@ -241,7 +241,7 @@ msgstr "Zinn Digital® nu a putut finaliza conectarea acestui site. Problema est
 msgid "Zinn Digital® did not accept that pairing code. Nothing was connected. Generate a fresh code in your dashboard and try again."
 msgstr "Zinn Digital® nu a acceptat acel cod de asociere. Nu s-a conectat nimic. Generează un cod nou în panoul de control și încearcă din nou."
 
-#: includes/class-zinn-connector-claim.php:152
+#: includes/class-zinn-connector-claim.php:159
 msgid "Connected. Zinn Digital® can now publish to this site."
 msgstr "Conectat. Zinn Digital® poate publica acum pe acest site."
 
@@ -419,21 +419,95 @@ msgstr "Găzduire Zinn® pentru WordPress"
 msgid "LiteSpeed, daily backups, free migration and a control panel built for people who run more than one site."
 msgstr "LiteSpeed, copii de rezervă zilnice, migrare gratuită și un panou de control creat pentru persoanele care administrează mai multe site-uri."
 
-#: includes/class-zinn-connector-promo.php:569
-msgid "The Zinn® marketplace"
-msgstr "Piața Zinn®"
+#: includes/class-zinn-connector-promo.php:572
+msgid "Zinn Hub®: buy and sell websites"
+msgstr "Zinn Hub®: cumpără și vinde site-uri web"
 
-#: includes/class-zinn-connector-promo.php:570
-msgid "Buy and sell established sites, domains and link placements, with the money held safely until both sides are happy."
-msgstr "Cumpără și vinde site-uri consacrate, domenii și plasări de linkuri, banii fiind păstrați în siguranță până când ambele părți sunt mulțumite."
+#: includes/class-zinn-connector-promo.php:573
+msgid "Buy and sell established websites, online businesses and domains on Zinn Hub®."
+msgstr "Cumpără și vinde site-uri web consacrate, afaceri online și domenii pe Zinn Hub®."
 
-#: includes/class-zinn-connector-promo.php:617
+#: includes/class-zinn-connector-promo.php:620
 msgid "Zinn Hub® — hire people who do this for a living"
 msgstr "Zinn Hub® — angajează oameni care trăiesc din asta"
 
-#: includes/class-zinn-connector-promo.php:618
+#: includes/class-zinn-connector-promo.php:621
 msgid "Our global freelance marketplace: browse over 10,000 ready-made services from writers, designers, developers and SEOs, or post a project and let them bid."
 msgstr "Piața noastră globală de freelancing: explorează peste 10.000 de servicii gata pregătite de la scriitori, designeri, dezvoltatori și specialiști SEO, sau postează un proiect și lasă-i să liciteze."
+
+#: includes/class-zinn-connector-promo.php:650
+msgid "SEO Autopilot: done-for-you SEO"
+msgstr "Pilot automat SEO: SEO făcut pentru tine"
+
+#: includes/class-zinn-connector-promo.php:651
+msgid "Listings, guest posts, links and monthly reports, handled for you."
+msgstr "Înscrieri, articole de la oaspeți, linkuri și rapoarte lunare, gestionate pentru tine."
+
+#: includes/class-zinn-connector-promo.php:655
+msgid "AI visibility monitoring"
+msgstr "Monitorizarea vizibilității AI"
+
+#: includes/class-zinn-connector-promo.php:656
+msgid "See whether ChatGPT, Gemini and other AI assistants recommend your site, and what to fix."
+msgstr "Vezi dacă ChatGPT, Gemini și alți asistenți AI îți recomandă site-ul și ce trebuie să corectezi."
+
+#: includes/class-zinn-connector-promo.php:660
+msgid "RankLume SEO Autopilot"
+msgstr "Pilot automat SEO RankLume"
+
+#: includes/class-zinn-connector-promo.php:661
+msgid "Done-for-you SEO and AI visibility: listings, links and AI mentions. Any niche welcome."
+msgstr "SEO și vizibilitate AI la cheie pentru tine: înscrieri, linkuri și mențiuni AI. Orice nișă este binevenită."
+
+#: includes/class-zinn-connector-promo.php:665
+msgid "Zinn® Campaigns"
+msgstr "Zinn® Campaigns"
+
+#: includes/class-zinn-connector-promo.php:666
+msgid "AI email, SMS and WhatsApp campaigns, each contact in their own language at their best hour."
+msgstr "Campanii de e-mail, SMS și WhatsApp bazate pe IA, fiecare contact în propria limbă, la cea mai potrivită oră pentru el."
+
+#: includes/class-zinn-connector-promo.php:670
+#: includes/class-zinn-connector-settings.php:73
+#: includes/class-zinn-connector-social.php:307
+msgid "Zinn® Social"
+msgstr "Zinn® Social"
+
+#: includes/class-zinn-connector-promo.php:671
+msgid "Plan, write and publish posts to every social network from one calendar, with AI."
+msgstr "Planifică, scrie și publică articole pe fiecare rețea socială dintr-un singur calendar, cu ajutorul AI."
+
+#: includes/class-zinn-connector-promo.php:675
+msgid "Zinn® Deploy"
+msgstr "Zinn® Deploy"
+
+#: includes/class-zinn-connector-promo.php:676
+msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
+msgstr "Găzduire gratuită pentru aplicații: implementează un depozit Git sau un container pe o adresă HTTPS live cu propriul tău domeniu."
+
+#: includes/class-zinn-connector-promo.php:680
+msgid "Zinn® cloud servers"
+msgstr "Servere cloud Zinn®"
+
+#: includes/class-zinn-connector-promo.php:681
+msgid "Cloud servers with root access, a firewall and DDoS protection."
+msgstr "Servere cloud cu acces root, firewall și protecție DDoS."
+
+#: includes/class-zinn-connector-promo.php:685
+msgid "Zinn® domains"
+msgstr "Domenii Zinn®"
+
+#: includes/class-zinn-connector-promo.php:686
+msgid "Register and transfer domains, with DNS managed in the same place."
+msgstr "Înregistrează și transferă domenii, cu DNS gestionat în același loc."
+
+#: includes/class-zinn-connector-promo.php:690
+msgid "Best Launch Directories"
+msgstr "Cele mai bune directoare de lansare"
+
+#: includes/class-zinn-connector-promo.php:691
+msgid "Every launch directory in one table, with Domain Rating, traffic, pricing and link type."
+msgstr "Fiecare director de lansare într-un singur tabel, cu evaluarea domeniului, trafic, prețuri și tipul de link."
 
 #: includes/class-zinn-connector-settings.php:44
 msgid "Connector"
@@ -452,11 +526,6 @@ msgstr "Se publică"
 #: includes/class-zinn-connector-settings.php:200
 msgid "Backups"
 msgstr "Copii de siguranță"
-
-#: includes/class-zinn-connector-settings.php:73
-#: includes/class-zinn-connector-social.php:307
-msgid "Zinn® Social"
-msgstr "Zinn® Social"
 
 #: includes/class-zinn-connector-settings.php:77
 msgid "Advanced"
@@ -812,7 +881,7 @@ msgstr "Verificat. Conexiunea este activă."
 msgid "We could not remove the application password, so this site is still connected. Delete “Zinn Digital® (publishing)” on your profile screen and try again — we have changed nothing."
 msgstr "Nu am putut elimina parola aplicației, așa că acest site este încă conectat. Șterge „Zinn Digital® (publishing)” din ecranul profilului tău și încearcă din nou — nu am modificat nimic."
 
-#: includes/class-zinn-connector-status.php:451
+#: includes/class-zinn-connector-status.php:452
 msgid "Disconnected. The application password has been revoked, so Zinn Digital® can no longer publish to this site. Nothing already published was touched."
 msgstr "Deconectat. Parola pentru aplicație a fost revocată, astfel încât Zinn Digital® nu mai poate publica pe acest site. Nimic din ce a fost deja publicat nu a fost modificat."
 
