@@ -7,7 +7,7 @@ Tags: auto post, publishing, backup, application passwords, seo
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.5.34
+Stable tag: 1.5.35
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -225,6 +225,9 @@ Digital® and it happens **after** the page has been sent to the visitor, so it 
 anybody. With backups off, the plugin never runs on a front-end request.
 
 == Changelog ==
+
+= 1.5.35 =
+* Ask Zinn®: applying a prepared plugin deactivation now needs the activate_plugins capability as well.
 
 = 1.5.34 =
 * New Ask Zinn® tab: ask about this site (slow, down, an error, DNS, SSL, how to do something) and get the same assistant as your Zinn® dashboard, for this site only. It may prepare a change inside WordPress (deactivate one plugin to test a conflict, or re-save permalinks); you see a preview and nothing changes until you press Apply.

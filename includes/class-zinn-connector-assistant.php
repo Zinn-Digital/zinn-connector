@@ -172,7 +172,8 @@ final class Zinn_Connector_Assistant {
 	 */
 	private static function may_apply( array $proposal ): bool {
 		if ( 'deactivate_plugin' === $proposal['change'] ) {
-			return current_user_can( 'deactivate_plugin', $proposal['plugin'] );
+			// activate_plugins is core's capability for the Plugins screen, deactivation included.
+			return current_user_can( 'activate_plugins' ) && current_user_can( 'deactivate_plugin', $proposal['plugin'] );
 		}
 		return current_user_can( 'manage_options' );
 	}
