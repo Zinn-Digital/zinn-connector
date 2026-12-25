@@ -85,6 +85,11 @@ class Zinn_Connector_Settings {
 						'title'  => __( 'Connection', 'zinn-connector' ),
 						'render' => array( $this, 'render_connection_tab' ),
 					),
+					array(
+						'id'     => Zinn_Connector_Assistant::TAB,
+						'title'  => __( 'Ask Zinn®', 'zinn-connector' ),
+						'render' => array( 'Zinn_Connector_Assistant', 'render' ),
+					),
 				),
 
 				'actions'    => array(

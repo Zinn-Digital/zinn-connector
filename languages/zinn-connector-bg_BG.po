@@ -183,6 +183,94 @@ msgid_plural "%d settings imported. Passwords and API keys are never in an expor
 msgstr[0] "%d настройка е внесена. Паролите и API ключовете никога не се включват в експортирането, затова ги въведете отново."
 msgstr[1] "%d настройки бяха импортирани. Паролите и API ключовете никога не се включват в експорта, затова ги въведете отново."
 
+#. translators: %s: plugin name.
+#: includes/class-zinn-connector-assistant.php:161
+#, php-format
+msgid "Deactivate the plugin \"%s\". Its settings and data stay; you can activate it again on the Plugins screen at any time."
+msgstr "Деактивирайте разширението „%s“. Неговите настройки и данни се запазват; можете да го активирате отново на екрана Разширения по всяко време."
+
+#: includes/class-zinn-connector-assistant.php:165
+msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
+msgstr "Запазете отново постоянните си връзки (същото като натискането на Запазване в Настройки > Постоянни връзки). Нищо друго не се променя."
+
+#: includes/class-zinn-connector-assistant.php:206
+#: includes/class-zinn-connector-assistant.php:290
+msgid "You do not have permission to do that."
+msgstr "Нямате разрешение за това действие."
+
+#: includes/class-zinn-connector-assistant.php:323
+msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
+msgstr "Попитайте Zinn® за този сайт: защо е бавен или недостъпен, за грешка, DNS или SSL, или как да направите нещо. Той може да чете този сайт и нашите статии за помощ и може да подготви промяна в WordPress за вас. Нищо не се променя, докато не натиснете Прилагане."
+
+#: includes/class-zinn-connector-assistant.php:325
+msgid "Connect this site on the Connection tab first."
+msgstr "Първо свържете този сайт в раздела Connection."
+
+#: includes/class-zinn-connector-assistant.php:330
+msgid "You asked"
+msgstr "Вие попитахте"
+
+#: includes/class-zinn-connector-assistant.php:339
+msgid "Your question"
+msgstr "Вашият въпрос"
+
+#: includes/class-zinn-connector-assistant.php:343
+msgid "Start a new conversation"
+msgstr "Започване на нов разговор"
+
+#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-settings.php:90
+msgid "Ask Zinn®"
+msgstr "Попитайте Zinn®"
+
+#: includes/class-zinn-connector-assistant.php:347
+msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
+msgstr "Вашият въпрос, адресът на този сайт и неговите WordPress данни (версии на WordPress и PHP, тема, активни разширения) се изпращат на Zinn Digital®, за да се отговори на него."
+
+#: includes/class-zinn-connector-assistant.php:361
+msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
+msgstr "Този сайт не е свързан или връзката му е премахната. Свържете го отново от раздела „Връзка“."
+
+#: includes/class-zinn-connector-assistant.php:363
+msgid "Type a question first."
+msgstr "Първо въведете въпрос."
+
+#: includes/class-zinn-connector-assistant.php:365
+msgid "Too many questions in a short time. Wait a minute and ask again."
+msgstr "Твърде много въпроси за кратко време. Изчакайте една минута и попитайте отново."
+
+#: includes/class-zinn-connector-assistant.php:369
+msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
+msgstr "Ask Zinn® не можа да отговори току-що. Опитайте отново след малко или отворете тикет за поддръжка във вашето табло за управление на Zinn Digital®."
+
+#: includes/class-zinn-connector-assistant.php:376
+msgid "Open a support ticket"
+msgstr "Отворете тикет за поддръжка"
+
+#: includes/class-zinn-connector-assistant.php:395
+msgid "Prepared change: preview"
+msgstr "Подготвена промяна: предварителен преглед"
+
+#: includes/class-zinn-connector-assistant.php:406
+msgid "Apply"
+msgstr "Прилагане"
+
+#: includes/class-zinn-connector-assistant.php:407
+msgid "Dismiss"
+msgstr "Отказ"
+
+#: includes/class-zinn-connector-assistant.php:411
+msgid "Applied."
+msgstr "Приложено."
+
+#: includes/class-zinn-connector-assistant.php:413
+msgid "Dismissed. Nothing was changed."
+msgstr "Отхвърлено. Нищо не беше променено."
+
+#: includes/class-zinn-connector-assistant.php:415
+msgid "Not applied: your account cannot make this change here, or it was already made."
+msgstr "Не е приложено: вашият акаунт не може да направи тази промяна тук или тя вече е направена."
+
 #. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
 #: includes/class-zinn-connector-backup.php:223
 #, php-format
@@ -522,7 +610,7 @@ msgid "Publishing"
 msgstr "Публикуване"
 
 #: includes/class-zinn-connector-settings.php:69
-#: includes/class-zinn-connector-settings.php:200
+#: includes/class-zinn-connector-settings.php:205
 msgid "Backups"
 msgstr "Резервни копия"
 
@@ -530,189 +618,189 @@ msgstr "Резервни копия"
 msgid "Advanced"
 msgstr "Разширени"
 
-#: includes/class-zinn-connector-settings.php:93
+#: includes/class-zinn-connector-settings.php:98
 msgid "Check the connection now"
 msgstr "Проверете връзката сега"
 
-#: includes/class-zinn-connector-settings.php:98
+#: includes/class-zinn-connector-settings.php:103
 msgid "Disconnect this site"
 msgstr "Прекъсване на връзката с този сайт"
 
-#: includes/class-zinn-connector-settings.php:100
+#: includes/class-zinn-connector-settings.php:105
 msgid "This revokes the credential Zinn Digital® uses, so we can no longer publish to this site. Anything already published stays. Continue?"
 msgstr "Това оттегля идентификационните данни, които Zinn Digital® използва, така че вече няма да можем да публикуваме в този сайт. Всичко вече публикувано остава. Желаете ли да продължите?"
 
-#: includes/class-zinn-connector-settings.php:127
+#: includes/class-zinn-connector-settings.php:132
 msgid "What we may do on this site"
 msgstr "Какво можем да правим на този сайт"
 
-#: includes/class-zinn-connector-settings.php:128
+#: includes/class-zinn-connector-settings.php:133
 msgid "The credential we hold is an ordinary WordPress application password, so WordPress itself decides what is possible. These narrow it further, on your side."
 msgstr "Удостоверението, с което разполагаме, е обикновена парола за приложение на WordPress, така че самият WordPress решава какво е възможно. Тези я ограничават още повече от Ваша страна."
 
-#: includes/class-zinn-connector-settings.php:133
+#: includes/class-zinn-connector-settings.php:138
 msgid "Publish articles as"
 msgstr "Публикуване на статиите като"
 
-#: includes/class-zinn-connector-settings.php:134
+#: includes/class-zinn-connector-settings.php:139
 msgid "Choose “a draft” if you would rather read everything before it goes live."
 msgstr "Изберете „чернова“, ако предпочитате да прегледате всичко, преди да бъде публикувано."
 
-#: includes/class-zinn-connector-settings.php:136
+#: includes/class-zinn-connector-settings.php:141
 msgid "Published straight away"
 msgstr "Публикувано веднага"
 
-#: includes/class-zinn-connector-settings.php:137
+#: includes/class-zinn-connector-settings.php:142
 msgid "A draft, for me to review"
 msgstr "Чернова за преглед от мен"
 
-#: includes/class-zinn-connector-settings.php:138
+#: includes/class-zinn-connector-settings.php:143
 msgid "Pending review"
 msgstr "Чака преглед"
 
-#: includes/class-zinn-connector-settings.php:139
+#: includes/class-zinn-connector-settings.php:144
 msgid "Scheduled, using the date we send"
 msgstr "Планирано, като се използва датата, на която изпращаме"
 
-#: includes/class-zinn-connector-settings.php:146
+#: includes/class-zinn-connector-settings.php:151
 msgid "Show the author as"
 msgstr "Показване на автора като"
 
-#: includes/class-zinn-connector-settings.php:147
+#: includes/class-zinn-connector-settings.php:152
 msgid "Which of your users appears as the author. This does not change who we sign in as."
 msgstr "Кой от вашите потребители се показва като автор. Това не променя потребителя, с когото влизаме."
 
-#: includes/class-zinn-connector-settings.php:154
+#: includes/class-zinn-connector-settings.php:159
 msgid "Put articles in"
 msgstr "Поставяне на статии в"
 
-#: includes/class-zinn-connector-settings.php:161
+#: includes/class-zinn-connector-settings.php:166
 msgid "Allow images"
 msgstr "Разрешаване на изображения"
 
-#: includes/class-zinn-connector-settings.php:162
+#: includes/class-zinn-connector-settings.php:167
 msgid "Let Zinn Digital® upload images into this site’s media library"
 msgstr "Позволете на Zinn Digital® да качва изображения в медийната библиотека на този сайт"
 
-#: includes/class-zinn-connector-settings.php:163
+#: includes/class-zinn-connector-settings.php:168
 msgid "Turn this off and articles arrive without their images. Nothing already uploaded is removed."
 msgstr "Изключете това и статиите ще пристигат без техните изображения. Нищо вече качено не се премахва."
 
-#: includes/class-zinn-connector-settings.php:169
+#: includes/class-zinn-connector-settings.php:174
 msgid "Allow edits"
 msgstr "Разрешаване на редакции"
 
-#: includes/class-zinn-connector-settings.php:170
+#: includes/class-zinn-connector-settings.php:175
 msgid "Let Zinn Digital® update an article it published before"
 msgstr "Позволете на Zinn Digital® да актуализира статия, която е публикувал преди"
 
-#: includes/class-zinn-connector-settings.php:171
+#: includes/class-zinn-connector-settings.php:176
 msgid "Used for corrections and re-optimisation. It never touches anything you wrote yourself."
 msgstr "Използва се за корекции и повторна оптимизация. Никога не засяга нищо, което сте написали сами."
 
-#: includes/class-zinn-connector-settings.php:177
+#: includes/class-zinn-connector-settings.php:182
 msgid "Tell me when something is published"
 msgstr "Уведомете ме, когато нещо бъде публикувано"
 
-#: includes/class-zinn-connector-settings.php:178
+#: includes/class-zinn-connector-settings.php:183
 msgid "Leave blank for no email. One message per article, from your own site."
 msgstr "Оставете празно, ако не желаете имейл. По едно съобщение на статия, от Вашия собствен сайт."
 
-#: includes/class-zinn-connector-settings.php:194
+#: includes/class-zinn-connector-settings.php:199
 msgid "Off-site backups"
 msgstr "Резервни копия извън сайта"
 
-#: includes/class-zinn-connector-settings.php:195
+#: includes/class-zinn-connector-settings.php:200
 msgid "This site sends its own backup straight to Zinn® storage. Nothing passes through our servers on the way."
 msgstr "Този сайт изпраща резервното си копие директно в хранилището на Zinn®. Нищо не преминава през нашите сървъри по пътя."
 
-#: includes/class-zinn-connector-settings.php:201
+#: includes/class-zinn-connector-settings.php:206
 msgid "Back this site up to Zinn Digital®"
 msgstr "Архивирайте този сайт в Zinn Digital®"
 
-#: includes/class-zinn-connector-settings.php:208
+#: includes/class-zinn-connector-settings.php:213
 msgid "Backup token"
 msgstr "Токен за резервно копие"
 
-#: includes/class-zinn-connector-settings.php:209
+#: includes/class-zinn-connector-settings.php:214
 msgid "Paste the token shown on this site’s Backups tab in your Zinn Digital® dashboard when you chose the plugin connection. It is shown there only once; saving the connection again issues a new one."
 msgstr "Поставете токена, показан в раздела „Резервни копия“ за този сайт във вашето табло за управление на Zinn Digital®, когато сте избрали свързването на разширението. Той се показва там само веднъж; повторното запазване на връзката издава нов."
 
-#: includes/class-zinn-connector-settings.php:217
+#: includes/class-zinn-connector-settings.php:222
 msgid "Leave these out"
 msgstr "Пропусни тези"
 
-#: includes/class-zinn-connector-settings.php:218
+#: includes/class-zinn-connector-settings.php:223
 msgid "One path per line, relative to wp-content — for example <code>cache</code> or <code>uploads/backups</code>. Caches and other backup plugins’ folders are the usual candidates."
 msgstr "По един път на ред, относителен спрямо wp-content — например <code>cache</code> или <code>uploads/backups</code>. Кешовете и папките на други разширения за резервни копия са обичайните кандидати."
 
-#: includes/class-zinn-connector-settings.php:226
+#: includes/class-zinn-connector-settings.php:231
 msgid "Stop if the archive would exceed"
 msgstr "Спиране, ако архивът би надвишил"
 
-#: includes/class-zinn-connector-settings.php:227
+#: includes/class-zinn-connector-settings.php:232
 msgid "Megabytes. A shared host will usually kill a very large archive part-way; a bound turns that into a message instead of a silent failure."
 msgstr "Мегабайти. Споделеният хостинг обикновено прекратява създаването на много голям архив по средата; ограничението превръща това в съобщение вместо в тих срив."
 
-#: includes/class-zinn-connector-settings.php:247
+#: includes/class-zinn-connector-settings.php:252
 msgid "Detailed logging"
 msgstr "Подробно регистриране"
 
-#: includes/class-zinn-connector-settings.php:248
+#: includes/class-zinn-connector-settings.php:253
 msgid "Record what this plugin does, for support"
 msgstr "Запишете действията на тази приставка за целите на поддръжката"
 
-#: includes/class-zinn-connector-settings.php:249
+#: includes/class-zinn-connector-settings.php:254
 msgid "Kept on this site, capped at the last 50 entries, and included in a diagnostics report. Turn it on before reproducing a problem."
 msgstr "Съхранява се на този сайт, ограничено до последните 50 записа и се включва в диагностичен доклад. Включете го, преди да възпроизведете проблем."
 
-#: includes/class-zinn-connector-settings.php:255
+#: includes/class-zinn-connector-settings.php:260
 msgid "On uninstall"
 msgstr "При деинсталиране"
 
-#: includes/class-zinn-connector-settings.php:256
+#: includes/class-zinn-connector-settings.php:261
 msgid "Delete this plugin’s settings when it is uninstalled"
 msgstr "Изтриване на настройките на тази приставка при деинсталирането ѝ"
 
-#: includes/class-zinn-connector-settings.php:257
+#: includes/class-zinn-connector-settings.php:262
 msgid "Uninstalling never revokes the application password — that is deliberate, so uninstalling to try something else does not break your publishing. Use Disconnect above if you want the credential gone."
 msgstr "Деинсталирането никога не отменя паролата за приложението — това е нарочно, така че деинсталирането, за да опитате нещо друго, да не прекъсне публикуването Ви. Използвайте „Прекъсване на връзката“ по-горе, ако искате идентификационните данни да бъдат премахнати."
 
-#: includes/class-zinn-connector-settings.php:273
+#: includes/class-zinn-connector-settings.php:278
 msgid "The user we sign in as"
 msgstr "Потребителят, като когото влизаме"
 
-#: includes/class-zinn-connector-settings.php:294
+#: includes/class-zinn-connector-settings.php:299
 msgid "The site’s default category"
 msgstr "Категория по подразбиране за сайта"
 
-#: includes/class-zinn-connector-settings.php:343
+#: includes/class-zinn-connector-settings.php:348
 #: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "Свържете този сайт отново"
 
-#: includes/class-zinn-connector-settings.php:343
-#: includes/class-zinn-connector-settings.php:377
+#: includes/class-zinn-connector-settings.php:348
+#: includes/class-zinn-connector-settings.php:382
 msgid "Connect this site"
 msgstr "Свързване на този сайт"
 
-#: includes/class-zinn-connector-settings.php:345
+#: includes/class-zinn-connector-settings.php:350
 msgid "Open your Zinn Digital® dashboard, go to Content → Other sites, and press “Get a pairing code”. Paste it below."
 msgstr "Отворете своето табло за управление на Zinn Digital®, отидете на Съдържание → Други сайтове и натиснете „Вземете код за сдвояване“. Поставете го по-долу."
 
-#: includes/class-zinn-connector-settings.php:349
+#: includes/class-zinn-connector-settings.php:354
 msgid "Connecting again creates a fresh credential and leaves the old one in place — use Disconnect first if you want the old one gone."
 msgstr "Повторното свързване създава нови идентификационни данни и оставя старите непокътнати — първо използвайте „Прекъсване на връзката“, ако искате старите да бъдат премахнати."
 
-#: includes/class-zinn-connector-settings.php:359
+#: includes/class-zinn-connector-settings.php:364
 msgid "Pairing code"
 msgstr "Код за сдвояване"
 
-#: includes/class-zinn-connector-settings.php:372
+#: includes/class-zinn-connector-settings.php:377
 msgid "It expires thirty minutes after you generate it, and can only be used once."
 msgstr "Изтича тридесет минути след като го генерирате, и може да се използва само веднъж."
 
-#: includes/class-zinn-connector-settings.php:392
+#: includes/class-zinn-connector-settings.php:397
 msgid "You are not allowed to connect this site."
 msgstr "Нямате разрешение да свързвате този сайт."
 

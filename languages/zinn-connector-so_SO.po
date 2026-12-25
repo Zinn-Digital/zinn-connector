@@ -183,6 +183,94 @@ msgid_plural "%d settings imported. Passwords and API keys are never in an expor
 msgstr[0] "%d habayn ayaa la soo dejiyay. Erayada sirta ah iyo furayaasha API waligood kuma jiraan xogta la dhoofiyo, markaa dib u geli kuwaas."
 msgstr[1] "%d habayn ayaa la soo dhoofiyay. Furaha sirta ah iyo furayaasha API waligood kuma jiraan dhoofinta, markaa dib u geli kuwaas."
 
+#. translators: %s: plugin name.
+#: includes/class-zinn-connector-assistant.php:161
+#, php-format
+msgid "Deactivate the plugin \"%s\". Its settings and data stay; you can activate it again on the Plugins screen at any time."
+msgstr "Dami fur-ku-xirka \"%s\". Habsocodka iyo xogtiisu way baaqi ahaanayaan; waxaad dib uga hawlgelin kartaa shaashadda Furayaasha dheeriga ah wakhti kasta."
+
+#: includes/class-zinn-connector-assistant.php:165
+msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
+msgstr "Dib u kaydi xiriiriyeyaashaada joogtada ah (waxay la mid tahay adoo riixaya Kaydi ee Habsocodka > Xiriiriyeyaasha Joogtada ah). Wax kale ma beddelmaan."
+
+#: includes/class-zinn-connector-assistant.php:206
+#: includes/class-zinn-connector-assistant.php:290
+msgid "You do not have permission to do that."
+msgstr "Uma lihid ogolaansho inaad sidaa samayso."
+
+#: includes/class-zinn-connector-assistant.php:323
+msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
+msgstr "Weydii Zinn® ku saabsan boggan: sababta uu u gaabiyo ama u xiran yahay, khaladaad, DNS ama SSL, ama sida wax loo sameeyo. Waxay akhrin kartaa boggan iyo maqaalladayada caawinaadda, waxaana laga yaabaa inay kuu diyaariso isbeddel ku dhex jira WordPress. Waxba isma beddelaan ilaa aad riixdo Codso."
+
+#: includes/class-zinn-connector-assistant.php:325
+msgid "Connect this site on the Connection tab first."
+msgstr "Marka hore ku xir boggan tabka Connection."
+
+#: includes/class-zinn-connector-assistant.php:330
+msgid "You asked"
+msgstr "Waxaad weydiisay"
+
+#: includes/class-zinn-connector-assistant.php:339
+msgid "Your question"
+msgstr "Su'aashaada"
+
+#: includes/class-zinn-connector-assistant.php:343
+msgid "Start a new conversation"
+msgstr "Bilow wada-sheekaysi cusub"
+
+#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-settings.php:90
+msgid "Ask Zinn®"
+msgstr "Weydii Zinn®"
+
+#: includes/class-zinn-connector-assistant.php:347
+msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
+msgstr "Su'aashaada, ciwaanka boggan iyo xogtiisa WordPress (noocyada WordPress iyo PHP, mawduuca, furayaasha dheeriga ah ee shaqaynaya) waxaa loo diraa Zinn Digital® si looga jawaabo."
+
+#: includes/class-zinn-connector-assistant.php:361
+msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
+msgstr "Boggan kuma xidhna, ama xidhiidhkiisa waa laga saaray. Dib ugu xidh tabka Xidhiidhka."
+
+#: includes/class-zinn-connector-assistant.php:363
+msgid "Type a question first."
+msgstr "Marka hore ku qor su'aal."
+
+#: includes/class-zinn-connector-assistant.php:365
+msgid "Too many questions in a short time. Wait a minute and ask again."
+msgstr "Su'aalo aad u badan waqti gaaban gudihiis. Fadlan sug daqiiqad oo mar kale weydii."
+
+#: includes/class-zinn-connector-assistant.php:369
+msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
+msgstr "Ask Zinn® ma awoodin inuu ka jawaabo hadda. Isku day mar kale cabbaar ka dib, ama ka fur tigidh taageero hoggaankaaga Zinn Digital®."
+
+#: includes/class-zinn-connector-assistant.php:376
+msgid "Open a support ticket"
+msgstr "Fur tigidh taageero"
+
+#: includes/class-zinn-connector-assistant.php:395
+msgid "Prepared change: preview"
+msgstr "Beddelka la diyaariyey: hordhac"
+
+#: includes/class-zinn-connector-assistant.php:406
+msgid "Apply"
+msgstr "Codso"
+
+#: includes/class-zinn-connector-assistant.php:407
+msgid "Dismiss"
+msgstr "Xidh"
+
+#: includes/class-zinn-connector-assistant.php:411
+msgid "Applied."
+msgstr "Waa la adeegsaday."
+
+#: includes/class-zinn-connector-assistant.php:413
+msgid "Dismissed. Nothing was changed."
+msgstr "Waa la diiday. Waxba lama beddelin."
+
+#: includes/class-zinn-connector-assistant.php:415
+msgid "Not applied: your account cannot make this change here, or it was already made."
+msgstr "Lama dabaqin: koontadaadu halkan kama samayn karto beddelkan, ama mar hore ayaa la sameeyay."
+
 #. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
 #: includes/class-zinn-connector-backup.php:223
 #, php-format
@@ -522,7 +610,7 @@ msgid "Publishing"
 msgstr "Daabacidda"
 
 #: includes/class-zinn-connector-settings.php:69
-#: includes/class-zinn-connector-settings.php:200
+#: includes/class-zinn-connector-settings.php:205
 msgid "Backups"
 msgstr "Kaydka kaydinta"
 
@@ -530,190 +618,190 @@ msgstr "Kaydka kaydinta"
 msgid "Advanced"
 msgstr "Heersare"
 
-#: includes/class-zinn-connector-settings.php:93
+#: includes/class-zinn-connector-settings.php:98
 msgid "Check the connection now"
 msgstr "Hubi xiriirka hadda"
 
-#: includes/class-zinn-connector-settings.php:98
+#: includes/class-zinn-connector-settings.php:103
 msgid "Disconnect this site"
 msgstr "Kala xiriirka goobtan"
 
-#: includes/class-zinn-connector-settings.php:100
+#: includes/class-zinn-connector-settings.php:105
 msgid "This revokes the credential Zinn Digital® uses, so we can no longer publish to this site. Anything already published stays. Continue?"
 msgstr "Tani waxay baabi'inaysaa aqoonsiga ay isticmaasho Zinn Digital®, markaa mar dambe wax kuma daabaci karno goobtan. Wax kasta oo hore loo daabacay way sii jiri doonaan. Ma rabtaa inaad sii wadato?"
 
-#: includes/class-zinn-connector-settings.php:127
+#: includes/class-zinn-connector-settings.php:132
 msgid "What we may do on this site"
 msgstr "Waxa aan ka samayn karno boggan"
 
-#: includes/class-zinn-connector-settings.php:128
+#: includes/class-zinn-connector-settings.php:133
 msgid "The credential we hold is an ordinary WordPress application password, so WordPress itself decides what is possible. These narrow it further, on your side."
 msgstr "Aqoonsiga aan hayno waa furaha sirta ah ee caadiga ah ee arjiga WordPress, markaa WordPress lafteeda ayaa go'aamisa waxa suurtagal ah. Kuwani waxay sii koobayaan dhinacaaga."
 
-#: includes/class-zinn-connector-settings.php:133
+#: includes/class-zinn-connector-settings.php:138
 msgid "Publish articles as"
 msgstr "Ku daabac maqaallada sida"
 
-#: includes/class-zinn-connector-settings.php:134
+#: includes/class-zinn-connector-settings.php:139
 msgid "Choose “a draft” if you would rather read everything before it goes live."
 msgstr "Dooro \"qabyo-qoraal\" haddii aad doorbidid inaad wax walba akhrisatid ka hor inta aan la daabicin."
 
-#: includes/class-zinn-connector-settings.php:136
+#: includes/class-zinn-connector-settings.php:141
 msgid "Published straight away"
 msgstr "Isla markiiba la daabacay"
 
-#: includes/class-zinn-connector-settings.php:137
+#: includes/class-zinn-connector-settings.php:142
 msgid "A draft, for me to review"
 msgstr "Qabyo, si aan u eego"
 
-#: includes/class-zinn-connector-settings.php:138
+#: includes/class-zinn-connector-settings.php:143
 msgid "Pending review"
 msgstr "Dib u eegis ayaa la sugayaa"
 
-#: includes/class-zinn-connector-settings.php:139
+#: includes/class-zinn-connector-settings.php:144
 msgid "Scheduled, using the date we send"
 msgstr "Waa la qorsheeyay, iyadoo la adeegsanayo taariikhda aan dirno"
 
-#: includes/class-zinn-connector-settings.php:146
+#: includes/class-zinn-connector-settings.php:151
 msgid "Show the author as"
 msgstr "U muuji qoraaga sida"
 
-#: includes/class-zinn-connector-settings.php:147
+#: includes/class-zinn-connector-settings.php:152
 msgid "Which of your users appears as the author. This does not change who we sign in as."
 msgstr "Kee ka mid ah isticmaalayaashaada ayaa u muuqanaya qoraaga. Tani ma beddelayso cida aan ku galeyno."
 
-#: includes/class-zinn-connector-settings.php:154
+#: includes/class-zinn-connector-settings.php:159
 msgid "Put articles in"
 msgstr "Ku rid maqaallada"
 
-#: includes/class-zinn-connector-settings.php:161
+#: includes/class-zinn-connector-settings.php:166
 msgid "Allow images"
 msgstr "Oggolow sawirrada"
 
-#: includes/class-zinn-connector-settings.php:162
+#: includes/class-zinn-connector-settings.php:167
 msgid "Let Zinn Digital® upload images into this site’s media library"
 msgstr "U oggolow Zinn Digital® inuu sawirrada ku shubo maktabadda warbaahinta ee boggan"
 
-#: includes/class-zinn-connector-settings.php:163
+#: includes/class-zinn-connector-settings.php:168
 msgid "Turn this off and articles arrive without their images. Nothing already uploaded is removed."
 msgstr "Dami tan oo maqaalladu waxay ku iman doonaan sawirradooda la'aantood. Wax horay loo soo geliyay lama saarayo."
 
-#: includes/class-zinn-connector-settings.php:169
+#: includes/class-zinn-connector-settings.php:174
 msgid "Allow edits"
 msgstr "Oggolow wax ka beddelka"
 
-#: includes/class-zinn-connector-settings.php:170
+#: includes/class-zinn-connector-settings.php:175
 msgid "Let Zinn Digital® update an article it published before"
 msgstr "U oggolow Zinn Digital® inuu cusbooneysiiyo maqaal uu hore u daabacay"
 
-#: includes/class-zinn-connector-settings.php:171
+#: includes/class-zinn-connector-settings.php:176
 msgid "Used for corrections and re-optimisation. It never touches anything you wrote yourself."
 msgstr "Waxaa loo adeegsadaa sixitaanka iyo dib-u-habaynta. Waligeed ma taabato wax aad adigu gacantaada ku qortay."
 
-#: includes/class-zinn-connector-settings.php:177
+#: includes/class-zinn-connector-settings.php:182
 msgid "Tell me when something is published"
 msgstr "Ii sheeg marka wax la daabaco"
 
-#: includes/class-zinn-connector-settings.php:178
+#: includes/class-zinn-connector-settings.php:183
 msgid "Leave blank for no email. One message per article, from your own site."
 msgstr "Faaruq uga tag haddii aadan rabin iimayl. Hal farriin maqaalkiiba, oo ka socota degelkaaga gaarka ah."
 
-#: includes/class-zinn-connector-settings.php:194
+#: includes/class-zinn-connector-settings.php:199
 msgid "Off-site backups"
 msgstr "Koobiyada kaydka ah ee ka baxsan goobta"
 
-#: includes/class-zinn-connector-settings.php:195
+#: includes/class-zinn-connector-settings.php:200
 msgid "This site sends its own backup straight to Zinn® storage. Nothing passes through our servers on the way."
 msgstr "Boggani wuxuu keydkiisa toos ugu diraa kaydinta Zinn®. Waxba ma maraan adeegayaashayada inta jidka lagu jiro."
 
-#: includes/class-zinn-connector-settings.php:201
+#: includes/class-zinn-connector-settings.php:206
 msgid "Back this site up to Zinn Digital®"
 msgstr "Boggan ku kaydi Zinn Digital®"
 
-#: includes/class-zinn-connector-settings.php:208
+#: includes/class-zinn-connector-settings.php:213
 msgid "Backup token"
 msgstr "Astaanta kaydka"
 
-#: includes/class-zinn-connector-settings.php:209
+#: includes/class-zinn-connector-settings.php:214
 msgid "Paste the token shown on this site’s Backups tab in your Zinn Digital® dashboard when you chose the plugin connection. It is shown there only once; saving the connection again issues a new one."
 msgstr "Ku dheji sumadda lagu muujiyay boggan qaybta Koobiyeynta (Backups) ee ku taal dashboard-kaaga Zinn Digital® markii aad dooratay isku xirka fur-horyaalka (plugin). Waxaa halkaas lagu muujiyaa hal mar oo keliya; dib u kaydinta xiriirintu waxay soo saaraysaa mid cusub."
 
-#: includes/class-zinn-connector-settings.php:217
+#: includes/class-zinn-connector-settings.php:222
 msgid "Leave these out"
 msgstr "Kala reeb kuwan"
 
-#: includes/class-zinn-connector-settings.php:218
+#: includes/class-zinn-connector-settings.php:223
 msgid "One path per line, relative to wp-content — for example <code>cache</code> or <code>uploads/backups</code>. Caches and other backup plugins’ folders are the usual candidates."
 msgstr "Hal waddo xariiq kasta, oo la xiriirta wp-content — tusaale ahaan <code>cache</code> ama <code>uploads/backups</code>. Cache-yada iyo galalka kale ee furayaasha kaydka ayaa ah musharixiinta caadiga ah."
 
-#: includes/class-zinn-connector-settings.php:226
+#: includes/class-zinn-connector-settings.php:231
 msgid "Stop if the archive would exceed"
 msgstr "Jooji haddii kaydku ka bato"
 
-#: includes/class-zinn-connector-settings.php:227
+#: includes/class-zinn-connector-settings.php:232
 msgid "Megabytes. A shared host will usually kill a very large archive part-way; a bound turns that into a message instead of a silent failure."
 msgstr "Megabytes. Martigeliyaha la wadaago inta badan waxa uu dhexda ku joojin doonaa kayd aad u weyn; xaddiddu taas waxay u beddeshaa fariin halkii ay ka ahaan lahayd guul-darro aamusan."
 
 #. zinn-i18n: human translation — the machine translator refused this string
-#: includes/class-zinn-connector-settings.php:247
+#: includes/class-zinn-connector-settings.php:252
 msgid "Detailed logging"
 msgstr "Diiwaangelin faahfaahsan"
 
-#: includes/class-zinn-connector-settings.php:248
+#: includes/class-zinn-connector-settings.php:253
 msgid "Record what this plugin does, for support"
 msgstr "Xog ka qor waxa qalabkani qabto, si taageero loo helo"
 
-#: includes/class-zinn-connector-settings.php:249
+#: includes/class-zinn-connector-settings.php:254
 msgid "Kept on this site, capped at the last 50 entries, and included in a diagnostics report. Turn it on before reproducing a problem."
 msgstr "Waxaa lagu hayaa boggan, waxaana lagu xaddiday 50-kii gelin ee ugu dambeeyay, waxaana lagu daray warbixinta baaritaanka. Shid ka hor inta aadan dib u abuurin dhibaatada."
 
-#: includes/class-zinn-connector-settings.php:255
+#: includes/class-zinn-connector-settings.php:260
 msgid "On uninstall"
 msgstr "Marka la tirtiro"
 
-#: includes/class-zinn-connector-settings.php:256
+#: includes/class-zinn-connector-settings.php:261
 msgid "Delete this plugin’s settings when it is uninstalled"
 msgstr "Tirtir habaynta qalabkan marka la tirtiro"
 
-#: includes/class-zinn-connector-settings.php:257
+#: includes/class-zinn-connector-settings.php:262
 msgid "Uninstalling never revokes the application password — that is deliberate, so uninstalling to try something else does not break your publishing. Use Disconnect above if you want the credential gone."
 msgstr "Furista marnaba ma tirtirto erayga sirta ah ee arjiga — taasina waa ula kac, si furista si wax kale loo tijaabiyo aysan u carqaladeyn daabacaaddaada. Isticmaal Ka jar xagga sare haddii aad rabto in aqoonsigu meesha ka baxo."
 
-#: includes/class-zinn-connector-settings.php:273
+#: includes/class-zinn-connector-settings.php:278
 msgid "The user we sign in as"
 msgstr "Isticmaalaha aan ku galno"
 
-#: includes/class-zinn-connector-settings.php:294
+#: includes/class-zinn-connector-settings.php:299
 msgid "The site’s default category"
 msgstr "Qaybta caadiga ah ee goobta"
 
-#: includes/class-zinn-connector-settings.php:343
+#: includes/class-zinn-connector-settings.php:348
 #: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "Dib u xiriiri goptan"
 
-#: includes/class-zinn-connector-settings.php:343
-#: includes/class-zinn-connector-settings.php:377
+#: includes/class-zinn-connector-settings.php:348
+#: includes/class-zinn-connector-settings.php:382
 msgid "Connect this site"
 msgstr "Ku xidh boggan"
 
-#: includes/class-zinn-connector-settings.php:345
+#: includes/class-zinn-connector-settings.php:350
 msgid "Open your Zinn Digital® dashboard, go to Content → Other sites, and press “Get a pairing code”. Paste it below."
 msgstr "Fur dashboard-kaaga Zinn Digital®, aad Qoraalka → Bogagga kale, oo taabo “Hel koodhka lammaanaynta”. Ku dheji xagga hoose."
 
-#: includes/class-zinn-connector-settings.php:349
+#: includes/class-zinn-connector-settings.php:354
 msgid "Connecting again creates a fresh credential and leaves the old one in place — use Disconnect first if you want the old one gone."
 msgstr "Dib u xiriirintu waxay abuurtaa aqoonsi cusub waxayna kan hore kaga tagtaa meeshiisa — isticmaal Ka jar marka hore haddii aad rabto in kan hore meesha laga saaro."
 
-#: includes/class-zinn-connector-settings.php:359
+#: includes/class-zinn-connector-settings.php:364
 msgid "Pairing code"
 msgstr "Koodhka lammaanaynta"
 
-#: includes/class-zinn-connector-settings.php:372
+#: includes/class-zinn-connector-settings.php:377
 msgid "It expires thirty minutes after you generate it, and can only be used once."
 msgstr "Waxay dhacaysaa soddon daqiiqo ka dib markaad dhaliso, waxaana la isticmaali karaa hal mar oo keliya."
 
-#: includes/class-zinn-connector-settings.php:392
+#: includes/class-zinn-connector-settings.php:397
 msgid "You are not allowed to connect this site."
 msgstr "Loma oggola inaad ku xirto boggan."
 

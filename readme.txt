@@ -7,7 +7,7 @@ Tags: auto post, publishing, backup, application passwords, seo
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.5.33
+Stable tag: 1.5.34
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -23,7 +23,7 @@ Paste a pairing code from your Zinn Digital® dashboard and the plugin creates a
 
 The plugin does not change your site. It adds no endpoint, no shortcode and nothing to your public pages, and it makes no outbound request at all until you pair it or switch on Post to Zinn® Social.
 
-Everything it sends is listed under **External services** below. In short: one request when you press Connect, a connection-status check for its own screen, and — only if you switch scheduled backups on in your Zinn Digital® dashboard — an hourly check for a due backup, plus the upload itself when one is due — and, only if you switch on Post to Zinn® Social, one request per newly published post.
+Everything it sends is listed under **External services** below. In short: one request when you press Connect, a connection-status check for its own screen, and — only if you switch scheduled backups on in your Zinn Digital® dashboard — an hourly check for a due backup, plus the upload itself when one is due — and, only if you switch on Post to Zinn® Social, one request per newly published post — and one request each time you press Ask on the Ask Zinn® tab.
 
 = What you can do with it =
 
@@ -118,6 +118,14 @@ published to this site. It is useless without that service, and it only ever tal
   dashboard can show which updates are available. The plugin refuses any request made with that
   credential that would install, activate, update or remove a plugin or theme, or change your
   settings or users: those changes are yours to make in wp-admin.
+* **Ask Zinn® — only when you press Ask on the plugin's Ask Zinn® tab.** The plugin posts your
+  question to `https://api.zinndigital.com/v1/connector/assistant/ask` with the site token it
+  received when you connected, your WordPress language, and this site's WordPress facts:
+  WordPress and PHP versions, the active theme's name and version, and the name, version and any
+  waiting update of each active plugin. Zinn Digital® answers it. If the answer suggests a change
+  inside WordPress (deactivating one named plugin, or re-saving permalinks), the tab shows it as a
+  preview with Apply and Dismiss buttons: the change is made on this site, by WordPress itself,
+  only when you press Apply. Zinn Digital® never makes it.
 * **Update checks.** The plugin asks Zinn Digital® whether a newer version of itself exists.
   Only the plugin's own slug and version are sent.
 * **Post to Zinn® Social on publish — only after you switch it on and paste a hook address on the
@@ -217,6 +225,9 @@ Digital® and it happens **after** the page has been sent to the visitor, so it 
 anybody. With backups off, the plugin never runs on a front-end request.
 
 == Changelog ==
+
+= 1.5.34 =
+* New Ask Zinn® tab: ask about this site (slow, down, an error, DNS, SSL, how to do something) and get the same assistant as your Zinn® dashboard, for this site only. It may prepare a change inside WordPress (deactivate one plugin to test a conflict, or re-save permalinks); you see a preview and nothing changes until you press Apply.
 
 = 1.5.33 =
 * The AI visibility link in the Zinn® panel now goes straight to its page.

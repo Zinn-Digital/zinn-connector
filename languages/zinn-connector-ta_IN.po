@@ -183,6 +183,94 @@ msgid_plural "%d settings imported. Passwords and API keys are never in an expor
 msgstr[0] "%d அமைப்பு இறக்குமதி செய்யப்பட்டது. கடவுச்சொற்கள் மற்றும் API விசைகள் ஒருபோதும் ஏற்றுமதியில் இருக்காது, எனவே அவற்றை மீண்டும் உள்ளிடவும்."
 msgstr[1] "%d அமைப்புகள் இறக்குமதி செய்யப்பட்டன. கடவுச்சொற்களும் API விசைகளும் ஒருபோதும் ஏற்றுமதியில் இருக்காது, எனவே அவற்றை மீண்டும் உள்ளிடவும்."
 
+#. translators: %s: plugin name.
+#: includes/class-zinn-connector-assistant.php:161
+#, php-format
+msgid "Deactivate the plugin \"%s\". Its settings and data stay; you can activate it again on the Plugins screen at any time."
+msgstr "\"%s\" செருகுநிரலைச் செயலிழக்கச் செய்க. அதன் அமைப்புகள் மற்றும் தரவுகள் அப்படியே இருக்கும்; செருகுநிரல்கள் திரையில் எப்போது வேண்டுமானாலும் இதை மீண்டும் செயல்படுத்தலாம்."
+
+#: includes/class-zinn-connector-assistant.php:165
+msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
+msgstr "உங்கள் நிலையான இணைப்புகளை மீண்டும் சேமிக்கவும் (அமைப்புகள் > நிலையான இணைப்புகள் என்பதில் சேமி என்பதை அழுத்துவது போன்றது). வேறு எதுவும் மாறாது."
+
+#: includes/class-zinn-connector-assistant.php:206
+#: includes/class-zinn-connector-assistant.php:290
+msgid "You do not have permission to do that."
+msgstr "இதைச் செய்ய உங்களுக்கு அனுமதி இல்லை."
+
+#: includes/class-zinn-connector-assistant.php:323
+msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
+msgstr "இந்த தளம் குறித்து Zinn®-இடம் கேளுங்கள்: இது ஏன் மெதுவாக உள்ளது அல்லது முடங்கியுள்ளது, ஒரு பிழை, DNS அல்லது SSL, அல்லது ஒன்றை எவ்வாறு செய்வது என்பது பற்றி. இது இந்த தளத்தையும் எங்களது உதவி கட்டுரைகளையும் படிக்க முடியும், மேலும் உங்களுக்காக WordPress-க்குள் ஒரு மாற்றத்தை தயார் செய்யலாம். நீங்கள் பயன்படுத்து என்பதை அழுத்தும் வரை எதுவும் மாறாது."
+
+#: includes/class-zinn-connector-assistant.php:325
+msgid "Connect this site on the Connection tab first."
+msgstr "முதலில் இந்த தளத்தை Connection கீற்றில் இணைக்கவும்."
+
+#: includes/class-zinn-connector-assistant.php:330
+msgid "You asked"
+msgstr "நீங்கள் கேட்டீர்கள்"
+
+#: includes/class-zinn-connector-assistant.php:339
+msgid "Your question"
+msgstr "உங்கள் கேள்வி"
+
+#: includes/class-zinn-connector-assistant.php:343
+msgid "Start a new conversation"
+msgstr "புதிய உரையாடலைத் தொடங்குங்கள்"
+
+#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-settings.php:90
+msgid "Ask Zinn®"
+msgstr "Zinn®-இடம் கேளுங்கள்"
+
+#: includes/class-zinn-connector-assistant.php:347
+msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
+msgstr "உங்கள் கேள்விக்கு பதிலளிக்க, உங்கள் கேள்வி, இந்த தளத்தின் முகவரி மற்றும் அதன் WordPress விவரங்கள் (WordPress மற்றும் PHP பதிப்புகள், தீம், செயலில் உள்ள செருகுநிரல்கள்) Zinn Digital®-க்கு அனுப்பப்படுகின்றன."
+
+#: includes/class-zinn-connector-assistant.php:361
+msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
+msgstr "இந்த தளம் இணைக்கப்படவில்லை, அல்லது அதன் இணைப்பு அகற்றப்பட்டது. இணைப்பு தாவலில் அதை மீண்டும் இணைக்கவும்."
+
+#: includes/class-zinn-connector-assistant.php:363
+msgid "Type a question first."
+msgstr "முதலில் ஒரு கேள்வியைத் தட்டச்சு செய்யவும்."
+
+#: includes/class-zinn-connector-assistant.php:365
+msgid "Too many questions in a short time. Wait a minute and ask again."
+msgstr "குறுகிய நேரத்தில் மிக அதிகமான கேள்விகள். தயவுசெய்து ஒரு நிமிடம் காத்திருந்து மீண்டும் கேட்கவும்."
+
+#: includes/class-zinn-connector-assistant.php:369
+msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
+msgstr "Ask Zinn® இப்போது பதிலளிக்க முடியவில்லை. சிறிது நேரத்தில் மீண்டும் முயற்சிக்கவும் அல்லது உங்கள் Zinn Digital® டாஷ்போர்டில் ஒரு ஆதரவு டிக்கெட்டைத் திறக்கவும்."
+
+#: includes/class-zinn-connector-assistant.php:376
+msgid "Open a support ticket"
+msgstr "ஆதரவு டிக்கெட்டைத் திறக்கவும்"
+
+#: includes/class-zinn-connector-assistant.php:395
+msgid "Prepared change: preview"
+msgstr "தயாரான மாற்றம்: முன்னோட்டம்"
+
+#: includes/class-zinn-connector-assistant.php:406
+msgid "Apply"
+msgstr "செயல்படுத்து"
+
+#: includes/class-zinn-connector-assistant.php:407
+msgid "Dismiss"
+msgstr "நிராகரி"
+
+#: includes/class-zinn-connector-assistant.php:411
+msgid "Applied."
+msgstr "பயன்படுத்தப்பட்டது."
+
+#: includes/class-zinn-connector-assistant.php:413
+msgid "Dismissed. Nothing was changed."
+msgstr "நிராகரிக்கப்பட்டது. எதுவும் மாற்றப்படவில்லை."
+
+#: includes/class-zinn-connector-assistant.php:415
+msgid "Not applied: your account cannot make this change here, or it was already made."
+msgstr "பயன்படுத்தப்படவில்லை: உங்கள் கணக்கு இந்த மாற்றத்தை இங்கே செய்ய முடியாது, அல்லது ஏற்கனவே செய்யப்பட்டுவிட்டது."
+
 #. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
 #: includes/class-zinn-connector-backup.php:223
 #, php-format
@@ -522,7 +610,7 @@ msgid "Publishing"
 msgstr "வெளியிடுகிறது"
 
 #: includes/class-zinn-connector-settings.php:69
-#: includes/class-zinn-connector-settings.php:200
+#: includes/class-zinn-connector-settings.php:205
 msgid "Backups"
 msgstr "காப்புப்பிரதிகள்"
 
@@ -530,189 +618,189 @@ msgstr "காப்புப்பிரதிகள்"
 msgid "Advanced"
 msgstr "மேம்பட்ட"
 
-#: includes/class-zinn-connector-settings.php:93
+#: includes/class-zinn-connector-settings.php:98
 msgid "Check the connection now"
 msgstr "இணைப்பை இப்போது சரிபார்க்கவும்"
 
-#: includes/class-zinn-connector-settings.php:98
+#: includes/class-zinn-connector-settings.php:103
 msgid "Disconnect this site"
 msgstr "இந்த தளத்தின் இணைப்பைத் துண்டிக்கவும்"
 
-#: includes/class-zinn-connector-settings.php:100
+#: includes/class-zinn-connector-settings.php:105
 msgid "This revokes the credential Zinn Digital® uses, so we can no longer publish to this site. Anything already published stays. Continue?"
 msgstr "இது Zinn Digital® பயன்படுத்தும் நற்சான்றிதழைத் திரும்பப் பெறுகிறது, எனவே எங்களால் இனி இந்தத் தளத்தில் வெளியிட முடியாது. ஏற்கனவே வெளியிடப்பட்டவை அனைத்தும் அப்படியே இருக்கும். தொடர விரும்புகிறீர்களா?"
 
-#: includes/class-zinn-connector-settings.php:127
+#: includes/class-zinn-connector-settings.php:132
 msgid "What we may do on this site"
 msgstr "இந்த தளத்தில் நாம் என்ன செய்யலாம்"
 
-#: includes/class-zinn-connector-settings.php:128
+#: includes/class-zinn-connector-settings.php:133
 msgid "The credential we hold is an ordinary WordPress application password, so WordPress itself decides what is possible. These narrow it further, on your side."
 msgstr "நாங்கள் வைத்திருக்கும் நற்சான்றிதழ் ஒரு சாதாரண WordPress பயன்பாட்டு கடவுச்சொல் ஆகும், எனவே சாத்தியமானது எது என்பதை WordPress-ஏ தீர்மானிக்கிறது. இவை உங்கள் தரப்பில் அதை மேலும் சுருக்குகின்றன."
 
-#: includes/class-zinn-connector-settings.php:133
+#: includes/class-zinn-connector-settings.php:138
 msgid "Publish articles as"
 msgstr "கட்டுரைகளை இவ்வாறு வெளியிடுக"
 
-#: includes/class-zinn-connector-settings.php:134
+#: includes/class-zinn-connector-settings.php:139
 msgid "Choose “a draft” if you would rather read everything before it goes live."
 msgstr "எல்லாம் நேரலைக்கு வருவதற்கு முன் அனைத்தையும் படிக்க விரும்பினால், \"வரைவு\" என்பதைத் தேர்ந்தெடுக்கவும்."
 
-#: includes/class-zinn-connector-settings.php:136
+#: includes/class-zinn-connector-settings.php:141
 msgid "Published straight away"
 msgstr "உடனடியாக வெளியிடப்பட்டது"
 
-#: includes/class-zinn-connector-settings.php:137
+#: includes/class-zinn-connector-settings.php:142
 msgid "A draft, for me to review"
 msgstr "நான் மதிப்பாய்வு செய்ய ஒரு வரைவு"
 
-#: includes/class-zinn-connector-settings.php:138
+#: includes/class-zinn-connector-settings.php:143
 msgid "Pending review"
 msgstr "மதிப்பாய்வு நிலுவையில் உள்ளது"
 
-#: includes/class-zinn-connector-settings.php:139
+#: includes/class-zinn-connector-settings.php:144
 msgid "Scheduled, using the date we send"
 msgstr "நாங்கள் அனுப்பும் தேதியைப் பயன்படுத்தி திட்டமிடப்பட்டது"
 
-#: includes/class-zinn-connector-settings.php:146
+#: includes/class-zinn-connector-settings.php:151
 msgid "Show the author as"
 msgstr "எழுத்தாளரை இவ்வாறு காட்டு"
 
-#: includes/class-zinn-connector-settings.php:147
+#: includes/class-zinn-connector-settings.php:152
 msgid "Which of your users appears as the author. This does not change who we sign in as."
 msgstr "உங்கள் பயனர்களில் யார் ஆசிரியராகக் காட்டப்படுகிறார். நாங்கள் யாராக உள்நுழைகிறோம் என்பதை இது மாற்றாது."
 
-#: includes/class-zinn-connector-settings.php:154
+#: includes/class-zinn-connector-settings.php:159
 msgid "Put articles in"
 msgstr "கட்டுரைகளை இதில் இடவும்"
 
-#: includes/class-zinn-connector-settings.php:161
+#: includes/class-zinn-connector-settings.php:166
 msgid "Allow images"
 msgstr "படங்களை அனுமதி"
 
-#: includes/class-zinn-connector-settings.php:162
+#: includes/class-zinn-connector-settings.php:167
 msgid "Let Zinn Digital® upload images into this site’s media library"
 msgstr "இந்த தளத்தின் ஊடக நூலகத்தில் படங்களைப் பதிவேற்ற Zinn Digital®-ஐ அனுமதிக்கவும்"
 
-#: includes/class-zinn-connector-settings.php:163
+#: includes/class-zinn-connector-settings.php:168
 msgid "Turn this off and articles arrive without their images. Nothing already uploaded is removed."
 msgstr "இதை அணைக்கவும், கட்டுரைகள் அவற்றின் படங்கள் இல்லாமல் வரும். ஏற்கனவே பதிவேற்றப்பட்ட எதுவும் அகற்றப்படாது."
 
-#: includes/class-zinn-connector-settings.php:169
+#: includes/class-zinn-connector-settings.php:174
 msgid "Allow edits"
 msgstr "திருத்தங்களை அனுமதிக்கவும்"
 
-#: includes/class-zinn-connector-settings.php:170
+#: includes/class-zinn-connector-settings.php:175
 msgid "Let Zinn Digital® update an article it published before"
 msgstr "முன்பு வெளியிட்ட கட்டுரையை Zinn Digital® புதுப்பிக்க அனுமதிக்கவும்"
 
-#: includes/class-zinn-connector-settings.php:171
+#: includes/class-zinn-connector-settings.php:176
 msgid "Used for corrections and re-optimisation. It never touches anything you wrote yourself."
 msgstr "திருத்தங்கள் மற்றும் மறு உகப்பாக்கத்திற்குப் பயன்படுத்தப்படுகிறது. நீங்கள் சொந்தமாக எழுதிய எதையும் இது ஒருபோதும் மாற்றாது."
 
-#: includes/class-zinn-connector-settings.php:177
+#: includes/class-zinn-connector-settings.php:182
 msgid "Tell me when something is published"
 msgstr "ஏதேனும் வெளியிடப்படும் போது எனக்குத் தெரிவிக்கவும்"
 
-#: includes/class-zinn-connector-settings.php:178
+#: includes/class-zinn-connector-settings.php:183
 msgid "Leave blank for no email. One message per article, from your own site."
 msgstr "மின்னஞ்சல் தேவையில்லை எனில் காலியாக விடவும். உங்கள் சொந்த தளத்திலிருந்து ஒரு கட்டுரைக்கு ஒரு செய்தி."
 
-#: includes/class-zinn-connector-settings.php:194
+#: includes/class-zinn-connector-settings.php:199
 msgid "Off-site backups"
 msgstr "ஆஃப்-சைட் காப்புப்பிரதிகள்"
 
-#: includes/class-zinn-connector-settings.php:195
+#: includes/class-zinn-connector-settings.php:200
 msgid "This site sends its own backup straight to Zinn® storage. Nothing passes through our servers on the way."
 msgstr "இந்த தளம் தனது சொந்த காப்புப்பிரதியை நேரடியாக Zinn® சேமிப்பகத்திற்கு அனுப்புகிறது. வழியில் எங்கள் சேவையகங்கள் வழியாக எதுவும் செல்லாது."
 
-#: includes/class-zinn-connector-settings.php:201
+#: includes/class-zinn-connector-settings.php:206
 msgid "Back this site up to Zinn Digital®"
 msgstr "இந்த தளத்தை Zinn Digital®-இல் காப்புநகலெடுக்கவும்"
 
-#: includes/class-zinn-connector-settings.php:208
+#: includes/class-zinn-connector-settings.php:213
 msgid "Backup token"
 msgstr "காப்பு டோக்கன்"
 
-#: includes/class-zinn-connector-settings.php:209
+#: includes/class-zinn-connector-settings.php:214
 msgid "Paste the token shown on this site’s Backups tab in your Zinn Digital® dashboard when you chose the plugin connection. It is shown there only once; saving the connection again issues a new one."
 msgstr "செருகுநிரல் இணைப்பை நீங்கள் தேர்ந்தெடுத்தபோது, உங்கள் Zinn Digital® டாஷ்போர்டில் இந்த தளத்தின் காப்புப்பிரதிகள் தாவலில் காட்டப்பட்ட டோக்கனை ஒட்டவும். அது அங்கே ஒரு முறை மட்டுமே காட்டப்படும்; இணைப்பை மீண்டும் சேமிப்பது புதிய ஒன்றை வழங்கும்."
 
-#: includes/class-zinn-connector-settings.php:217
+#: includes/class-zinn-connector-settings.php:222
 msgid "Leave these out"
 msgstr "இவற்றைத் தவிர்க்கவும்"
 
-#: includes/class-zinn-connector-settings.php:218
+#: includes/class-zinn-connector-settings.php:223
 msgid "One path per line, relative to wp-content — for example <code>cache</code> or <code>uploads/backups</code>. Caches and other backup plugins’ folders are the usual candidates."
 msgstr "wp-content உடன் தொடர்புடைய ஒரு வரிக்கு ஒரு பாதை — உதாரணமாக <code>cache</code> அல்லது <code>uploads/backups</code>. இடைக்கால நினைவகம் (caches) மற்றும் பிற காப்புநகல் செருகுநிரல்களின் கோப்புறைகள் பொதுவான தேர்வுகளாகும்."
 
-#: includes/class-zinn-connector-settings.php:226
+#: includes/class-zinn-connector-settings.php:231
 msgid "Stop if the archive would exceed"
 msgstr "காப்பகம் இதை விட அதிகமாக இருந்தால் நிறுத்தவும்"
 
-#: includes/class-zinn-connector-settings.php:227
+#: includes/class-zinn-connector-settings.php:232
 msgid "Megabytes. A shared host will usually kill a very large archive part-way; a bound turns that into a message instead of a silent failure."
 msgstr "மெகாபைட்டுகள். ஒரு பகிர்வு ஹோஸ்ட் வழக்கமாக மிகப் பெரிய காப்பகத்தை பாதியிலேயே நிறுத்திவிடும்; ஒரு வரம்பு அதை அமைதியான தோல்விக்கு பதிலாக ஒரு செய்தியாக மாற்றுகிறது."
 
-#: includes/class-zinn-connector-settings.php:247
+#: includes/class-zinn-connector-settings.php:252
 msgid "Detailed logging"
 msgstr "விரிவான பதிவேற்றம்"
 
-#: includes/class-zinn-connector-settings.php:248
+#: includes/class-zinn-connector-settings.php:253
 msgid "Record what this plugin does, for support"
 msgstr "ஆதரவிற்காக, இந்தச் செருகுநிரல் என்ன செய்கிறது என்பதைப் பதிவுசெய்க"
 
-#: includes/class-zinn-connector-settings.php:249
+#: includes/class-zinn-connector-settings.php:254
 msgid "Kept on this site, capped at the last 50 entries, and included in a diagnostics report. Turn it on before reproducing a problem."
 msgstr "இந்த தளத்தில் வைக்கப்பட்டு, கடைசி 50 பதிவுகளுக்கு வரம்பிடப்பட்டு, கண்டறியும் அறிக்கையில் சேர்க்கப்பட்டுள்ளது. சிக்கலை மீண்டும் உருவாக்குவதற்கு முன் இதை இயக்கவும்."
 
-#: includes/class-zinn-connector-settings.php:255
+#: includes/class-zinn-connector-settings.php:260
 msgid "On uninstall"
 msgstr "நிறுவல் நீக்கும் போது"
 
-#: includes/class-zinn-connector-settings.php:256
+#: includes/class-zinn-connector-settings.php:261
 msgid "Delete this plugin’s settings when it is uninstalled"
 msgstr "இந்தச் செருகுநிரல் நீக்கப்படும்போது அதன் அமைப்புகளை நீக்குக"
 
-#: includes/class-zinn-connector-settings.php:257
+#: includes/class-zinn-connector-settings.php:262
 msgid "Uninstalling never revokes the application password — that is deliberate, so uninstalling to try something else does not break your publishing. Use Disconnect above if you want the credential gone."
 msgstr "நிரல்நீக்குவது பயன்பாட்டு கடவுச்சொல்லை ஒருபோதும் திரும்பப் பெறாது — இது வேண்டுமென்றே செய்யப்படுகிறது, எனவே வேறு எதையாவது முயற்சிப்பதற்காக நிரல்நீக்குவது உங்கள் வெளியீட்டைப் பாதிக்காது. அங்கீகாரச் சான்று நீக்கப்பட வேண்டுமெனில் மேலே உள்ள இணைப்பைத் துண்டி என்பதைப் பயன்படுத்தவும்."
 
-#: includes/class-zinn-connector-settings.php:273
+#: includes/class-zinn-connector-settings.php:278
 msgid "The user we sign in as"
 msgstr "நாம் உள்நுழையும் பயனர்"
 
-#: includes/class-zinn-connector-settings.php:294
+#: includes/class-zinn-connector-settings.php:299
 msgid "The site’s default category"
 msgstr "தளத்தின் முன்னிருப்பு வகை"
 
-#: includes/class-zinn-connector-settings.php:343
+#: includes/class-zinn-connector-settings.php:348
 #: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "இந்த தளத்தை மீண்டும் இணைக்கவும்"
 
-#: includes/class-zinn-connector-settings.php:343
-#: includes/class-zinn-connector-settings.php:377
+#: includes/class-zinn-connector-settings.php:348
+#: includes/class-zinn-connector-settings.php:382
 msgid "Connect this site"
 msgstr "இந்த தளத்தை இணைக்கவும்"
 
-#: includes/class-zinn-connector-settings.php:345
+#: includes/class-zinn-connector-settings.php:350
 msgid "Open your Zinn Digital® dashboard, go to Content → Other sites, and press “Get a pairing code”. Paste it below."
 msgstr "உங்கள் Zinn Digital® டாஷ்போர்டைத் திறந்து, உள்ளடக்கம் → பிற தளங்கள் என்பதற்குச் சென்று, “இணைத்தல் குறியீட்டைப் பெறுக” என்பதை அழுத்தவும். அதை கீழே ஒட்டவும்."
 
-#: includes/class-zinn-connector-settings.php:349
+#: includes/class-zinn-connector-settings.php:354
 msgid "Connecting again creates a fresh credential and leaves the old one in place — use Disconnect first if you want the old one gone."
 msgstr "மீண்டும் இணைப்பது புதிய நற்சான்றிதழை உருவாக்குகிறது மற்றும் பழையதை அப்படியே வைத்திருக்கிறது — பழையது நீக்கப்பட வேண்டும் என நீங்கள் விரும்பினால் முதலில் இணைப்பைத் துண்டி என்பதைப் பயன்படுத்தவும்."
 
-#: includes/class-zinn-connector-settings.php:359
+#: includes/class-zinn-connector-settings.php:364
 msgid "Pairing code"
 msgstr "இணைத்தல் குறியீடு"
 
-#: includes/class-zinn-connector-settings.php:372
+#: includes/class-zinn-connector-settings.php:377
 msgid "It expires thirty minutes after you generate it, and can only be used once."
 msgstr "நீங்கள் அதை உருவாக்கிய முப்பது நிமிடங்களுக்குப் பிறகு அதன் காலாவதியாகும், மேலும் அதை ஒரு முறை மட்டுமே பயன்படுத்த முடியும்."
 
-#: includes/class-zinn-connector-settings.php:392
+#: includes/class-zinn-connector-settings.php:397
 msgid "You are not allowed to connect this site."
 msgstr "இந்த தளத்தை இணைக்க உங்களுக்கு அனுமதி இல்லை."
 

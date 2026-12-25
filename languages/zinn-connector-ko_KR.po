@@ -182,6 +182,94 @@ msgid "%d setting imported. Passwords and API keys are never in an export, so en
 msgid_plural "%d settings imported. Passwords and API keys are never in an export, so enter those again."
 msgstr[0] "%d개의 설정을 가져왔습니다. 비밀번호와 API 키는 내보내기에 포함되지 않으므로 다시 입력해 주십시오."
 
+#. translators: %s: plugin name.
+#: includes/class-zinn-connector-assistant.php:161
+#, php-format
+msgid "Deactivate the plugin \"%s\". Its settings and data stay; you can activate it again on the Plugins screen at any time."
+msgstr "\"%s\" 플러그인을 비활성화합니다. 해당 설정과 데이터는 유지되며, 플러그인 화면에서 언제든지 다시 활성화할 수 있습니다."
+
+#: includes/class-zinn-connector-assistant.php:165
+msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
+msgstr "고유주소를 다시 저장하세요 (설정 > 고유주소에서 저장을 누르는 것과 동일합니다). 다른 것은 변경되지 않습니다."
+
+#: includes/class-zinn-connector-assistant.php:206
+#: includes/class-zinn-connector-assistant.php:290
+msgid "You do not have permission to do that."
+msgstr "그 작업을 수행할 권한이 없습니다."
+
+#: includes/class-zinn-connector-assistant.php:323
+msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
+msgstr "이 사이트에 대해 Zinn®에 문의하세요: 왜 느리거나 다운되었는지, 오류, DNS 또는 SSL, 어떤 작업을 수행하는 방법 등에 대해 물어보세요. 이 사이트와 당사의 도움말 문서를 읽을 수 있으며, WordPress 내에서 사용자를 위한 변경 사항을 준비할 수 있습니다. 적용을 누를 때까지는 아무것도 변경되지 않습니다."
+
+#: includes/class-zinn-connector-assistant.php:325
+msgid "Connect this site on the Connection tab first."
+msgstr "먼저 Connection 탭에서 이 사이트를 연결하세요."
+
+#: includes/class-zinn-connector-assistant.php:330
+msgid "You asked"
+msgstr "질문하신 내용"
+
+#: includes/class-zinn-connector-assistant.php:339
+msgid "Your question"
+msgstr "질문"
+
+#: includes/class-zinn-connector-assistant.php:343
+msgid "Start a new conversation"
+msgstr "새 대화 시작"
+
+#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-settings.php:90
+msgid "Ask Zinn®"
+msgstr "Zinn®에게 물어보기"
+
+#: includes/class-zinn-connector-assistant.php:347
+msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
+msgstr "질문에 답변하기 위해 귀하의 질문, 이 사이트 주소 및 WordPress 정보(WordPress 및 PHP 버전, 테마, 활성 플러그인)가 Zinn Digital®(으)로 전송됩니다."
+
+#: includes/class-zinn-connector-assistant.php:361
+msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
+msgstr "이 사이트는 연결되어 있지 않거나 연결이 제거되었습니다. 연결 탭에서 다시 연결하세요."
+
+#: includes/class-zinn-connector-assistant.php:363
+msgid "Type a question first."
+msgstr "먼저 질문을 입력하세요."
+
+#: includes/class-zinn-connector-assistant.php:365
+msgid "Too many questions in a short time. Wait a minute and ask again."
+msgstr "짧은 시간에 너무 많은 질문이 있었습니다. 1분 후에 다시 질문해 주세요."
+
+#: includes/class-zinn-connector-assistant.php:369
+msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
+msgstr "Ask Zinn®이(가) 방금 응답하지 못했습니다. 잠시 후 다시 시도하시거나, Zinn Digital® 대시보드에서 지원 티켓을 등록해 주세요."
+
+#: includes/class-zinn-connector-assistant.php:376
+msgid "Open a support ticket"
+msgstr "지원 티켓 생성"
+
+#: includes/class-zinn-connector-assistant.php:395
+msgid "Prepared change: preview"
+msgstr "준비된 변경 사항: 미리보기"
+
+#: includes/class-zinn-connector-assistant.php:406
+msgid "Apply"
+msgstr "적용"
+
+#: includes/class-zinn-connector-assistant.php:407
+msgid "Dismiss"
+msgstr "닫기"
+
+#: includes/class-zinn-connector-assistant.php:411
+msgid "Applied."
+msgstr "적용되었습니다."
+
+#: includes/class-zinn-connector-assistant.php:413
+msgid "Dismissed. Nothing was changed."
+msgstr "취소되었습니다. 아무것도 변경되지 않았습니다."
+
+#: includes/class-zinn-connector-assistant.php:415
+msgid "Not applied: your account cannot make this change here, or it was already made."
+msgstr "적용되지 않음: 귀하의 계정은 여기에서 이 변경을 수행할 수 없거나, 이미 변경되었습니다."
+
 #. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
 #: includes/class-zinn-connector-backup.php:223
 #, php-format
@@ -521,7 +609,7 @@ msgid "Publishing"
 msgstr "발행 중"
 
 #: includes/class-zinn-connector-settings.php:69
-#: includes/class-zinn-connector-settings.php:200
+#: includes/class-zinn-connector-settings.php:205
 msgid "Backups"
 msgstr "백업"
 
@@ -529,189 +617,189 @@ msgstr "백업"
 msgid "Advanced"
 msgstr "고급"
 
-#: includes/class-zinn-connector-settings.php:93
+#: includes/class-zinn-connector-settings.php:98
 msgid "Check the connection now"
 msgstr "지금 연결 확인"
 
-#: includes/class-zinn-connector-settings.php:98
+#: includes/class-zinn-connector-settings.php:103
 msgid "Disconnect this site"
 msgstr "이 사이트 연결 해제"
 
-#: includes/class-zinn-connector-settings.php:100
+#: includes/class-zinn-connector-settings.php:105
 msgid "This revokes the credential Zinn Digital® uses, so we can no longer publish to this site. Anything already published stays. Continue?"
 msgstr "이렇게 하면 Zinn Digital®에서 사용하는 자격 증명이 해지되므로 더 이상 이 사이트에 게시할 수 없습니다. 이미 게시된 모든 항목은 유지됩니다. 계속하시겠습니까?"
 
-#: includes/class-zinn-connector-settings.php:127
+#: includes/class-zinn-connector-settings.php:132
 msgid "What we may do on this site"
 msgstr "이 사이트에서 당사가 할 수 있는 작업"
 
-#: includes/class-zinn-connector-settings.php:128
+#: includes/class-zinn-connector-settings.php:133
 msgid "The credential we hold is an ordinary WordPress application password, so WordPress itself decides what is possible. These narrow it further, on your side."
 msgstr "저희가 보유한 자격 증명은 일반적인 WordPress 애플리케이션 비밀번호이므로 무엇이 가능한지는 WordPress 자체가 결정합니다. 이는 귀하 측에서 이를 더욱 좁히는 역할을 합니다."
 
-#: includes/class-zinn-connector-settings.php:133
+#: includes/class-zinn-connector-settings.php:138
 msgid "Publish articles as"
 msgstr "게시글 발행 이름"
 
-#: includes/class-zinn-connector-settings.php:134
+#: includes/class-zinn-connector-settings.php:139
 msgid "Choose “a draft” if you would rather read everything before it goes live."
 msgstr "게시되기 전에 모든 내용을 먼저 확인하려면 \"임시글\"을 선택하세요."
 
-#: includes/class-zinn-connector-settings.php:136
+#: includes/class-zinn-connector-settings.php:141
 msgid "Published straight away"
 msgstr "즉시 발행됨"
 
-#: includes/class-zinn-connector-settings.php:137
+#: includes/class-zinn-connector-settings.php:142
 msgid "A draft, for me to review"
 msgstr "검토할 초안"
 
-#: includes/class-zinn-connector-settings.php:138
+#: includes/class-zinn-connector-settings.php:143
 msgid "Pending review"
 msgstr "검토 대기 중"
 
-#: includes/class-zinn-connector-settings.php:139
+#: includes/class-zinn-connector-settings.php:144
 msgid "Scheduled, using the date we send"
 msgstr "전송 날짜를 기준으로 예약됨"
 
-#: includes/class-zinn-connector-settings.php:146
+#: includes/class-zinn-connector-settings.php:151
 msgid "Show the author as"
 msgstr "작성자를 다음으로 표시"
 
-#: includes/class-zinn-connector-settings.php:147
+#: includes/class-zinn-connector-settings.php:152
 msgid "Which of your users appears as the author. This does not change who we sign in as."
 msgstr "어떤 사용자가 작성자로 표시될지 설정합니다. 로그인하는 계정은 변경되지 않습니다."
 
-#: includes/class-zinn-connector-settings.php:154
+#: includes/class-zinn-connector-settings.php:159
 msgid "Put articles in"
 msgstr "다음에 글 넣기"
 
-#: includes/class-zinn-connector-settings.php:161
+#: includes/class-zinn-connector-settings.php:166
 msgid "Allow images"
 msgstr "이미지 허용"
 
-#: includes/class-zinn-connector-settings.php:162
+#: includes/class-zinn-connector-settings.php:167
 msgid "Let Zinn Digital® upload images into this site’s media library"
 msgstr "Zinn Digital®이(가) 이 사이트의 미디어 라이브러리에 이미지를 업로드하도록 허용"
 
-#: includes/class-zinn-connector-settings.php:163
+#: includes/class-zinn-connector-settings.php:168
 msgid "Turn this off and articles arrive without their images. Nothing already uploaded is removed."
 msgstr "이 옵션을 끄면 글이 이미지 없이 전송됩니다. 이미 업로드된 항목은 삭제되지 않습니다."
 
-#: includes/class-zinn-connector-settings.php:169
+#: includes/class-zinn-connector-settings.php:174
 msgid "Allow edits"
 msgstr "편집 허용"
 
-#: includes/class-zinn-connector-settings.php:170
+#: includes/class-zinn-connector-settings.php:175
 msgid "Let Zinn Digital® update an article it published before"
 msgstr "Zinn Digital®이 이전에 게시한 문서를 업데이트하도록 허용"
 
-#: includes/class-zinn-connector-settings.php:171
+#: includes/class-zinn-connector-settings.php:176
 msgid "Used for corrections and re-optimisation. It never touches anything you wrote yourself."
 msgstr "수정 및 재최적화에 사용됩니다. 직접 작성하신 내용은 절대 수정하지 않습니다."
 
-#: includes/class-zinn-connector-settings.php:177
+#: includes/class-zinn-connector-settings.php:182
 msgid "Tell me when something is published"
 msgstr "무언가 게시되면 알려주세요"
 
-#: includes/class-zinn-connector-settings.php:178
+#: includes/class-zinn-connector-settings.php:183
 msgid "Leave blank for no email. One message per article, from your own site."
 msgstr "이메일을 받지 않으려면 비워 두십시오. 회원님의 사이트에서 게시물당 하나의 메시지가 발송됩니다."
 
-#: includes/class-zinn-connector-settings.php:194
+#: includes/class-zinn-connector-settings.php:199
 msgid "Off-site backups"
 msgstr "오프사이트 백업"
 
-#: includes/class-zinn-connector-settings.php:195
+#: includes/class-zinn-connector-settings.php:200
 msgid "This site sends its own backup straight to Zinn® storage. Nothing passes through our servers on the way."
 msgstr "이 사이트는 자체 백업을 Zinn® 스토리지로 직접 전송합니다. 전송 과정에서 당사 서버를 거치는 것은 전혀 없습니다."
 
-#: includes/class-zinn-connector-settings.php:201
+#: includes/class-zinn-connector-settings.php:206
 msgid "Back this site up to Zinn Digital®"
 msgstr "이 사이트를 Zinn Digital®에 백업"
 
-#: includes/class-zinn-connector-settings.php:208
+#: includes/class-zinn-connector-settings.php:213
 msgid "Backup token"
 msgstr "백업 토큰"
 
-#: includes/class-zinn-connector-settings.php:209
+#: includes/class-zinn-connector-settings.php:214
 msgid "Paste the token shown on this site’s Backups tab in your Zinn Digital® dashboard when you chose the plugin connection. It is shown there only once; saving the connection again issues a new one."
 msgstr "플러그인 연결을 선택했을 때 Zinn Digital® 대시보드의 이 사이트 «백업» 탭에 표시된 토큰을 붙여넣으세요. 해당 토큰은 한 번만 표시되며, 연결을 다시 저장하면 새 토큰이 발급됩니다."
 
-#: includes/class-zinn-connector-settings.php:217
+#: includes/class-zinn-connector-settings.php:222
 msgid "Leave these out"
 msgstr "제외하기"
 
-#: includes/class-zinn-connector-settings.php:218
+#: includes/class-zinn-connector-settings.php:223
 msgid "One path per line, relative to wp-content — for example <code>cache</code> or <code>uploads/backups</code>. Caches and other backup plugins’ folders are the usual candidates."
 msgstr "한 줄에 하나의 경로(wp-content 기준 상대 경로) — 예: <code>cache</code> 또는 <code>uploads/backups</code>. 캐시 및 기타 백업 플러그인의 폴더가 일반적인 후보입니다."
 
-#: includes/class-zinn-connector-settings.php:226
+#: includes/class-zinn-connector-settings.php:231
 msgid "Stop if the archive would exceed"
 msgstr "아카이브가 다음을 초과할 경우 중지:"
 
-#: includes/class-zinn-connector-settings.php:227
+#: includes/class-zinn-connector-settings.php:232
 msgid "Megabytes. A shared host will usually kill a very large archive part-way; a bound turns that into a message instead of a silent failure."
 msgstr "메가바이트. 공유 호스팅 환경에서는 일반적으로 매우 큰 압축 파일의 작업을 도중에 강제 종료하지만, 한도를 설정하면 알림 없이 실패하는 대신 메시지로 안내됩니다."
 
-#: includes/class-zinn-connector-settings.php:247
+#: includes/class-zinn-connector-settings.php:252
 msgid "Detailed logging"
 msgstr "상세 로깅"
 
-#: includes/class-zinn-connector-settings.php:248
+#: includes/class-zinn-connector-settings.php:253
 msgid "Record what this plugin does, for support"
 msgstr "지원을 위해 이 플러그인의 동작을 기록합니다"
 
-#: includes/class-zinn-connector-settings.php:249
+#: includes/class-zinn-connector-settings.php:254
 msgid "Kept on this site, capped at the last 50 entries, and included in a diagnostics report. Turn it on before reproducing a problem."
 msgstr "이 사이트에 보관되고, 최근 50개 항목으로 제한되며, 진단 보고서에 포함됩니다. 문제를 재현하기 전에 켜세요."
 
-#: includes/class-zinn-connector-settings.php:255
+#: includes/class-zinn-connector-settings.php:260
 msgid "On uninstall"
 msgstr "제거 시"
 
-#: includes/class-zinn-connector-settings.php:256
+#: includes/class-zinn-connector-settings.php:261
 msgid "Delete this plugin’s settings when it is uninstalled"
 msgstr "이 플러그인을 제거할 때 설정을 삭제합니다"
 
-#: includes/class-zinn-connector-settings.php:257
+#: includes/class-zinn-connector-settings.php:262
 msgid "Uninstalling never revokes the application password — that is deliberate, so uninstalling to try something else does not break your publishing. Use Disconnect above if you want the credential gone."
 msgstr "설치를 제거해도 애플리케이션 비밀번호는 취소되지 않습니다. 이는 다른 것을 시도하기 위해 설치를 제거하더라도 발행에 문제가 생기지 않도록 하기 위한 의도적인 조치입니다. 자격 증명을 제거하려면 위의 '연결 해제'를 사용하세요."
 
-#: includes/class-zinn-connector-settings.php:273
+#: includes/class-zinn-connector-settings.php:278
 msgid "The user we sign in as"
 msgstr "로그인하는 사용자"
 
-#: includes/class-zinn-connector-settings.php:294
+#: includes/class-zinn-connector-settings.php:299
 msgid "The site’s default category"
 msgstr "사이트의 기본 카테고리"
 
-#: includes/class-zinn-connector-settings.php:343
+#: includes/class-zinn-connector-settings.php:348
 #: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "이 사이트 다시 연결"
 
-#: includes/class-zinn-connector-settings.php:343
-#: includes/class-zinn-connector-settings.php:377
+#: includes/class-zinn-connector-settings.php:348
+#: includes/class-zinn-connector-settings.php:382
 msgid "Connect this site"
 msgstr "이 사이트 연결"
 
-#: includes/class-zinn-connector-settings.php:345
+#: includes/class-zinn-connector-settings.php:350
 msgid "Open your Zinn Digital® dashboard, go to Content → Other sites, and press “Get a pairing code”. Paste it below."
 msgstr "Zinn Digital® 대시보드를 열고 콘텐츠 → 다른 사이트로 이동한 다음 \"페어링 코드 받기\"를 누르세요. 아래에 붙여넣으세요."
 
-#: includes/class-zinn-connector-settings.php:349
+#: includes/class-zinn-connector-settings.php:354
 msgid "Connecting again creates a fresh credential and leaves the old one in place — use Disconnect first if you want the old one gone."
 msgstr "다시 연결하면 새 자격 증명이 생성되고 이전 자격 증명은 그대로 유지됩니다. 이전 자격 증명을 제거하려면 먼저 연결 해제를 사용하세요."
 
-#: includes/class-zinn-connector-settings.php:359
+#: includes/class-zinn-connector-settings.php:364
 msgid "Pairing code"
 msgstr "페어링 코드"
 
-#: includes/class-zinn-connector-settings.php:372
+#: includes/class-zinn-connector-settings.php:377
 msgid "It expires thirty minutes after you generate it, and can only be used once."
 msgstr "생성 후 30분이 지나면 만료되며, 한 번만 사용할 수 있습니다."
 
-#: includes/class-zinn-connector-settings.php:392
+#: includes/class-zinn-connector-settings.php:397
 msgid "You are not allowed to connect this site."
 msgstr "이 사이트를 연결할 수 있는 권한이 없습니다."
 

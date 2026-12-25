@@ -183,6 +183,94 @@ msgid_plural "%d settings imported. Passwords and API keys are never in an expor
 msgstr[0] "%d ayar içe aktarıldı. Parolalar ve API anahtarları hiçbir zaman dışa aktarıma dahil edilmez, bu nedenle bunları tekrar giriniz."
 msgstr[1] "%d ayar içe aktarıldı. Parolalar ve API anahtarları hiçbir zaman dışa aktarılan dosyalarda yer almaz, bu nedenle bunları tekrar giriniz."
 
+#. translators: %s: plugin name.
+#: includes/class-zinn-connector-assistant.php:161
+#, php-format
+msgid "Deactivate the plugin \"%s\". Its settings and data stay; you can activate it again on the Plugins screen at any time."
+msgstr "\"%s\" eklentisini etkisizleştirin. Ayarları ve verileri kalır; Ayarlar ekranından istediğiniz zaman tekrar etkinleştirebilirsiniz."
+
+#: includes/class-zinn-connector-assistant.php:165
+msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
+msgstr "Kalıcı bağlantılarınızı yeniden kaydedin (Ayarlar > Kalıcı Bağlantılar bölümünde Kaydet'e basmakla aynıdır). Başka hiçbir şey değişmez."
+
+#: includes/class-zinn-connector-assistant.php:206
+#: includes/class-zinn-connector-assistant.php:290
+msgid "You do not have permission to do that."
+msgstr "Bunu yapmak için izniniz yok."
+
+#: includes/class-zinn-connector-assistant.php:323
+msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
+msgstr "Bu site hakkında Zinn®'e danışın: neden yavaş veya kapalı olduğunu, bir hatayı, DNS veya SSL'yi ya da bir şeyin nasıl yapılacağını sorun. Bu siteyi ve yardım makalelerimizi okuyabilir ve sizin için WordPress içinde bir değişiklik hazırlayabilir. Siz Uygula seçeneğine basana kadar hiçbir şey değişmez."
+
+#: includes/class-zinn-connector-assistant.php:325
+msgid "Connect this site on the Connection tab first."
+msgstr "Önce bu siteyi Connection sekmesinden bağlayın."
+
+#: includes/class-zinn-connector-assistant.php:330
+msgid "You asked"
+msgstr "Sordunuz"
+
+#: includes/class-zinn-connector-assistant.php:339
+msgid "Your question"
+msgstr "Sorunuz"
+
+#: includes/class-zinn-connector-assistant.php:343
+msgid "Start a new conversation"
+msgstr "Yeni bir konuşma başlatın"
+
+#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-settings.php:90
+msgid "Ask Zinn®"
+msgstr "Zinn®'a sorun"
+
+#: includes/class-zinn-connector-assistant.php:347
+msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
+msgstr "Sorunuzu yanıtlamak için sorunuz, bu sitenin adresi ve WordPress bilgileri (WordPress ve PHP sürümleri, tema, etkin eklentiler) Zinn Digital®'a gönderilir."
+
+#: includes/class-zinn-connector-assistant.php:361
+msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
+msgstr "Bu site bağlı değil veya bağlantısı kaldırıldı. Bağlantı sekmesinden siteyi tekrar bağlayın."
+
+#: includes/class-zinn-connector-assistant.php:363
+msgid "Type a question first."
+msgstr "Önce bir soru yazın."
+
+#: includes/class-zinn-connector-assistant.php:365
+msgid "Too many questions in a short time. Wait a minute and ask again."
+msgstr "Kısa sürede çok fazla soru soruldu. Lütfen bir dakika bekleyip tekrar sorun."
+
+#: includes/class-zinn-connector-assistant.php:369
+msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
+msgstr "Ask Zinn® şu anda yanıt veremedi. Lütfen birazdan tekrar deneyin veya Zinn Digital® kontrol panelinizden bir destek talebi açın."
+
+#: includes/class-zinn-connector-assistant.php:376
+msgid "Open a support ticket"
+msgstr "Destek talebi açın"
+
+#: includes/class-zinn-connector-assistant.php:395
+msgid "Prepared change: preview"
+msgstr "Hazırlanan değişiklik: önizleme"
+
+#: includes/class-zinn-connector-assistant.php:406
+msgid "Apply"
+msgstr "Uygula"
+
+#: includes/class-zinn-connector-assistant.php:407
+msgid "Dismiss"
+msgstr "Kapat"
+
+#: includes/class-zinn-connector-assistant.php:411
+msgid "Applied."
+msgstr "Uygulandı."
+
+#: includes/class-zinn-connector-assistant.php:413
+msgid "Dismissed. Nothing was changed."
+msgstr "Kapatıldı. Hiçbir şey değiştirilmedi."
+
+#: includes/class-zinn-connector-assistant.php:415
+msgid "Not applied: your account cannot make this change here, or it was already made."
+msgstr "Uygulanmadı: hesabınız bu değişikliği burada yapamaz veya değişiklik zaten yapılmış."
+
 #. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
 #: includes/class-zinn-connector-backup.php:223
 #, php-format
@@ -522,7 +610,7 @@ msgid "Publishing"
 msgstr "Yayımlanıyor"
 
 #: includes/class-zinn-connector-settings.php:69
-#: includes/class-zinn-connector-settings.php:200
+#: includes/class-zinn-connector-settings.php:205
 msgid "Backups"
 msgstr "Yedekler"
 
@@ -530,189 +618,189 @@ msgstr "Yedekler"
 msgid "Advanced"
 msgstr "Gelişmiş"
 
-#: includes/class-zinn-connector-settings.php:93
+#: includes/class-zinn-connector-settings.php:98
 msgid "Check the connection now"
 msgstr "Bağlantıyı şimdi kontrol edin"
 
-#: includes/class-zinn-connector-settings.php:98
+#: includes/class-zinn-connector-settings.php:103
 msgid "Disconnect this site"
 msgstr "Bu sitenin bağlantısını kesin"
 
-#: includes/class-zinn-connector-settings.php:100
+#: includes/class-zinn-connector-settings.php:105
 msgid "This revokes the credential Zinn Digital® uses, so we can no longer publish to this site. Anything already published stays. Continue?"
 msgstr "Bu işlem Zinn Digital® tarafından kullanılan kimlik bilgisini iptal eder, bu nedenle artık bu sitede yayın yapamayız. Zaten yayınlanmış olan her şey kalır. Devam etmek istiyor musunuz?"
 
-#: includes/class-zinn-connector-settings.php:127
+#: includes/class-zinn-connector-settings.php:132
 msgid "What we may do on this site"
 msgstr "Bu sitede neler yapabiliriz"
 
-#: includes/class-zinn-connector-settings.php:128
+#: includes/class-zinn-connector-settings.php:133
 msgid "The credential we hold is an ordinary WordPress application password, so WordPress itself decides what is possible. These narrow it further, on your side."
 msgstr "Tuttuğumuz kimlik bilgisi sıradan bir WordPress uygulama parolasıdır, dolayısıyla neyin mümkün olduğuna WordPress'in kendisi karar verir. Bunlar, Sizin tarafınızda bunu daha da daraltır."
 
-#: includes/class-zinn-connector-settings.php:133
+#: includes/class-zinn-connector-settings.php:138
 msgid "Publish articles as"
 msgstr "Makaleleri şu adla yayımla"
 
-#: includes/class-zinn-connector-settings.php:134
+#: includes/class-zinn-connector-settings.php:139
 msgid "Choose “a draft” if you would rather read everything before it goes live."
 msgstr "Her şey yayına girmeden önce okumayı tercih ediyorsanız “taslak” seçeneğini belirleyin."
 
-#: includes/class-zinn-connector-settings.php:136
+#: includes/class-zinn-connector-settings.php:141
 msgid "Published straight away"
 msgstr "Hemen yayınlandı"
 
-#: includes/class-zinn-connector-settings.php:137
+#: includes/class-zinn-connector-settings.php:142
 msgid "A draft, for me to review"
 msgstr "İncelemem için bir taslak"
 
-#: includes/class-zinn-connector-settings.php:138
+#: includes/class-zinn-connector-settings.php:143
 msgid "Pending review"
 msgstr "İnceleme bekleniyor"
 
-#: includes/class-zinn-connector-settings.php:139
+#: includes/class-zinn-connector-settings.php:144
 msgid "Scheduled, using the date we send"
 msgstr "Gönderdiğimiz tarih kullanılarak planlandı"
 
-#: includes/class-zinn-connector-settings.php:146
+#: includes/class-zinn-connector-settings.php:151
 msgid "Show the author as"
 msgstr "Yazarı şu şekilde göster"
 
-#: includes/class-zinn-connector-settings.php:147
+#: includes/class-zinn-connector-settings.php:152
 msgid "Which of your users appears as the author. This does not change who we sign in as."
 msgstr "Hangi kullanıcınızın yazar olarak görüneceği. Bu, kimin adıyla giriş yaptığımızı değiştirmez."
 
-#: includes/class-zinn-connector-settings.php:154
+#: includes/class-zinn-connector-settings.php:159
 msgid "Put articles in"
 msgstr "Makaleleri şuraya koyun:"
 
-#: includes/class-zinn-connector-settings.php:161
+#: includes/class-zinn-connector-settings.php:166
 msgid "Allow images"
 msgstr "Görsellere izin ver"
 
-#: includes/class-zinn-connector-settings.php:162
+#: includes/class-zinn-connector-settings.php:167
 msgid "Let Zinn Digital® upload images into this site’s media library"
 msgstr "Zinn Digital® adlı uygulamanın bu sitenin ortam kitaplığına görsel yüklemesine izin verin"
 
-#: includes/class-zinn-connector-settings.php:163
+#: includes/class-zinn-connector-settings.php:168
 msgid "Turn this off and articles arrive without their images. Nothing already uploaded is removed."
 msgstr "Bunu kapatırsanız makaleler görselleri olmadan gelir. Önceden yüklenmiş hiçbir şey kaldırılmaz."
 
-#: includes/class-zinn-connector-settings.php:169
+#: includes/class-zinn-connector-settings.php:174
 msgid "Allow edits"
 msgstr "Düzenlemelere izin ver"
 
-#: includes/class-zinn-connector-settings.php:170
+#: includes/class-zinn-connector-settings.php:175
 msgid "Let Zinn Digital® update an article it published before"
 msgstr "Zinn Digital® platformunun daha önce yayımladığı bir makaleyi güncellemesine izin verin"
 
-#: includes/class-zinn-connector-settings.php:171
+#: includes/class-zinn-connector-settings.php:176
 msgid "Used for corrections and re-optimisation. It never touches anything you wrote yourself."
 msgstr "Düzeltmeler ve yeniden optimizasyon için kullanılır. Kendi yazdığınız hiçbir şeye asla dokunmaz."
 
-#: includes/class-zinn-connector-settings.php:177
+#: includes/class-zinn-connector-settings.php:182
 msgid "Tell me when something is published"
 msgstr "Bir şey yayınlandığında bana haber verin"
 
-#: includes/class-zinn-connector-settings.php:178
+#: includes/class-zinn-connector-settings.php:183
 msgid "Leave blank for no email. One message per article, from your own site."
 msgstr "E-posta almamak için boş bırakın. Kendi sitenizden, makale başına bir ileti."
 
-#: includes/class-zinn-connector-settings.php:194
+#: includes/class-zinn-connector-settings.php:199
 msgid "Off-site backups"
 msgstr "Site dışı yedekler"
 
-#: includes/class-zinn-connector-settings.php:195
+#: includes/class-zinn-connector-settings.php:200
 msgid "This site sends its own backup straight to Zinn® storage. Nothing passes through our servers on the way."
 msgstr "Bu site kendi yedeğini doğrudan Zinn® depolama alanına gönderir. Yolda sunucularımızdan hiçbir şey geçmez."
 
-#: includes/class-zinn-connector-settings.php:201
+#: includes/class-zinn-connector-settings.php:206
 msgid "Back this site up to Zinn Digital®"
 msgstr "Bu siteyi Zinn Digital® üzerine yedekleyin"
 
-#: includes/class-zinn-connector-settings.php:208
+#: includes/class-zinn-connector-settings.php:213
 msgid "Backup token"
 msgstr "Yedek belirteç"
 
-#: includes/class-zinn-connector-settings.php:209
+#: includes/class-zinn-connector-settings.php:214
 msgid "Paste the token shown on this site’s Backups tab in your Zinn Digital® dashboard when you chose the plugin connection. It is shown there only once; saving the connection again issues a new one."
 msgstr "Eklenti bağlantısını seçtiğinizde Zinn Digital® panonuzdaki bu sitenin Yedeklemeler sekmesinde gösterilen belirteci yapıştırın. Orada yalnızca bir kez gösterilir; bağlantıyı tekrar kaydetmek yeni bir tane oluşturur."
 
-#: includes/class-zinn-connector-settings.php:217
+#: includes/class-zinn-connector-settings.php:222
 msgid "Leave these out"
 msgstr "Bunları hariç tutun"
 
-#: includes/class-zinn-connector-settings.php:218
+#: includes/class-zinn-connector-settings.php:223
 msgid "One path per line, relative to wp-content — for example <code>cache</code> or <code>uploads/backups</code>. Caches and other backup plugins’ folders are the usual candidates."
 msgstr "Her satıra wp-content dizinine göre bir yol — örneğin <code>cache</code> veya <code>uploads/backups</code>. Önbellekler ve diğer yedekleme eklentilerinin klasörleri olağan adaylardır."
 
-#: includes/class-zinn-connector-settings.php:226
+#: includes/class-zinn-connector-settings.php:231
 msgid "Stop if the archive would exceed"
 msgstr "Arşiv aşarsa durdur"
 
-#: includes/class-zinn-connector-settings.php:227
+#: includes/class-zinn-connector-settings.php:232
 msgid "Megabytes. A shared host will usually kill a very large archive part-way; a bound turns that into a message instead of a silent failure."
 msgstr "Megabayt. Paylaşımlı bir barındırma sunucusu genellikle çok büyük bir arşivi işlemin ortasında sonlandırır; bir sınır koymak, bunun sessiz bir hata yerine bir mesaja dönüşmesini sağlar."
 
-#: includes/class-zinn-connector-settings.php:247
+#: includes/class-zinn-connector-settings.php:252
 msgid "Detailed logging"
 msgstr "Ayrıntılı günlük kaydı"
 
-#: includes/class-zinn-connector-settings.php:248
+#: includes/class-zinn-connector-settings.php:253
 msgid "Record what this plugin does, for support"
 msgstr "Destek için bu eklentinin ne yaptığını kaydedin"
 
-#: includes/class-zinn-connector-settings.php:249
+#: includes/class-zinn-connector-settings.php:254
 msgid "Kept on this site, capped at the last 50 entries, and included in a diagnostics report. Turn it on before reproducing a problem."
 msgstr "Bu sitede tutulur, son 50 kayıtla sınırlandırılır ve bir tanılama raporuna dahil edilir. Bir sorunu yeniden oluşturmadan önce bunu açın."
 
-#: includes/class-zinn-connector-settings.php:255
+#: includes/class-zinn-connector-settings.php:260
 msgid "On uninstall"
 msgstr "Kaldırıldığında"
 
-#: includes/class-zinn-connector-settings.php:256
+#: includes/class-zinn-connector-settings.php:261
 msgid "Delete this plugin’s settings when it is uninstalled"
 msgstr "Bu eklenti kaldırıldığında ayarlarını silin"
 
-#: includes/class-zinn-connector-settings.php:257
+#: includes/class-zinn-connector-settings.php:262
 msgid "Uninstalling never revokes the application password — that is deliberate, so uninstalling to try something else does not break your publishing. Use Disconnect above if you want the credential gone."
 msgstr "Kaldırma işlemi asla uygulama parolasını iptal etmez — bu kasıtlıdır, böylece başka bir şey denemek için kaldırmak yayımlamanızı bozmaz. Kimlik bilgisinin kaldırılmasını istiyorsanız yukarıdaki Bağlantıyı Kes seçeneğini kullanın."
 
-#: includes/class-zinn-connector-settings.php:273
+#: includes/class-zinn-connector-settings.php:278
 msgid "The user we sign in as"
 msgstr "Oturum açtığımız kullanıcı"
 
-#: includes/class-zinn-connector-settings.php:294
+#: includes/class-zinn-connector-settings.php:299
 msgid "The site’s default category"
 msgstr "Sitenin varsayılan kategorisi"
 
-#: includes/class-zinn-connector-settings.php:343
+#: includes/class-zinn-connector-settings.php:348
 #: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "Bu siteyi yeniden bağlayın"
 
-#: includes/class-zinn-connector-settings.php:343
-#: includes/class-zinn-connector-settings.php:377
+#: includes/class-zinn-connector-settings.php:348
+#: includes/class-zinn-connector-settings.php:382
 msgid "Connect this site"
 msgstr "Bu siteyi bağlayın"
 
-#: includes/class-zinn-connector-settings.php:345
+#: includes/class-zinn-connector-settings.php:350
 msgid "Open your Zinn Digital® dashboard, go to Content → Other sites, and press “Get a pairing code”. Paste it below."
 msgstr "Zinn Digital® panelinizi açın, İçerik → Diğer siteler bölümüne gidin ve “Eşleştirme kodu al” seçeneğine basın. Aşağıya yapıştırın."
 
-#: includes/class-zinn-connector-settings.php:349
+#: includes/class-zinn-connector-settings.php:354
 msgid "Connecting again creates a fresh credential and leaves the old one in place — use Disconnect first if you want the old one gone."
 msgstr "Yeniden bağlanmak yeni bir kimlik bilgisi oluşturur ve eskisini yerinde bırakır — eskisinin kaldırılmasını istiyorsanız önce Bağlantıyı Kes seçeneğini kullanın."
 
-#: includes/class-zinn-connector-settings.php:359
+#: includes/class-zinn-connector-settings.php:364
 msgid "Pairing code"
 msgstr "Eşleme kodu"
 
-#: includes/class-zinn-connector-settings.php:372
+#: includes/class-zinn-connector-settings.php:377
 msgid "It expires thirty minutes after you generate it, and can only be used once."
 msgstr "Oluşturmanızdan otuz dakika sonra geçerliliğini yitirir ve yalnızca bir kez kullanılabilir."
 
-#: includes/class-zinn-connector-settings.php:392
+#: includes/class-zinn-connector-settings.php:397
 msgid "You are not allowed to connect this site."
 msgstr "Bu siteyi bağlama izniniz yok."
 

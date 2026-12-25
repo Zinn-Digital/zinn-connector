@@ -183,6 +183,94 @@ msgid_plural "%d settings imported. Passwords and API keys are never in an expor
 msgstr[0] "සැකසුම් %d ක් ආයාත කරන ලදී. මුරපද සහ API යතුරු කිසි විටෙක නිර්යාතයක අඩංගු නොවන බැවින්, කරුණාකර ඒවා නැවත ඇතුළත් කරන්න."
 msgstr[1] "සැකසුම් %d ක් ආයාත කරන ලදී. මුරපද සහ API යතුරු කිසි විටෙකත් නිර්යාතයක අඩංගු නොවන බැවින්, කරුණාකර ඒවා නැවත ඇතුළත් කරන්න."
 
+#. translators: %s: plugin name.
+#: includes/class-zinn-connector-assistant.php:161
+#, php-format
+msgid "Deactivate the plugin \"%s\". Its settings and data stay; you can activate it again on the Plugins screen at any time."
+msgstr "\"%s\" ප්ලගිනය අක්‍රිය කරන්න. එහි සැකසීම් සහ දත්ත එලෙසම පවතිනු ඇත; ඔබට ඕනෑම වේලාවක ප්ලගීන තිරය මත එය නැවත සක්‍රිය කළ හැක."
+
+#: includes/class-zinn-connector-assistant.php:165
+msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
+msgstr "ඔබගේ ස්ථිර සබැඳි නැවත සුරකින්න (සැකසීම් > ස්ථිර සබැඳි හි සුරකින්න එබීම හා සමානයි). වෙන කිසිවක් වෙනස් නොවේ."
+
+#: includes/class-zinn-connector-assistant.php:206
+#: includes/class-zinn-connector-assistant.php:290
+msgid "You do not have permission to do that."
+msgstr "එය කිරීමට ඔබට අවසර නැත."
+
+#: includes/class-zinn-connector-assistant.php:323
+msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
+msgstr "මෙම අඩවිය ගැන Zinn® වෙතින් අසන්න: එය මන්දගාමී හෝ අක්‍රිය වීමට හේතුව, දෝෂයක්, DNS හෝ SSL, හෝ යමක් කරන්නේ කෙසේද යන්න. එයට මෙම අඩවිය සහ අපගේ උදවු ලිපි කියවිය හැකි අතර, එය ඔබ වෙනුවෙන් WordPress තුළ වෙනසක් සූදානම් කළ හැකිය. ඔබ යොදන්න එබීම තෙක් කිසිවක් වෙනස් නොවේ."
+
+#: includes/class-zinn-connector-assistant.php:325
+msgid "Connect this site on the Connection tab first."
+msgstr "පළමුව Connection පටිත්තෙහි මෙම අඩවිය සම්බන්ධ කරන්න."
+
+#: includes/class-zinn-connector-assistant.php:330
+msgid "You asked"
+msgstr "ඔබ ඇසුවා"
+
+#: includes/class-zinn-connector-assistant.php:339
+msgid "Your question"
+msgstr "ඔබගේ ප්‍රශ්නය"
+
+#: includes/class-zinn-connector-assistant.php:343
+msgid "Start a new conversation"
+msgstr "නව සංවාදයක් ආරම්භ කරන්න"
+
+#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-settings.php:90
+msgid "Ask Zinn®"
+msgstr "Zinn® ගෙන් අසන්න"
+
+#: includes/class-zinn-connector-assistant.php:347
+msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
+msgstr "ඔබගේ ප්‍රශ්නය, මෙම අඩවියේ ලිපිනය සහ එහි WordPress තොරතුරු (WordPress සහ PHP අනුවාද, තේමාව, සක්‍රිය ප්ලගීන) එයට පිළිතුරු සැපයීම සඳහා Zinn Digital® වෙත යවනු ලැබේ."
+
+#: includes/class-zinn-connector-assistant.php:361
+msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
+msgstr "මෙම අඩවිය සම්බන්ධ කර නැත, නැතහොත් එහි සම්බන්ධතාවය ඉවත් කර ඇත. සම්බන්ධතා පටිත්තෙහි එය නැවත සම්බන්ධ කරන්න."
+
+#: includes/class-zinn-connector-assistant.php:363
+msgid "Type a question first."
+msgstr "පළමුව ප්‍රශ්නයක් ටයිප් කරන්න."
+
+#: includes/class-zinn-connector-assistant.php:365
+msgid "Too many questions in a short time. Wait a minute and ask again."
+msgstr "කෙටි කාලයක් තුළ ප්‍රශ්න වැඩියි. කරුණාකර මිනිත්තුවක් රැඳී සිට නැවත අසන්න."
+
+#: includes/class-zinn-connector-assistant.php:369
+msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
+msgstr "Ask Zinn® හට දැන් පිළිතුරු දීමට නොහැකි විය. සුළු මොහොතකින් නැවත උත්සාහ කරන්න, නැතහොත් ඔබගේ Zinn Digital® උපකරණ පුවරුවෙන් සහාය ටිකට්පතක් විවෘත කරන්න."
+
+#: includes/class-zinn-connector-assistant.php:376
+msgid "Open a support ticket"
+msgstr "සහාය ටිකට්පතක් විවෘත කරන්න"
+
+#: includes/class-zinn-connector-assistant.php:395
+msgid "Prepared change: preview"
+msgstr "සූදානම් කළ වෙනස: පෙරදසුන"
+
+#: includes/class-zinn-connector-assistant.php:406
+msgid "Apply"
+msgstr "යොදන්න"
+
+#: includes/class-zinn-connector-assistant.php:407
+msgid "Dismiss"
+msgstr "ඉවත් කරන්න"
+
+#: includes/class-zinn-connector-assistant.php:411
+msgid "Applied."
+msgstr "යොදන ලදී."
+
+#: includes/class-zinn-connector-assistant.php:413
+msgid "Dismissed. Nothing was changed."
+msgstr "ඉවතලන ලදී. කිසිවක් වෙනස් නොකෙරිණි."
+
+#: includes/class-zinn-connector-assistant.php:415
+msgid "Not applied: your account cannot make this change here, or it was already made."
+msgstr "යොදනු නොලැබිණි: ඔබගේ ගිණුමට මෙම වෙනස මෙහිදී සිදු කළ නොහැක, නැතහොත් එය දැනටමත් සිදු කර ඇත."
+
 #. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
 #: includes/class-zinn-connector-backup.php:223
 #, php-format
@@ -522,7 +610,7 @@ msgid "Publishing"
 msgstr "පළ කරමින්"
 
 #: includes/class-zinn-connector-settings.php:69
-#: includes/class-zinn-connector-settings.php:200
+#: includes/class-zinn-connector-settings.php:205
 msgid "Backups"
 msgstr "උපස්ථ"
 
@@ -530,189 +618,189 @@ msgstr "උපස්ථ"
 msgid "Advanced"
 msgstr "උසස්"
 
-#: includes/class-zinn-connector-settings.php:93
+#: includes/class-zinn-connector-settings.php:98
 msgid "Check the connection now"
 msgstr "සම්බන්ධතාවය දැන් පරීක්ෂා කරන්න"
 
-#: includes/class-zinn-connector-settings.php:98
+#: includes/class-zinn-connector-settings.php:103
 msgid "Disconnect this site"
 msgstr "මෙම අඩවිය විසන්ධි කරන්න"
 
-#: includes/class-zinn-connector-settings.php:100
+#: includes/class-zinn-connector-settings.php:105
 msgid "This revokes the credential Zinn Digital® uses, so we can no longer publish to this site. Anything already published stays. Continue?"
 msgstr "මෙමගින් Zinn Digital® භාවිතා කරන අක්තපත්‍ර අවලංගු කෙරේ, එබැවින් අපට තවදුරටත් මෙම අඩවියට ප්‍රකාශයට පත් කිරීමට නොහැකි වනු ඇත. දැනටමත් ප්‍රකාශයට පත් කර ඇති ඕනෑම දෙයක් එලෙසම පවතිනු ඇත. ඔබට ඉදිරියට යාමට අවශ්‍යද?"
 
-#: includes/class-zinn-connector-settings.php:127
+#: includes/class-zinn-connector-settings.php:132
 msgid "What we may do on this site"
 msgstr "අපට මෙම වෙබ් අඩවිය තුළ කළ හැකි දේ"
 
-#: includes/class-zinn-connector-settings.php:128
+#: includes/class-zinn-connector-settings.php:133
 msgid "The credential we hold is an ordinary WordPress application password, so WordPress itself decides what is possible. These narrow it further, on your side."
 msgstr "අප සතුව ඇති අක්තපත්‍රය සාමාන්‍ය WordPress යෙදුම් මුරපදයක් වන බැවින්, කළ හැකි දේ WordPress විසින්ම තීරණය කරයි. මේවා ඔබගේ පාර්ශ්වයෙන් එය තවදුරටත් සීමා කරයි."
 
-#: includes/class-zinn-connector-settings.php:133
+#: includes/class-zinn-connector-settings.php:138
 msgid "Publish articles as"
 msgstr "ලිපි මෙලෙස පළ කරන්න"
 
-#: includes/class-zinn-connector-settings.php:134
+#: includes/class-zinn-connector-settings.php:139
 msgid "Choose “a draft” if you would rather read everything before it goes live."
 msgstr "එය ප්‍රසිද්ධ කිරීමට පෙර සියල්ල කියවීමට ඔබ කැමති නම් \"කෙටුම්පතක්\" තෝරන්න."
 
-#: includes/class-zinn-connector-settings.php:136
+#: includes/class-zinn-connector-settings.php:141
 msgid "Published straight away"
 msgstr "වහාම පළ කරන ලදී"
 
-#: includes/class-zinn-connector-settings.php:137
+#: includes/class-zinn-connector-settings.php:142
 msgid "A draft, for me to review"
 msgstr "මට සමාලෝචනය කිරීමට කෙටුම්පතක්"
 
-#: includes/class-zinn-connector-settings.php:138
+#: includes/class-zinn-connector-settings.php:143
 msgid "Pending review"
 msgstr "සමාලෝචනය අපේක්ෂාවෙන්"
 
-#: includes/class-zinn-connector-settings.php:139
+#: includes/class-zinn-connector-settings.php:144
 msgid "Scheduled, using the date we send"
 msgstr "අප යවන දිනය භාවිත කරමින් කාලසටහන්ගත කර ඇත"
 
-#: includes/class-zinn-connector-settings.php:146
+#: includes/class-zinn-connector-settings.php:151
 msgid "Show the author as"
 msgstr "කර්තෘ මෙසේ පෙන්වන්න"
 
-#: includes/class-zinn-connector-settings.php:147
+#: includes/class-zinn-connector-settings.php:152
 msgid "Which of your users appears as the author. This does not change who we sign in as."
 msgstr "ඔබගේ කුමන පරිශීලකයා කර්තෘ ලෙස පෙනෙන්නේද යන්න. අප ඇතුළු වන්නේ කවුරුන් ලෙසද යන්න මෙයින් වෙනස් නොවේ."
 
-#: includes/class-zinn-connector-settings.php:154
+#: includes/class-zinn-connector-settings.php:159
 msgid "Put articles in"
 msgstr "ලිපි ඇතුළත් කරන්න"
 
-#: includes/class-zinn-connector-settings.php:161
+#: includes/class-zinn-connector-settings.php:166
 msgid "Allow images"
 msgstr "පින්තූර සඳහා ඉඩ දෙන්න"
 
-#: includes/class-zinn-connector-settings.php:162
+#: includes/class-zinn-connector-settings.php:167
 msgid "Let Zinn Digital® upload images into this site’s media library"
 msgstr "මෙම වෙබ් අඩවියේ මාධ්‍ය පුස්තකාලයට පින්තූර උඩුගත කිරීමට Zinn Digital® හට ඉඩ දෙන්න"
 
-#: includes/class-zinn-connector-settings.php:163
+#: includes/class-zinn-connector-settings.php:168
 msgid "Turn this off and articles arrive without their images. Nothing already uploaded is removed."
 msgstr "මෙය අක්‍රිය කරන්න, ලිපි ඒවායේ පින්තූර නොමැතිව ලැබෙනු ඇත. දැනටමත් උඩුගත කර ඇති කිසිවක් ඉවත් නොකෙරේ."
 
-#: includes/class-zinn-connector-settings.php:169
+#: includes/class-zinn-connector-settings.php:174
 msgid "Allow edits"
 msgstr "සංස්කරණ සඳහා ඉඩ දෙන්න"
 
-#: includes/class-zinn-connector-settings.php:170
+#: includes/class-zinn-connector-settings.php:175
 msgid "Let Zinn Digital® update an article it published before"
 msgstr "Zinn Digital® හට කලින් පළ කළ ලිපියක් යාවත්කාලීන කිරීමට ඉඩ දෙන්න"
 
-#: includes/class-zinn-connector-settings.php:171
+#: includes/class-zinn-connector-settings.php:176
 msgid "Used for corrections and re-optimisation. It never touches anything you wrote yourself."
 msgstr "නිවැරදි කිරීම් සහ නැවත ප්‍රශස්තකරණය සඳහා භාවිතා වේ. ඔබ විසින්ම ලියූ කිසිවකට මෙය කිසි විටෙකත් බලපෑම් නොකරයි."
 
-#: includes/class-zinn-connector-settings.php:177
+#: includes/class-zinn-connector-settings.php:182
 msgid "Tell me when something is published"
 msgstr "යමක් පළ වූ විට මට දන්වන්න"
 
-#: includes/class-zinn-connector-settings.php:178
+#: includes/class-zinn-connector-settings.php:183
 msgid "Leave blank for no email. One message per article, from your own site."
 msgstr "විද්‍යුත් තැපෑලක් අවශ්‍ය නැතිනම් හිස්ව තබන්න. ලිපියකට එක් පණිවිඩයක් බැගින්, ඔබගේම වෙබ් අඩවියෙන්."
 
-#: includes/class-zinn-connector-settings.php:194
+#: includes/class-zinn-connector-settings.php:199
 msgid "Off-site backups"
 msgstr "බාහිර උපස්ථ"
 
-#: includes/class-zinn-connector-settings.php:195
+#: includes/class-zinn-connector-settings.php:200
 msgid "This site sends its own backup straight to Zinn® storage. Nothing passes through our servers on the way."
 msgstr "මෙම වෙබ් අඩවිය එහි උපස්ථය සෘජුවම Zinn® ආචයනය වෙත යවයි. අතරමගදී කිසිවක් අපගේ සේවාදායකයන් හරහා ගමන් නොකරයි."
 
-#: includes/class-zinn-connector-settings.php:201
+#: includes/class-zinn-connector-settings.php:206
 msgid "Back this site up to Zinn Digital®"
 msgstr "මෙම අඩවිය Zinn Digital® වෙත උපස්ථ කරන්න"
 
-#: includes/class-zinn-connector-settings.php:208
+#: includes/class-zinn-connector-settings.php:213
 msgid "Backup token"
 msgstr "උපස්ථ ටෝකනය"
 
-#: includes/class-zinn-connector-settings.php:209
+#: includes/class-zinn-connector-settings.php:214
 msgid "Paste the token shown on this site’s Backups tab in your Zinn Digital® dashboard when you chose the plugin connection. It is shown there only once; saving the connection again issues a new one."
 msgstr "ඔබ ප්ලගීන සම්බන්ධතාවය තෝරාගත් විට ඔබගේ Zinn Digital® උපකරණ පුවරුවේ මෙම අඩවියේ උපස්ථ පටිත්තෙහි පෙන්වා ඇති ටෝකනය අලවන්න. එය එහි පෙන්වන්නේ එක් වරක් පමණි; සම්බන්ධතාවය නැවත සුරැකීමෙන් අලුත් එකක් නිකුත් කෙරේ."
 
-#: includes/class-zinn-connector-settings.php:217
+#: includes/class-zinn-connector-settings.php:222
 msgid "Leave these out"
 msgstr "මේවා අත්හරින්න"
 
-#: includes/class-zinn-connector-settings.php:218
+#: includes/class-zinn-connector-settings.php:223
 msgid "One path per line, relative to wp-content — for example <code>cache</code> or <code>uploads/backups</code>. Caches and other backup plugins’ folders are the usual candidates."
 msgstr "wp-content ට සාපේක්ෂව පේළියකට එක් පෙතක් — උදාහරණයක් ලෙස <code>cache</code> හෝ <code>uploads/backups</code>. හැඹිලි සහ අනෙකුත් උපස්ථ ප්ලගීන වල ෆෝල්ඩර සාමාන්‍ය අපේක්ෂකයින් වේ."
 
-#: includes/class-zinn-connector-settings.php:226
+#: includes/class-zinn-connector-settings.php:231
 msgid "Stop if the archive would exceed"
 msgstr "සංරක්ෂිතය ඉක්මවා යන්නේ නම් නවත්වන්න"
 
-#: includes/class-zinn-connector-settings.php:227
+#: includes/class-zinn-connector-settings.php:232
 msgid "Megabytes. A shared host will usually kill a very large archive part-way; a bound turns that into a message instead of a silent failure."
 msgstr "මෙගාබයිට්. බෙදාගත් සත්කාරකයක් (shared host) සාමාන්‍යයෙන් ඉතා විශාල සංරක්ෂිතයක් අතරමගදී නවතා දමනු ඇත; සීමාවක් පැනවීම මඟින් එය නිහඬ අසාර්ථක වීමක් වෙනුවට පණිවිඩයක් බවට පත් කරයි."
 
-#: includes/class-zinn-connector-settings.php:247
+#: includes/class-zinn-connector-settings.php:252
 msgid "Detailed logging"
 msgstr "සවිස්තරාත්මක ලොග් සටහන් කිරීම"
 
-#: includes/class-zinn-connector-settings.php:248
+#: includes/class-zinn-connector-settings.php:253
 msgid "Record what this plugin does, for support"
 msgstr "සහාය සඳහා, මෙම ප්ලගිනය කරන්නේ කුමක්දැයි සටහන් කරගන්න"
 
-#: includes/class-zinn-connector-settings.php:249
+#: includes/class-zinn-connector-settings.php:254
 msgid "Kept on this site, capped at the last 50 entries, and included in a diagnostics report. Turn it on before reproducing a problem."
 msgstr "මෙම වෙබ් අඩවියේ තබා ඇත, අවසාන ඇතුළත් කිරීම් 50 කට සීමා කර ඇත, සහ රෝග විනිශ්චය වාර්තාවකට ඇතුළත් කර ඇත. ගැටලුවක් නැවත ඇති කිරීමට පෙර එය ක්‍රියාත්මක කරන්න."
 
-#: includes/class-zinn-connector-settings.php:255
+#: includes/class-zinn-connector-settings.php:260
 msgid "On uninstall"
 msgstr "අස්ථාපනය කිරීමේදී"
 
-#: includes/class-zinn-connector-settings.php:256
+#: includes/class-zinn-connector-settings.php:261
 msgid "Delete this plugin’s settings when it is uninstalled"
 msgstr "මෙම ප්ලගිනය අස්ථාපනය කළ විට එහි සැකසුම් මකන්න"
 
-#: includes/class-zinn-connector-settings.php:257
+#: includes/class-zinn-connector-settings.php:262
 msgid "Uninstalling never revokes the application password — that is deliberate, so uninstalling to try something else does not break your publishing. Use Disconnect above if you want the credential gone."
 msgstr "අස්ථාපනය කිරීමෙන් යෙදුම් මුරපදය කිසි විටෙකත් අවලංගු නොවේ — වෙනත් දෙයක් අත්හදා බැලීමට අස්ථාපනය කිරීමෙන් ඔබගේ පළකිරීම් වලට බාධා නොවන පරිදි එය හිතාමතාම සිදු කර ඇත. ඔබට අක්තපත්‍රය ඉවත් කිරීමට අවශ්‍ය නම් ඉහත ඇති විසන්ධි කරන්න (Disconnect) භාවිතා කරන්න."
 
-#: includes/class-zinn-connector-settings.php:273
+#: includes/class-zinn-connector-settings.php:278
 msgid "The user we sign in as"
 msgstr "අප ඇතුළු වන පරිශීලකයා"
 
-#: includes/class-zinn-connector-settings.php:294
+#: includes/class-zinn-connector-settings.php:299
 msgid "The site’s default category"
 msgstr "අඩවියේ පෙරනිමි ප්‍රවර්ගය"
 
-#: includes/class-zinn-connector-settings.php:343
+#: includes/class-zinn-connector-settings.php:348
 #: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "මෙම වෙබ් අඩවිය නැවත සම්බන්ධ කරන්න"
 
-#: includes/class-zinn-connector-settings.php:343
-#: includes/class-zinn-connector-settings.php:377
+#: includes/class-zinn-connector-settings.php:348
+#: includes/class-zinn-connector-settings.php:382
 msgid "Connect this site"
 msgstr "මෙම වෙබ් අඩවිය සම්බන්ධ කරන්න"
 
-#: includes/class-zinn-connector-settings.php:345
+#: includes/class-zinn-connector-settings.php:350
 msgid "Open your Zinn Digital® dashboard, go to Content → Other sites, and press “Get a pairing code”. Paste it below."
 msgstr "ඔබගේ Zinn Digital® උපකරණ පුවරුව විවෘත කරන්න, අන්තර්ගතය → වෙනත් අඩවි වෙත ගොස් \"යුගල කිරීමේ කේතයක් ලබා ගන්න\" ඔබන්න. එය පහතින් අලවන්න."
 
-#: includes/class-zinn-connector-settings.php:349
+#: includes/class-zinn-connector-settings.php:354
 msgid "Connecting again creates a fresh credential and leaves the old one in place — use Disconnect first if you want the old one gone."
 msgstr "නැවත සම්බන්ධ කිරීමෙන් නව අක්තපත්‍රයක් නිර්මාණය වන අතර පැරණි එක එලෙසම තබයි — ඔබට පැරණි එක ඉවත් කිරීමට අවශ්‍ය නම් පළමුව විසන්ධි කරන්න භාවිතා කරන්න."
 
-#: includes/class-zinn-connector-settings.php:359
+#: includes/class-zinn-connector-settings.php:364
 msgid "Pairing code"
 msgstr "යුගල කිරීමේ කේතය"
 
-#: includes/class-zinn-connector-settings.php:372
+#: includes/class-zinn-connector-settings.php:377
 msgid "It expires thirty minutes after you generate it, and can only be used once."
 msgstr "ඔබ එය ජනනය කර විනාඩි තිහකට පසුව එහි වලංගුභාවය අවසන් වන අතර, එය එක් වරක් පමණක් භාවිත කළ හැක."
 
-#: includes/class-zinn-connector-settings.php:392
+#: includes/class-zinn-connector-settings.php:397
 msgid "You are not allowed to connect this site."
 msgstr "මෙම වෙබ් අඩවිය සම්බන්ධ කිරීමට ඔබට අවසර නැත."
 

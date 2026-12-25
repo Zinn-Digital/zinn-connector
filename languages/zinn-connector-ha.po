@@ -183,6 +183,94 @@ msgid_plural "%d settings imported. Passwords and API keys are never in an expor
 msgstr[0] "An shigo da saitin %d. Ba a taɓa haɗa kalmomin sirri da maɓallan API a cikin fitarwa ba, don haka sake shigar da su."
 msgstr[1] "An shigo da saituna %d. Ba a taɓa haɗa kalmomin sirri da maɓallan API a cikin fitarwa ba, don haka sake shigar da su."
 
+#. translators: %s: plugin name.
+#: includes/class-zinn-connector-assistant.php:161
+#, php-format
+msgid "Deactivate the plugin \"%s\". Its settings and data stay; you can activate it again on the Plugins screen at any time."
+msgstr "Kashe fulogin ɗin \"%s\". Saitunansa da bayanansa za su tsaya; za ku iya sake kunna shi a allon Karin Masarrafai a kowane lokaci."
+
+#: includes/class-zinn-connector-assistant.php:165
+msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
+msgstr "Sake ajiye permalinks ɗinka (daidai yake da danna Ajiye a Saituna > Permalinks). Babu wani abu da zai canza."
+
+#: includes/class-zinn-connector-assistant.php:206
+#: includes/class-zinn-connector-assistant.php:290
+msgid "You do not have permission to do that."
+msgstr "Ba ku da izinin yin hakan."
+
+#: includes/class-zinn-connector-assistant.php:323
+msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
+msgstr "Tambayi Zinn® game da wannan shafi: dalilin da ya sa yake da jinkiri ko ya daina aiki, wani kuskure, DNS ko SSL, ko yadda ake yin wani abu. Yana iya karanta wannan shafi da kasidun taimako namu, kuma yana iya shirya maka canji a cikin WordPress. Babu abin da zai canza har sai ka danna Aiwatar."
+
+#: includes/class-zinn-connector-assistant.php:325
+msgid "Connect this site on the Connection tab first."
+msgstr "Fara haɗa wannan shafi a shafin Connection da farko."
+
+#: includes/class-zinn-connector-assistant.php:330
+msgid "You asked"
+msgstr "Ka tambaya"
+
+#: includes/class-zinn-connector-assistant.php:339
+msgid "Your question"
+msgstr "Tambayarku"
+
+#: includes/class-zinn-connector-assistant.php:343
+msgid "Start a new conversation"
+msgstr "Fara sabuwar tattaunawa"
+
+#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-settings.php:90
+msgid "Ask Zinn®"
+msgstr "Tambayi Zinn®"
+
+#: includes/class-zinn-connector-assistant.php:347
+msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
+msgstr "Ana aika tambayarka, adireshin wannan shafi da bayanansa na WordPress (nau'o'in WordPress da PHP, jigo, karin Masarrafai masu aiki) zuwa Zinn Digital® domin a ba da amsa."
+
+#: includes/class-zinn-connector-assistant.php:361
+msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
+msgstr "Wannan shafi ba a haɗa shi ba, ko kuma an cire haɗin sa. Sake haɗa shi a kan shafin Haɗi."
+
+#: includes/class-zinn-connector-assistant.php:363
+msgid "Type a question first."
+msgstr "Fara rubuta tambaya tukunna."
+
+#: includes/class-zinn-connector-assistant.php:365
+msgid "Too many questions in a short time. Wait a minute and ask again."
+msgstr "Tambayoyi da yawa a cikin kankanin lokaci. Jira na minti daya sannan ka sake tambaya."
+
+#: includes/class-zinn-connector-assistant.php:369
+msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
+msgstr "Ask Zinn® ya kasa bayar da amsa a yanzu. Sake gwadawa an jima kaɗan, ko buɗe tikitin taimako a cikin daftarin aiki na Zinn Digital® ɗinku."
+
+#: includes/class-zinn-connector-assistant.php:376
+msgid "Open a support ticket"
+msgstr "Bude tikitin taimako"
+
+#: includes/class-zinn-connector-assistant.php:395
+msgid "Prepared change: preview"
+msgstr "Sauyin da aka shirya: rigin-fawa"
+
+#: includes/class-zinn-connector-assistant.php:406
+msgid "Apply"
+msgstr "Aiwatar"
+
+#: includes/class-zinn-connector-assistant.php:407
+msgid "Dismiss"
+msgstr "Watsar"
+
+#: includes/class-zinn-connector-assistant.php:411
+msgid "Applied."
+msgstr "An aiwatar."
+
+#: includes/class-zinn-connector-assistant.php:413
+msgid "Dismissed. Nothing was changed."
+msgstr "An yi watsi da shi. Ba a canza komai ba."
+
+#: includes/class-zinn-connector-assistant.php:415
+msgid "Not applied: your account cannot make this change here, or it was already made."
+msgstr "Ba a yi amfani da shi ba: asusunka ba zai iya yin wannan canjin a nan ba, ko kuma an riga an yi shi."
+
 #. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
 #: includes/class-zinn-connector-backup.php:223
 #, php-format
@@ -522,7 +610,7 @@ msgid "Publishing"
 msgstr "Ana wallafawa"
 
 #: includes/class-zinn-connector-settings.php:69
-#: includes/class-zinn-connector-settings.php:200
+#: includes/class-zinn-connector-settings.php:205
 msgid "Backups"
 msgstr "Ajiye bayanan sirri"
 
@@ -530,189 +618,189 @@ msgstr "Ajiye bayanan sirri"
 msgid "Advanced"
 msgstr "Na ci gaba"
 
-#: includes/class-zinn-connector-settings.php:93
+#: includes/class-zinn-connector-settings.php:98
 msgid "Check the connection now"
 msgstr "Duba haɗin yanzu"
 
-#: includes/class-zinn-connector-settings.php:98
+#: includes/class-zinn-connector-settings.php:103
 msgid "Disconnect this site"
 msgstr "Cire haɗin wannan rukunin yanar gizon"
 
-#: includes/class-zinn-connector-settings.php:100
+#: includes/class-zinn-connector-settings.php:105
 msgid "This revokes the credential Zinn Digital® uses, so we can no longer publish to this site. Anything already published stays. Continue?"
 msgstr "Wannan yana soke takardar izini da Zinn Digital® ke amfani da ita, saboda haka ba za mu ƙara iya wallafawa a wannan rukunin yanar gizon ba. Duk abin da aka riga aka wallafa zai ci gaba da zama. Ci gaba?"
 
-#: includes/class-zinn-connector-settings.php:127
+#: includes/class-zinn-connector-settings.php:132
 msgid "What we may do on this site"
 msgstr "Abin da za mu iya yi a wannan rukunin yanar gizon"
 
-#: includes/class-zinn-connector-settings.php:128
+#: includes/class-zinn-connector-settings.php:133
 msgid "The credential we hold is an ordinary WordPress application password, so WordPress itself decides what is possible. These narrow it further, on your side."
 msgstr "Shaidar da muke da ita kalmar sirri ce ta aikace-aikacen WordPress ta yau da kullun, don haka WordPress da kanta ke yanke shawarar abin da zai yiwu. Waɗannan suna ƙara taƙaita shi, a ɓangarenku."
 
-#: includes/class-zinn-connector-settings.php:133
+#: includes/class-zinn-connector-settings.php:138
 msgid "Publish articles as"
 msgstr "Buga labarai a matsayin"
 
-#: includes/class-zinn-connector-settings.php:134
+#: includes/class-zinn-connector-settings.php:139
 msgid "Choose “a draft” if you would rather read everything before it goes live."
 msgstr "Zaɓi \"daftari\" idan ka fi son karanta komai kafin ya fita a buɗe."
 
-#: includes/class-zinn-connector-settings.php:136
+#: includes/class-zinn-connector-settings.php:141
 msgid "Published straight away"
 msgstr "An buga nan take"
 
-#: includes/class-zinn-connector-settings.php:137
+#: includes/class-zinn-connector-settings.php:142
 msgid "A draft, for me to review"
 msgstr "Daftari, domin in duba"
 
-#: includes/class-zinn-connector-settings.php:138
+#: includes/class-zinn-connector-settings.php:143
 msgid "Pending review"
 msgstr "Ana jiran bita"
 
-#: includes/class-zinn-connector-settings.php:139
+#: includes/class-zinn-connector-settings.php:144
 msgid "Scheduled, using the date we send"
 msgstr "An tsara lokaci, ta amfani da ranar da muka tura"
 
-#: includes/class-zinn-connector-settings.php:146
+#: includes/class-zinn-connector-settings.php:151
 msgid "Show the author as"
 msgstr "Nuna marubucin a matsayin"
 
-#: includes/class-zinn-connector-settings.php:147
+#: includes/class-zinn-connector-settings.php:152
 msgid "Which of your users appears as the author. This does not change who we sign in as."
 msgstr "Wanne daga cikin masu amfani da shafinku ne yake bayyana a matsayin marubuci. Wannan ba ya canza wanda muke shiga da asusunsa."
 
-#: includes/class-zinn-connector-settings.php:154
+#: includes/class-zinn-connector-settings.php:159
 msgid "Put articles in"
 msgstr "Sanya maƙaloli a ciki"
 
-#: includes/class-zinn-connector-settings.php:161
+#: includes/class-zinn-connector-settings.php:166
 msgid "Allow images"
 msgstr "Bada izinin hotuna"
 
-#: includes/class-zinn-connector-settings.php:162
+#: includes/class-zinn-connector-settings.php:167
 msgid "Let Zinn Digital® upload images into this site’s media library"
 msgstr "Bari Zinn Digital® ya loda hotuna zuwa ɗakin karatun kafofin watsa labarai na wannan rukunin yanar gizon"
 
-#: includes/class-zinn-connector-settings.php:163
+#: includes/class-zinn-connector-settings.php:168
 msgid "Turn this off and articles arrive without their images. Nothing already uploaded is removed."
 msgstr "Kashe wannan kuma talifofi za su zo ba tare da hotunansu ba. Ba za a cire duk abin da aka riga aka ɗora ba."
 
-#: includes/class-zinn-connector-settings.php:169
+#: includes/class-zinn-connector-settings.php:174
 msgid "Allow edits"
 msgstr "Bada izinin gyare-gyare"
 
-#: includes/class-zinn-connector-settings.php:170
+#: includes/class-zinn-connector-settings.php:175
 msgid "Let Zinn Digital® update an article it published before"
 msgstr "Bari Zinn Digital® ya sabunta labarin da ya wallafa a baya"
 
-#: includes/class-zinn-connector-settings.php:171
+#: includes/class-zinn-connector-settings.php:176
 msgid "Used for corrections and re-optimisation. It never touches anything you wrote yourself."
 msgstr "Ana amfani da shi don gyare-gyare da sake ingantawa. Ba ya taɓa duk abin da ka rubuta da kanka."
 
-#: includes/class-zinn-connector-settings.php:177
+#: includes/class-zinn-connector-settings.php:182
 msgid "Tell me when something is published"
 msgstr "Sanar da ni lokacin da aka buga wani abu"
 
-#: includes/class-zinn-connector-settings.php:178
+#: includes/class-zinn-connector-settings.php:183
 msgid "Leave blank for no email. One message per article, from your own site."
 msgstr "Bar shi a banza don kada a tura imel. Saƙo ɗaya ga kowane maƙala, daga shafinka."
 
-#: includes/class-zinn-connector-settings.php:194
+#: includes/class-zinn-connector-settings.php:199
 msgid "Off-site backups"
 msgstr "Ajiye bayanai na waje"
 
-#: includes/class-zinn-connector-settings.php:195
+#: includes/class-zinn-connector-settings.php:200
 msgid "This site sends its own backup straight to Zinn® storage. Nothing passes through our servers on the way."
 msgstr "Wannan rukunin yanar gizon yana tura ma'ajiyar ajiyarsa kai tsaye zuwa ma'ajiyar Zinn®. Babu abin da ke ratsa sabarorinmu a kan hanya."
 
-#: includes/class-zinn-connector-settings.php:201
+#: includes/class-zinn-connector-settings.php:206
 msgid "Back this site up to Zinn Digital®"
 msgstr "Ajiye kofin wannan shafin zuwa Zinn Digital®"
 
-#: includes/class-zinn-connector-settings.php:208
+#: includes/class-zinn-connector-settings.php:213
 msgid "Backup token"
 msgstr "Alamar ajiyar gado"
 
-#: includes/class-zinn-connector-settings.php:209
+#: includes/class-zinn-connector-settings.php:214
 msgid "Paste the token shown on this site’s Backups tab in your Zinn Digital® dashboard when you chose the plugin connection. It is shown there only once; saving the connection again issues a new one."
 msgstr "Manna alamar da aka nuna a shafin Ajiye Bayanai na wannan rukunin yanar gizo a cikin allon sarrafawa na Zinn Digital® lokacin da kuka zaɓi haɗin toshewa. Ana nuna ta a can sau ɗaya kawai; sake ajiye haɗin yana fitar da sabuwa."
 
-#: includes/class-zinn-connector-settings.php:217
+#: includes/class-zinn-connector-settings.php:222
 msgid "Leave these out"
 msgstr "Bar waɗannan a waje"
 
-#: includes/class-zinn-connector-settings.php:218
+#: includes/class-zinn-connector-settings.php:223
 msgid "One path per line, relative to wp-content — for example <code>cache</code> or <code>uploads/backups</code>. Caches and other backup plugins’ folders are the usual candidates."
 msgstr "Hanya ɗaya a kowane layi, dangance da wp-content — misali <code>cache</code> ko <code>uploads/backups</code>. Ma'ajiyar cache da kundayen adireshi na sauran manhajojin ajiye bayanai sune aka fi saba amfani da su."
 
-#: includes/class-zinn-connector-settings.php:226
+#: includes/class-zinn-connector-settings.php:231
 msgid "Stop if the archive would exceed"
 msgstr "Tsaya idan taskar za ta zarce"
 
-#: includes/class-zinn-connector-settings.php:227
+#: includes/class-zinn-connector-settings.php:232
 msgid "Megabytes. A shared host will usually kill a very large archive part-way; a bound turns that into a message instead of a silent failure."
 msgstr "Megabytes. Yawancin lokaci uwar garken da ake rabawa (shared host) tana katse babban rumbun ajiya a tsakiyar aiki; saita iyaka yana mayar da hakan sakon gargadi maimakon gazawa ba tare da sanarwa ba."
 
-#: includes/class-zinn-connector-settings.php:247
+#: includes/class-zinn-connector-settings.php:252
 msgid "Detailed logging"
 msgstr "Cikakken shigar da bayanai"
 
-#: includes/class-zinn-connector-settings.php:248
+#: includes/class-zinn-connector-settings.php:253
 msgid "Record what this plugin does, for support"
 msgstr "Yi rikodin abin da wannan manhaja mai ƙari ke yi, don samun tallafi"
 
-#: includes/class-zinn-connector-settings.php:249
+#: includes/class-zinn-connector-settings.php:254
 msgid "Kept on this site, capped at the last 50 entries, and included in a diagnostics report. Turn it on before reproducing a problem."
 msgstr "Ana ajiye shi a wannan rukunin yanar gizo, an iyakance shi ga shigarwar 50 na ƙarshe, kuma an haɗa shi a cikin rahoton bincike. Kunna shi kafin sake fuskantar matsala."
 
-#: includes/class-zinn-connector-settings.php:255
+#: includes/class-zinn-connector-settings.php:260
 msgid "On uninstall"
 msgstr "Lokacin cirewa"
 
-#: includes/class-zinn-connector-settings.php:256
+#: includes/class-zinn-connector-settings.php:261
 msgid "Delete this plugin’s settings when it is uninstalled"
 msgstr "Goge saitunan wannan manhaja lokacin da aka cire ta"
 
-#: includes/class-zinn-connector-settings.php:257
+#: includes/class-zinn-connector-settings.php:262
 msgid "Uninstalling never revokes the application password — that is deliberate, so uninstalling to try something else does not break your publishing. Use Disconnect above if you want the credential gone."
 msgstr "Cire shigarwa ba ya taɓa soke kalmar sirri ta manhaja — an yi hakan ne da gangan, domin cirewa don gwada wani abu daban ba zai ɓata wallafawarku ba. Yi amfani da Cire Haɗi da ke sama idan kuna son a cire bayanan shaidar."
 
-#: includes/class-zinn-connector-settings.php:273
+#: includes/class-zinn-connector-settings.php:278
 msgid "The user we sign in as"
 msgstr "Mai amfani da muke shiga a matsayinsa"
 
-#: includes/class-zinn-connector-settings.php:294
+#: includes/class-zinn-connector-settings.php:299
 msgid "The site’s default category"
 msgstr "Rukunin asali na shafin"
 
-#: includes/class-zinn-connector-settings.php:343
+#: includes/class-zinn-connector-settings.php:348
 #: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "Sake haɗa wannan shafin"
 
-#: includes/class-zinn-connector-settings.php:343
-#: includes/class-zinn-connector-settings.php:377
+#: includes/class-zinn-connector-settings.php:348
+#: includes/class-zinn-connector-settings.php:382
 msgid "Connect this site"
 msgstr "Haɗa wannan shafin"
 
-#: includes/class-zinn-connector-settings.php:345
+#: includes/class-zinn-connector-settings.php:350
 msgid "Open your Zinn Digital® dashboard, go to Content → Other sites, and press “Get a pairing code”. Paste it below."
 msgstr "Bude allon sarrafawa na Zinn Digital® ɗinka, je zuwa Abun ciki → Sauran shafuka, sannan danna \"Samu lambar haɗawa\". Manna shi a ƙasa."
 
-#: includes/class-zinn-connector-settings.php:349
+#: includes/class-zinn-connector-settings.php:354
 msgid "Connecting again creates a fresh credential and leaves the old one in place — use Disconnect first if you want the old one gone."
 msgstr "Sake haɗawa yana ƙirƙirar sabuwar shaidar shiga sannan ya bar tsohuwar a wurin — fara amfani da Cire haɗi idan kuna son a cire tsohuwar."
 
-#: includes/class-zinn-connector-settings.php:359
+#: includes/class-zinn-connector-settings.php:364
 msgid "Pairing code"
 msgstr "Lambar haɗawa"
 
-#: includes/class-zinn-connector-settings.php:372
+#: includes/class-zinn-connector-settings.php:377
 msgid "It expires thirty minutes after you generate it, and can only be used once."
 msgstr "Yana ƙarewa bayan minti talatin da samar da shi, kuma ana iya amfani da shi sau ɗaya kawai."
 
-#: includes/class-zinn-connector-settings.php:392
+#: includes/class-zinn-connector-settings.php:397
 msgid "You are not allowed to connect this site."
 msgstr "Ba a ba ku izinin haɗa wannan rukunin yanar gizon ba."
 

@@ -183,6 +183,94 @@ msgid_plural "%d settings imported. Passwords and API keys are never in an expor
 msgstr[0] "%d setting ang na-import. Hindi kailanman kasama sa isang export ang mga password at API key, kaya ilagay muli ang mga iyon."
 msgstr[1] "Na-import ang %d setting. Hindi kailanman kasama sa isang pag-export ang mga password at API key, kaya ilagay muli ang mga iyon."
 
+#. translators: %s: plugin name.
+#: includes/class-zinn-connector-assistant.php:161
+#, php-format
+msgid "Deactivate the plugin \"%s\". Its settings and data stay; you can activate it again on the Plugins screen at any time."
+msgstr "I-deactivate ang plugin na \"%s\". Mananatili ang mga setting at data nito; maaari mo itong i-activate muli sa screen ng mga Plugin anumang oras."
+
+#: includes/class-zinn-connector-assistant.php:165
+msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
+msgstr "I-save muli ang iyong mga permalink (katulad ng pagpindot sa I-save sa Mga Setting > Mga Permalink). Walang ibang magbabago."
+
+#: includes/class-zinn-connector-assistant.php:206
+#: includes/class-zinn-connector-assistant.php:290
+msgid "You do not have permission to do that."
+msgstr "Wala kang pahintulot na gawin iyan."
+
+#: includes/class-zinn-connector-assistant.php:323
+msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
+msgstr "Magtanong sa Zinn® tungkol sa site na ito: kung bakit ito mabagal o hindi gumagana, isang error, DNS o SSL, o kung paano gawin ang isang bagay. Mababasa nito ang site na ito at ang aming mga artikulo sa tulong, at maaari itong maghanda ng pagbabago sa loob ng WordPress para sa iyo. Walang magbabago hanggang sa pindutin mo ang Ilapat."
+
+#: includes/class-zinn-connector-assistant.php:325
+msgid "Connect this site on the Connection tab first."
+msgstr "Ikonekta muna ang site na ito sa tab na Connection."
+
+#: includes/class-zinn-connector-assistant.php:330
+msgid "You asked"
+msgstr "Tinanong mo"
+
+#: includes/class-zinn-connector-assistant.php:339
+msgid "Your question"
+msgstr "Ang iyong tanong"
+
+#: includes/class-zinn-connector-assistant.php:343
+msgid "Start a new conversation"
+msgstr "Magsimula ng bagong pag-uusap"
+
+#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-settings.php:90
+msgid "Ask Zinn®"
+msgstr "Magtanong sa Zinn®"
+
+#: includes/class-zinn-connector-assistant.php:347
+msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
+msgstr "Ang iyong tanong, address ng site na ito, at ang mga detalye nito sa WordPress (mga bersyon ng WordPress at PHP, tema, mga aktibong plugin) ay ipinapadala sa Zinn Digital® upang masagot ito."
+
+#: includes/class-zinn-connector-assistant.php:361
+msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
+msgstr "Ang site na ito ay hindi nakakonekta, o inalis ang koneksyon nito. Ikonekta itong muli sa tab na Koneksyon."
+
+#: includes/class-zinn-connector-assistant.php:363
+msgid "Type a question first."
+msgstr "Mag-type muna ng tanong."
+
+#: includes/class-zinn-connector-assistant.php:365
+msgid "Too many questions in a short time. Wait a minute and ask again."
+msgstr "Masyadong maraming tanong sa maikling panahon. Maghintay nang isang minuto at magtanong ulit."
+
+#: includes/class-zinn-connector-assistant.php:369
+msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
+msgstr "Hindi makasagot ang Ask Zinn® ngayon lang. Subukang muli pagkaraan ng ilang sandali, o magbukas ng ticket ng suporta sa iyong Zinn Digital® dashboard."
+
+#: includes/class-zinn-connector-assistant.php:376
+msgid "Open a support ticket"
+msgstr "Magbukas ng ticket ng suporta"
+
+#: includes/class-zinn-connector-assistant.php:395
+msgid "Prepared change: preview"
+msgstr "Inihandang pagbabago: preview"
+
+#: includes/class-zinn-connector-assistant.php:406
+msgid "Apply"
+msgstr "Ilapat"
+
+#: includes/class-zinn-connector-assistant.php:407
+msgid "Dismiss"
+msgstr "I-dismiss"
+
+#: includes/class-zinn-connector-assistant.php:411
+msgid "Applied."
+msgstr "Nailapat na."
+
+#: includes/class-zinn-connector-assistant.php:413
+msgid "Dismissed. Nothing was changed."
+msgstr "Ibinalewala. Walang binago."
+
+#: includes/class-zinn-connector-assistant.php:415
+msgid "Not applied: your account cannot make this change here, or it was already made."
+msgstr "Hindi nailapat: hindi magagawa ng account mo ang pagbabagong ito rito, o nagawa na ito dati."
+
 #. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
 #: includes/class-zinn-connector-backup.php:223
 #, php-format
@@ -522,7 +610,7 @@ msgid "Publishing"
 msgstr "Nagpa-publish"
 
 #: includes/class-zinn-connector-settings.php:69
-#: includes/class-zinn-connector-settings.php:200
+#: includes/class-zinn-connector-settings.php:205
 msgid "Backups"
 msgstr "Mga Backup"
 
@@ -530,189 +618,189 @@ msgstr "Mga Backup"
 msgid "Advanced"
 msgstr "Advanced"
 
-#: includes/class-zinn-connector-settings.php:93
+#: includes/class-zinn-connector-settings.php:98
 msgid "Check the connection now"
 msgstr "Suriin ang koneksyon ngayon"
 
-#: includes/class-zinn-connector-settings.php:98
+#: includes/class-zinn-connector-settings.php:103
 msgid "Disconnect this site"
 msgstr "Idiskonekta ang site na ito"
 
-#: includes/class-zinn-connector-settings.php:100
+#: includes/class-zinn-connector-settings.php:105
 msgid "This revokes the credential Zinn Digital® uses, so we can no longer publish to this site. Anything already published stays. Continue?"
 msgstr "Babawiin nito ang kredensyal na ginagamit ng Zinn Digital®, kaya hindi na kami makakapag-publish sa site na ito. Mananatili ang anumang nai-publish na. Gusto mo bang magpatuloy?"
 
-#: includes/class-zinn-connector-settings.php:127
+#: includes/class-zinn-connector-settings.php:132
 msgid "What we may do on this site"
 msgstr "Kung ano ang maaari naming gawin sa site na ito"
 
-#: includes/class-zinn-connector-settings.php:128
+#: includes/class-zinn-connector-settings.php:133
 msgid "The credential we hold is an ordinary WordPress application password, so WordPress itself decides what is possible. These narrow it further, on your side."
 msgstr "Ang kredensyal na hawak namin ay isang ordinaryong password ng application sa WordPress, kaya ang WordPress mismo ang nagpapasya kung ano ang posible. Lalo pang nililimitahan ng mga ito sa iyong panig."
 
-#: includes/class-zinn-connector-settings.php:133
+#: includes/class-zinn-connector-settings.php:138
 msgid "Publish articles as"
 msgstr "I-publish ang mga artikulo bilang"
 
-#: includes/class-zinn-connector-settings.php:134
+#: includes/class-zinn-connector-settings.php:139
 msgid "Choose “a draft” if you would rather read everything before it goes live."
 msgstr "Piliin ang “isang draft” kung mas gusto mong basahin muna ang lahat bago ito maging live."
 
-#: includes/class-zinn-connector-settings.php:136
+#: includes/class-zinn-connector-settings.php:141
 msgid "Published straight away"
 msgstr "Nai-publish agad"
 
-#: includes/class-zinn-connector-settings.php:137
+#: includes/class-zinn-connector-settings.php:142
 msgid "A draft, for me to review"
 msgstr "Isang draft, para masuri ko"
 
-#: includes/class-zinn-connector-settings.php:138
+#: includes/class-zinn-connector-settings.php:143
 msgid "Pending review"
 msgstr "Nakabinbing pagsusuri"
 
-#: includes/class-zinn-connector-settings.php:139
+#: includes/class-zinn-connector-settings.php:144
 msgid "Scheduled, using the date we send"
 msgstr "Naka-iskedyul, gamit ang petsa ng pagpapadala namin"
 
-#: includes/class-zinn-connector-settings.php:146
+#: includes/class-zinn-connector-settings.php:151
 msgid "Show the author as"
 msgstr "Ipakita ang may-akda bilang"
 
-#: includes/class-zinn-connector-settings.php:147
+#: includes/class-zinn-connector-settings.php:152
 msgid "Which of your users appears as the author. This does not change who we sign in as."
 msgstr "Alin sa iyong mga user ang lalabas bilang may-akda. Hindi nito binabago kung sino ang gagamitin naming mag-sign in."
 
-#: includes/class-zinn-connector-settings.php:154
+#: includes/class-zinn-connector-settings.php:159
 msgid "Put articles in"
 msgstr "Ilagay ang mga artikulo sa"
 
-#: includes/class-zinn-connector-settings.php:161
+#: includes/class-zinn-connector-settings.php:166
 msgid "Allow images"
 msgstr "Payagan ang mga larawan"
 
-#: includes/class-zinn-connector-settings.php:162
+#: includes/class-zinn-connector-settings.php:167
 msgid "Let Zinn Digital® upload images into this site’s media library"
 msgstr "Pahintulutan ang Zinn Digital® na mag-upload ng mga larawan sa media library ng site na ito"
 
-#: includes/class-zinn-connector-settings.php:163
+#: includes/class-zinn-connector-settings.php:168
 msgid "Turn this off and articles arrive without their images. Nothing already uploaded is removed."
 msgstr "I-off ito at darating ang mga artikulo nang walang mga larawan ng mga ito. Walang aalisin sa anumang na-upload na."
 
-#: includes/class-zinn-connector-settings.php:169
+#: includes/class-zinn-connector-settings.php:174
 msgid "Allow edits"
 msgstr "Payagan ang mga pag-edit"
 
-#: includes/class-zinn-connector-settings.php:170
+#: includes/class-zinn-connector-settings.php:175
 msgid "Let Zinn Digital® update an article it published before"
 msgstr "Hayaan ang Zinn Digital® na mag-update ng artikulong dati nitong inilathala"
 
-#: includes/class-zinn-connector-settings.php:171
+#: includes/class-zinn-connector-settings.php:176
 msgid "Used for corrections and re-optimisation. It never touches anything you wrote yourself."
 msgstr "Ginagamit para sa mga pagwawasto at muling pag-optimize. Hindi nito kailanman gagalawin ang anomang isinulat mo mismo."
 
-#: includes/class-zinn-connector-settings.php:177
+#: includes/class-zinn-connector-settings.php:182
 msgid "Tell me when something is published"
 msgstr "Sabihan mo ako kapag may na-publish"
 
-#: includes/class-zinn-connector-settings.php:178
+#: includes/class-zinn-connector-settings.php:183
 msgid "Leave blank for no email. One message per article, from your own site."
 msgstr "Iwanang blangko para sa walang email. Isang mensahe bawat artikulo, mula sa sarili mong site."
 
-#: includes/class-zinn-connector-settings.php:194
+#: includes/class-zinn-connector-settings.php:199
 msgid "Off-site backups"
 msgstr "Mga off-site backup"
 
-#: includes/class-zinn-connector-settings.php:195
+#: includes/class-zinn-connector-settings.php:200
 msgid "This site sends its own backup straight to Zinn® storage. Nothing passes through our servers on the way."
 msgstr "Direktang ipinapadala ng site na ito ang sarili nitong backup sa storage ng Zinn®. Walang dumadaan sa aming mga server habang nasa daan."
 
-#: includes/class-zinn-connector-settings.php:201
+#: includes/class-zinn-connector-settings.php:206
 msgid "Back this site up to Zinn Digital®"
 msgstr "I-back up ang site na ito sa Zinn Digital®"
 
-#: includes/class-zinn-connector-settings.php:208
+#: includes/class-zinn-connector-settings.php:213
 msgid "Backup token"
 msgstr "Backup token"
 
-#: includes/class-zinn-connector-settings.php:209
+#: includes/class-zinn-connector-settings.php:214
 msgid "Paste the token shown on this site’s Backups tab in your Zinn Digital® dashboard when you chose the plugin connection. It is shown there only once; saving the connection again issues a new one."
 msgstr "I-paste ang token na ipinapakita sa tab na Mga Backup ng site na ito sa iyong Zinn Digital® dashboard noong pinili mo ang koneksyon ng plugin. Minsan lamang ito ipinapakita roon; ang muling pag-save sa koneksyon ay magbibigay ng bago."
 
-#: includes/class-zinn-connector-settings.php:217
+#: includes/class-zinn-connector-settings.php:222
 msgid "Leave these out"
 msgstr "Iwanan ang mga ito"
 
-#: includes/class-zinn-connector-settings.php:218
+#: includes/class-zinn-connector-settings.php:223
 msgid "One path per line, relative to wp-content — for example <code>cache</code> or <code>uploads/backups</code>. Caches and other backup plugins’ folders are the usual candidates."
 msgstr "Isang path bawat linya, kaugnay sa wp-content — halimbawa <code>cache</code> o <code>uploads/backups</code>. Ang mga cache at mga folder ng iba pang backup plugin ang karaniwang mga kandidato."
 
-#: includes/class-zinn-connector-settings.php:226
+#: includes/class-zinn-connector-settings.php:231
 msgid "Stop if the archive would exceed"
 msgstr "Huminto kung lalampas ang archive sa"
 
-#: includes/class-zinn-connector-settings.php:227
+#: includes/class-zinn-connector-settings.php:232
 msgid "Megabytes. A shared host will usually kill a very large archive part-way; a bound turns that into a message instead of a silent failure."
 msgstr "Megabytes. Karaniwang ihihinto ng isang shared host ang napakalaking archive habang pinoproseso; ginagawa itong mensahe ng isang limitasyon sa halip na tahimik na pagkabigo."
 
-#: includes/class-zinn-connector-settings.php:247
+#: includes/class-zinn-connector-settings.php:252
 msgid "Detailed logging"
 msgstr "Detalyadong pag-log"
 
-#: includes/class-zinn-connector-settings.php:248
+#: includes/class-zinn-connector-settings.php:253
 msgid "Record what this plugin does, for support"
 msgstr "Itala ang ginagawa ng plugin na ito, para sa suporta"
 
-#: includes/class-zinn-connector-settings.php:249
+#: includes/class-zinn-connector-settings.php:254
 msgid "Kept on this site, capped at the last 50 entries, and included in a diagnostics report. Turn it on before reproducing a problem."
 msgstr "Itinatago sa site na ito, limitado sa huling 50 entry, at kasama sa isang ulat ng diagnostic. I-on ito bago muling gawin ang problema."
 
-#: includes/class-zinn-connector-settings.php:255
+#: includes/class-zinn-connector-settings.php:260
 msgid "On uninstall"
 msgstr "Kapag nag-uninstall"
 
-#: includes/class-zinn-connector-settings.php:256
+#: includes/class-zinn-connector-settings.php:261
 msgid "Delete this plugin’s settings when it is uninstalled"
 msgstr "Burahin ang mga setting ng plugin na ito kapag na-uninstall ito"
 
-#: includes/class-zinn-connector-settings.php:257
+#: includes/class-zinn-connector-settings.php:262
 msgid "Uninstalling never revokes the application password — that is deliberate, so uninstalling to try something else does not break your publishing. Use Disconnect above if you want the credential gone."
 msgstr "Hindi kailanman binabawi ng pag-uninstall ang password ng application — sinasadya ito, para ang pag-uninstall upang sumubok ng iba ay hindi makasira sa iyong pag-publish. Gamitin ang Idiskonekta sa itaas kung gusto mong maalis ang kredensyal."
 
-#: includes/class-zinn-connector-settings.php:273
+#: includes/class-zinn-connector-settings.php:278
 msgid "The user we sign in as"
 msgstr "Ang user kung kanino tayo nagla-log in"
 
-#: includes/class-zinn-connector-settings.php:294
+#: includes/class-zinn-connector-settings.php:299
 msgid "The site’s default category"
 msgstr "Ang default na kategorya ng site"
 
-#: includes/class-zinn-connector-settings.php:343
+#: includes/class-zinn-connector-settings.php:348
 #: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "Ikonektang muli ang site na ito"
 
-#: includes/class-zinn-connector-settings.php:343
-#: includes/class-zinn-connector-settings.php:377
+#: includes/class-zinn-connector-settings.php:348
+#: includes/class-zinn-connector-settings.php:382
 msgid "Connect this site"
 msgstr "Ikonekta ang site na ito"
 
-#: includes/class-zinn-connector-settings.php:345
+#: includes/class-zinn-connector-settings.php:350
 msgid "Open your Zinn Digital® dashboard, go to Content → Other sites, and press “Get a pairing code”. Paste it below."
 msgstr "Buksan ang iyong Zinn Digital® dashboard, pumunta sa Nilalaman → Iba pang mga site, at pindutin ang “Kumuha ng pairing code”. I-paste ito sa ibaba."
 
-#: includes/class-zinn-connector-settings.php:349
+#: includes/class-zinn-connector-settings.php:354
 msgid "Connecting again creates a fresh credential and leaves the old one in place — use Disconnect first if you want the old one gone."
 msgstr "Ang muling pagkonekta ay lumilikha ng bagong kredensyal at iniiwan ang luma sa lugar nito — gamitin muna ang Idiskonekta kung gusto mong maalis ang luma."
 
-#: includes/class-zinn-connector-settings.php:359
+#: includes/class-zinn-connector-settings.php:364
 msgid "Pairing code"
 msgstr "Code sa pagpapares"
 
-#: includes/class-zinn-connector-settings.php:372
+#: includes/class-zinn-connector-settings.php:377
 msgid "It expires thirty minutes after you generate it, and can only be used once."
 msgstr "Mag-e-expire ito tatlumpung minuto pagkatapos mong buoin ito, at maaari lamang itong magamit nang isang beses."
 
-#: includes/class-zinn-connector-settings.php:392
+#: includes/class-zinn-connector-settings.php:397
 msgid "You are not allowed to connect this site."
 msgstr "Wala kang pahintulot na ikonekta ang site na ito."
 

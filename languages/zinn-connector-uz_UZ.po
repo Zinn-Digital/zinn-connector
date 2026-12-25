@@ -183,6 +183,94 @@ msgid_plural "%d settings imported. Passwords and API keys are never in an expor
 msgstr[0] "%d ta sozlama import qilindi. Parollar va API kalitlari eksport fayliga hech qachon kiritilmaydi, shuning uchun ularni qaytadan kiriting."
 msgstr[1] "%d ta sozlama import qilindi. Parollar va API kalitlari hech qachon eksport tarkibida boʻlmaydi, shuning uchun ularni qaytadan kiriting."
 
+#. translators: %s: plugin name.
+#: includes/class-zinn-connector-assistant.php:161
+#, php-format
+msgid "Deactivate the plugin \"%s\". Its settings and data stay; you can activate it again on the Plugins screen at any time."
+msgstr "\"%s\" plaginini faolsizlantiring. Uning sozlamalari va maʼlumotlari saqlanib qoladi; istalgan vaqtda Plaginlar ekranida uni yana faollashtirishingiz mumkin."
+
+#: includes/class-zinn-connector-assistant.php:165
+msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
+msgstr "Doimiy havolalaringizni qayta saqlang (Sozlamalar > Doimiy havolalar bo‘limida Saqlash tugmasini bosish bilan bir xil). Boshqa hech narsa o‘zgarmaydi."
+
+#: includes/class-zinn-connector-assistant.php:206
+#: includes/class-zinn-connector-assistant.php:290
+msgid "You do not have permission to do that."
+msgstr "Buni amalga oshirish uchun ruxsatingiz yoʻq."
+
+#: includes/class-zinn-connector-assistant.php:323
+msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
+msgstr "Ushbu sayt haqida Zinn®dan soʻrang: u nima uchun sekin ishlayotgani yoki ishlamayotgani, xatolik, DNS yoki SSL, yoxud biror narsani qanday qilish haqida. U ushbu saytni va bizning yordam maqolalarimizni oʻqiy oladi hamda siz uchun WordPress ichida oʻzgartirish tayyorlashi mumkin. Qoʻllash tugmasini bosmaguningizcha hech narsa oʻzgarmaydi."
+
+#: includes/class-zinn-connector-assistant.php:325
+msgid "Connect this site on the Connection tab first."
+msgstr "Avval bu saytni Connection ilovasida ulang."
+
+#: includes/class-zinn-connector-assistant.php:330
+msgid "You asked"
+msgstr "Siz soʻradingiz"
+
+#: includes/class-zinn-connector-assistant.php:339
+msgid "Your question"
+msgstr "Savolingiz"
+
+#: includes/class-zinn-connector-assistant.php:343
+msgid "Start a new conversation"
+msgstr "Yangi suhbat boshlang"
+
+#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-settings.php:90
+msgid "Ask Zinn®"
+msgstr "Zinn®dan so‘rang"
+
+#: includes/class-zinn-connector-assistant.php:347
+msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
+msgstr "Savolingizga javob berish uchun savolingiz, ushbu sayt manzili va uning WordPress maʼlumotlari (WordPress va PHP versiyalari, mavzu, faol plaginlar) Zinn Digital®ga yuboriladi."
+
+#: includes/class-zinn-connector-assistant.php:361
+msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
+msgstr "Bu sayt ulanmagan yoki uning ulanishi olib tashlangan. Uni Ulanish varagʻida qayta ulang."
+
+#: includes/class-zinn-connector-assistant.php:363
+msgid "Type a question first."
+msgstr "Avval savol kiriting."
+
+#: includes/class-zinn-connector-assistant.php:365
+msgid "Too many questions in a short time. Wait a minute and ask again."
+msgstr "Qisqa vaqt ichida juda koʻp savol berildi. Iltimos, bir daqiqa kuting va qayta soʻrang."
+
+#: includes/class-zinn-connector-assistant.php:369
+msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
+msgstr "Ask Zinn® hozircha javob bera olmadi. Bir ozdan soʻng qayta urinib koʻring yoki Zinn Digital® boshqaruv panelingizda qoʻllab-quvvatlash chiptasini oching."
+
+#: includes/class-zinn-connector-assistant.php:376
+msgid "Open a support ticket"
+msgstr "Qoʻllab-quvvatlash chiptasini ochish"
+
+#: includes/class-zinn-connector-assistant.php:395
+msgid "Prepared change: preview"
+msgstr "Tayyorlangan oʻzgarish: koʻrib chiqish"
+
+#: includes/class-zinn-connector-assistant.php:406
+msgid "Apply"
+msgstr "Qoʻllash"
+
+#: includes/class-zinn-connector-assistant.php:407
+msgid "Dismiss"
+msgstr "Bekor qilish"
+
+#: includes/class-zinn-connector-assistant.php:411
+msgid "Applied."
+msgstr "Qoʻllanildi."
+
+#: includes/class-zinn-connector-assistant.php:413
+msgid "Dismissed. Nothing was changed."
+msgstr "Rad etildi. Hech narsa oʻzgartirilmadi."
+
+#: includes/class-zinn-connector-assistant.php:415
+msgid "Not applied: your account cannot make this change here, or it was already made."
+msgstr "Qoʻllanilmadi: hisobingiz bu yerda ushbu oʻzgartirishni bajara olmaydi yoki u allaqachon bajarilgan."
+
 #. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
 #: includes/class-zinn-connector-backup.php:223
 #, php-format
@@ -522,7 +610,7 @@ msgid "Publishing"
 msgstr "Chop etilmoqda"
 
 #: includes/class-zinn-connector-settings.php:69
-#: includes/class-zinn-connector-settings.php:200
+#: includes/class-zinn-connector-settings.php:205
 msgid "Backups"
 msgstr "Zaxira nusxalari"
 
@@ -530,189 +618,189 @@ msgstr "Zaxira nusxalari"
 msgid "Advanced"
 msgstr "Kengaytirilgan"
 
-#: includes/class-zinn-connector-settings.php:93
+#: includes/class-zinn-connector-settings.php:98
 msgid "Check the connection now"
 msgstr "Ulanishni hozir tekshiring"
 
-#: includes/class-zinn-connector-settings.php:98
+#: includes/class-zinn-connector-settings.php:103
 msgid "Disconnect this site"
 msgstr "Ushbu saytni uzish"
 
-#: includes/class-zinn-connector-settings.php:100
+#: includes/class-zinn-connector-settings.php:105
 msgid "This revokes the credential Zinn Digital® uses, so we can no longer publish to this site. Anything already published stays. Continue?"
 msgstr "Bu Zinn Digital® foydalanadigan hisob ma’lumotlarini bekor qiladi, shuning uchun biz endi ushbu saytda nashr qila olmaymiz. Allaqachon nashr qilingan barcha narsa saqlanib qoladi. Davom etishni xohlaysizmi?"
 
-#: includes/class-zinn-connector-settings.php:127
+#: includes/class-zinn-connector-settings.php:132
 msgid "What we may do on this site"
 msgstr "Ushbu saytda nimalar qilishimiz mumkin"
 
-#: includes/class-zinn-connector-settings.php:128
+#: includes/class-zinn-connector-settings.php:133
 msgid "The credential we hold is an ordinary WordPress application password, so WordPress itself decides what is possible. These narrow it further, on your side."
 msgstr "Bizdagi hisob maʼlumotlari oddiy WordPress ilova parolidir, shuning uchun nima mumkinligini WordPress-ning oʻzi hal qiladi. Bular sizning tomoningizda uni yanada cheklaydi."
 
-#: includes/class-zinn-connector-settings.php:133
+#: includes/class-zinn-connector-settings.php:138
 msgid "Publish articles as"
 msgstr "Maqolalarni shunday chop etish"
 
-#: includes/class-zinn-connector-settings.php:134
+#: includes/class-zinn-connector-settings.php:139
 msgid "Choose “a draft” if you would rather read everything before it goes live."
 msgstr "Barchasi e'lon qilinishidan oldin o'qib chiqishni afzal ko'rsangiz, “qoralama”ni tanlang."
 
-#: includes/class-zinn-connector-settings.php:136
+#: includes/class-zinn-connector-settings.php:141
 msgid "Published straight away"
 msgstr "Darhol chop etildi"
 
-#: includes/class-zinn-connector-settings.php:137
+#: includes/class-zinn-connector-settings.php:142
 msgid "A draft, for me to review"
 msgstr "Koʻrib chiqishim uchun qoralama"
 
-#: includes/class-zinn-connector-settings.php:138
+#: includes/class-zinn-connector-settings.php:143
 msgid "Pending review"
 msgstr "Ko‘rib chiqilishi kutilmoqda"
 
-#: includes/class-zinn-connector-settings.php:139
+#: includes/class-zinn-connector-settings.php:144
 msgid "Scheduled, using the date we send"
 msgstr "Biz yuboradigan sanadan foydalangan holda rejalashtirilgan"
 
-#: includes/class-zinn-connector-settings.php:146
+#: includes/class-zinn-connector-settings.php:151
 msgid "Show the author as"
 msgstr "Muallifni shunday koʻrsatish"
 
-#: includes/class-zinn-connector-settings.php:147
+#: includes/class-zinn-connector-settings.php:152
 msgid "Which of your users appears as the author. This does not change who we sign in as."
 msgstr "Foydalanuvchilaringizdan qaysi biri muallif sifatida koʻrinishi. Bu biz qaysi hisob bilan tizimga kirishimizni oʻzgartirmaydi."
 
-#: includes/class-zinn-connector-settings.php:154
+#: includes/class-zinn-connector-settings.php:159
 msgid "Put articles in"
 msgstr "Maqolalarni joylashtiring"
 
-#: includes/class-zinn-connector-settings.php:161
+#: includes/class-zinn-connector-settings.php:166
 msgid "Allow images"
 msgstr "Rasmlarga ruxsat berish"
 
-#: includes/class-zinn-connector-settings.php:162
+#: includes/class-zinn-connector-settings.php:167
 msgid "Let Zinn Digital® upload images into this site’s media library"
 msgstr "Zinn Digital® ga ushbu saytning media kutubxonasiga rasmlar yuklashiga ruxsat bering"
 
-#: includes/class-zinn-connector-settings.php:163
+#: includes/class-zinn-connector-settings.php:168
 msgid "Turn this off and articles arrive without their images. Nothing already uploaded is removed."
 msgstr "Buni oʻchirib qoʻysangiz, maqolalar rasmlarisiz keladi. Allaqachon yuklangan hech narsa olib tashlanmaydi."
 
-#: includes/class-zinn-connector-settings.php:169
+#: includes/class-zinn-connector-settings.php:174
 msgid "Allow edits"
 msgstr "Tahrirlashga ruxsat berish"
 
-#: includes/class-zinn-connector-settings.php:170
+#: includes/class-zinn-connector-settings.php:175
 msgid "Let Zinn Digital® update an article it published before"
 msgstr "Zinn Digital®-ga oldin chop etilgan maqolani yangilashga ruxsat bering"
 
-#: includes/class-zinn-connector-settings.php:171
+#: includes/class-zinn-connector-settings.php:176
 msgid "Used for corrections and re-optimisation. It never touches anything you wrote yourself."
 msgstr "Tuzatishlar va qayta optimallashtirish uchun ishlatiladi. U siz oʻzingiz yozgan hech narsaga aslo tegmaydi."
 
-#: includes/class-zinn-connector-settings.php:177
+#: includes/class-zinn-connector-settings.php:182
 msgid "Tell me when something is published"
 msgstr "Biror narsa chop etilganda menga xabar bering"
 
-#: includes/class-zinn-connector-settings.php:178
+#: includes/class-zinn-connector-settings.php:183
 msgid "Leave blank for no email. One message per article, from your own site."
 msgstr "Xat olmaslik uchun boʻsh qoldiring. Har bir maqola uchun bitta xabar, oʻzingizning saytingizdan."
 
-#: includes/class-zinn-connector-settings.php:194
+#: includes/class-zinn-connector-settings.php:199
 msgid "Off-site backups"
 msgstr "Saytdan tashqari zaxira nusxalari"
 
-#: includes/class-zinn-connector-settings.php:195
+#: includes/class-zinn-connector-settings.php:200
 msgid "This site sends its own backup straight to Zinn® storage. Nothing passes through our servers on the way."
 msgstr "Ushbu sayt oʻz zaxira nusxasini toʻgʻridan-toʻgʻri Zinn® xotirasiga yuboradi. Yoʻlda hech narsa bizning serverlarimiz orqali oʻtmaydi."
 
-#: includes/class-zinn-connector-settings.php:201
+#: includes/class-zinn-connector-settings.php:206
 msgid "Back this site up to Zinn Digital®"
 msgstr "Ushbu saytning zaxira nusxasini Zinn Digital® xizmatiga oling"
 
-#: includes/class-zinn-connector-settings.php:208
+#: includes/class-zinn-connector-settings.php:213
 msgid "Backup token"
 msgstr "Zaxira tokeni"
 
-#: includes/class-zinn-connector-settings.php:209
+#: includes/class-zinn-connector-settings.php:214
 msgid "Paste the token shown on this site’s Backups tab in your Zinn Digital® dashboard when you chose the plugin connection. It is shown there only once; saving the connection again issues a new one."
 msgstr "Plagin ulanishini tanlaganingizda Zinn Digital® boshqaruv panelingizdagi ushbu saytning Zaxira nusxalari ilovasida ko‘rsatilgan tokenni joylashtiring. U u yerda faqat bir marta ko‘rsatiladi; ulanishni qayta saqlash yangisini beradi."
 
-#: includes/class-zinn-connector-settings.php:217
+#: includes/class-zinn-connector-settings.php:222
 msgid "Leave these out"
 msgstr "Bularni chiqarib tashlang"
 
-#: includes/class-zinn-connector-settings.php:218
+#: includes/class-zinn-connector-settings.php:223
 msgid "One path per line, relative to wp-content — for example <code>cache</code> or <code>uploads/backups</code>. Caches and other backup plugins’ folders are the usual candidates."
 msgstr "wp-content ga nisbatan har bir qatorda bitta yoʻl — masalan, <code>cache</code> yoki <code>uploads/backups</code>. Odatda keshlar va boshqa zaxira nusxa plaginlarining jildlari mos keladi."
 
-#: includes/class-zinn-connector-settings.php:226
+#: includes/class-zinn-connector-settings.php:231
 msgid "Stop if the archive would exceed"
 msgstr "Arxiv quyidagidan oshib ketsa, toʻxtatilsin"
 
-#: includes/class-zinn-connector-settings.php:227
+#: includes/class-zinn-connector-settings.php:232
 msgid "Megabytes. A shared host will usually kill a very large archive part-way; a bound turns that into a message instead of a silent failure."
 msgstr "Megabayt. Umumiy xosting (shared host) odatda juda katta arxivni jarayon davomida to‘xtatib qo‘yadi; chegara esa bu holatni jimgina xatolikka uchrash o‘rniga xabarga aylantiradi."
 
-#: includes/class-zinn-connector-settings.php:247
+#: includes/class-zinn-connector-settings.php:252
 msgid "Detailed logging"
 msgstr "Batafsil jurnallash"
 
-#: includes/class-zinn-connector-settings.php:248
+#: includes/class-zinn-connector-settings.php:253
 msgid "Record what this plugin does, for support"
 msgstr "Qoʻllab-quvvatlash xizmati uchun ushbu plagin nima qilishini yozib oling"
 
-#: includes/class-zinn-connector-settings.php:249
+#: includes/class-zinn-connector-settings.php:254
 msgid "Kept on this site, capped at the last 50 entries, and included in a diagnostics report. Turn it on before reproducing a problem."
 msgstr "Ushbu saytda saqlanadi, oxirgi 50 ta yozuv bilan cheklangan va diagnostika hisobotiga kiritilgan. Muammoni qayta takrorlashdan oldin uni yoqing."
 
-#: includes/class-zinn-connector-settings.php:255
+#: includes/class-zinn-connector-settings.php:260
 msgid "On uninstall"
 msgstr "Oʻchirilganda"
 
-#: includes/class-zinn-connector-settings.php:256
+#: includes/class-zinn-connector-settings.php:261
 msgid "Delete this plugin’s settings when it is uninstalled"
 msgstr "Ushbu plagin oʻchirib tashlanganda uning sozlamalarini oʻchirib tashlang"
 
-#: includes/class-zinn-connector-settings.php:257
+#: includes/class-zinn-connector-settings.php:262
 msgid "Uninstalling never revokes the application password — that is deliberate, so uninstalling to try something else does not break your publishing. Use Disconnect above if you want the credential gone."
 msgstr "Oʻchirib tashlash hech qachon ilova parolini bekor qilmaydi — bu ataylab qilingan, shuning uchun boshqa narsani sinab koʻrish uchun oʻchirish nashringizni toʻxtatib qoʻymaydi. Agar hisob maʼlumotlari oʻchirilishini istasangiz, yuqoridagi Uzish tugmasidan foydalaning."
 
-#: includes/class-zinn-connector-settings.php:273
+#: includes/class-zinn-connector-settings.php:278
 msgid "The user we sign in as"
 msgstr "Biz sifatida tizimga kiradigan foydalanuvchi"
 
-#: includes/class-zinn-connector-settings.php:294
+#: includes/class-zinn-connector-settings.php:299
 msgid "The site’s default category"
 msgstr "Saytning standart toifasi"
 
-#: includes/class-zinn-connector-settings.php:343
+#: includes/class-zinn-connector-settings.php:348
 #: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "Ushbu saytni qayta ulang"
 
-#: includes/class-zinn-connector-settings.php:343
-#: includes/class-zinn-connector-settings.php:377
+#: includes/class-zinn-connector-settings.php:348
+#: includes/class-zinn-connector-settings.php:382
 msgid "Connect this site"
 msgstr "Ushbu saytni ulang"
 
-#: includes/class-zinn-connector-settings.php:345
+#: includes/class-zinn-connector-settings.php:350
 msgid "Open your Zinn Digital® dashboard, go to Content → Other sites, and press “Get a pairing code”. Paste it below."
 msgstr "Zinn Digital® boshqaruv panelingizni oching, Tarkib → Boshqa saytlar boʻlimiga oʻting va “Ulashing kodini olish” tugmasini bosing. Uni quyiga joylashtiring."
 
-#: includes/class-zinn-connector-settings.php:349
+#: includes/class-zinn-connector-settings.php:354
 msgid "Connecting again creates a fresh credential and leaves the old one in place — use Disconnect first if you want the old one gone."
 msgstr "Qayta ulanish yangi hisob maʼlumotlarini yaratadi va eskisini oʻz oʻrnida qoldiradi — agar eskisining oʻchirilishini istasangiz, avval Uzish bandidan foydalaning."
 
-#: includes/class-zinn-connector-settings.php:359
+#: includes/class-zinn-connector-settings.php:364
 msgid "Pairing code"
 msgstr "Ulanish kodi"
 
-#: includes/class-zinn-connector-settings.php:372
+#: includes/class-zinn-connector-settings.php:377
 msgid "It expires thirty minutes after you generate it, and can only be used once."
 msgstr "Siz uni yaratganingizdan oʻttiz daqiqa oʻtgach muddati tugaydi va undan faqat bir marta foydalanish mumkin."
 
-#: includes/class-zinn-connector-settings.php:392
+#: includes/class-zinn-connector-settings.php:397
 msgid "You are not allowed to connect this site."
 msgstr "Ushbu saytni ulashga ruxsatingiz yoʻq."
 

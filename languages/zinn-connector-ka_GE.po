@@ -183,6 +183,94 @@ msgid_plural "%d settings imported. Passwords and API keys are never in an expor
 msgstr[0] "იმპორტირებულია %d პარამეტრი. პაროლები და API გასაღებები ექსპორტში არასდროს შედის, ამიტომ შეიყვანეთ ისინი თავიდან."
 msgstr[1] "იმპორტირებულია %d პარამეტრი. პაროლები და API გასაღებები ექსპორტში არასდროს შედის, ამიტომ შეიყვანეთ ისინი ხელახლა."
 
+#. translators: %s: plugin name.
+#: includes/class-zinn-connector-assistant.php:161
+#, php-format
+msgid "Deactivate the plugin \"%s\". Its settings and data stay; you can activate it again on the Plugins screen at any time."
+msgstr "გათიშეთ ფლაგინი \"%s\". მისი პარამეტრები და მონაცემები შენარჩუნდება; თქვენ შეგიძლიათ ხელახლა გაააქტიუროთ იგი პლაგინების ეკრანზე ნებისმიერ დროს."
+
+#: includes/class-zinn-connector-assistant.php:165
+msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
+msgstr "ხელახლა შეინახეთ თქვენი მუდმივი ბმულები (იგივეა, რაც პარამეტრები > მუდმივი ბმულები-ში შენახვა-ზე დაჭერა). სხვა არაფერი იცვლება."
+
+#: includes/class-zinn-connector-assistant.php:206
+#: includes/class-zinn-connector-assistant.php:290
+msgid "You do not have permission to do that."
+msgstr "თქვენ არ გაქვთ ამის გაკეთების ნებართვა."
+
+#: includes/class-zinn-connector-assistant.php:323
+msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
+msgstr "ჰკითხეთ Zinn®-ს ამ საიტის შესახებ: რატომ არის ის ნელი ან გათიშული, შეცდომის, DNS-ის ან SSL-ის შესახებ, ან როგორ გააკეთოთ რაიმე. მას შეუძლია წაიკითხოს ეს საიტი და ჩვენი დახმარების სტატიები, და შესაძლოა მოამზადოს ცვლილება WordPress-ის შიგნით თქვენთვის. არაფერი იცვლება მანამ, სანამ არ დააჭერთ გამოყენებას."
+
+#: includes/class-zinn-connector-assistant.php:325
+msgid "Connect this site on the Connection tab first."
+msgstr "ჯერ დააკავშირეთ ეს საიტი ჩანართზე Connection."
+
+#: includes/class-zinn-connector-assistant.php:330
+msgid "You asked"
+msgstr "თქვენ იკითხეთ"
+
+#: includes/class-zinn-connector-assistant.php:339
+msgid "Your question"
+msgstr "თქვენი კითხვა"
+
+#: includes/class-zinn-connector-assistant.php:343
+msgid "Start a new conversation"
+msgstr "ახალი საუბრის დაწყება"
+
+#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-settings.php:90
+msgid "Ask Zinn®"
+msgstr "ჰკითხეთ Zinn®-ს"
+
+#: includes/class-zinn-connector-assistant.php:347
+msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
+msgstr "თქვენი შეკითხვა, ამ საიტის მისამართი და მისი WordPress-ის მონაცემები (WordPress-ისა და PHP-ის ვერსიები, თემა, აქტიური პლაგინები) იგზავნება Zinn Digital®-ში მასზე პასუხის გასაცემად."
+
+#: includes/class-zinn-connector-assistant.php:361
+msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
+msgstr "ეს საიტი არ არის დაკავშირებული, ან მისი კავშირი წაიშალა. ხელახლა დააკავშირეთ ჩანართზე „კავშირი“."
+
+#: includes/class-zinn-connector-assistant.php:363
+msgid "Type a question first."
+msgstr "ჯერ ჩაწერეთ შეკითხვა."
+
+#: includes/class-zinn-connector-assistant.php:365
+msgid "Too many questions in a short time. Wait a minute and ask again."
+msgstr "მოკლე დროში ძალიან ბევრი შეკითხვაა. გთხოვთ, მოიცადოთ ერთი წუთი და ხელახლა იკითხოთ."
+
+#: includes/class-zinn-connector-assistant.php:369
+msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
+msgstr "Ask Zinn®-მა ახლა ვერ გიპასუხათ. სცადეთ ხელახლა ცოტა ხანში, ან გახსენით მხარდაჭერის ბილეთი თქვენს Zinn Digital® მართვის პანელში."
+
+#: includes/class-zinn-connector-assistant.php:376
+msgid "Open a support ticket"
+msgstr "მხარდაჭერის ბილეთის გახსნა"
+
+#: includes/class-zinn-connector-assistant.php:395
+msgid "Prepared change: preview"
+msgstr "მომზადებული ცვლილება: გადახედვა"
+
+#: includes/class-zinn-connector-assistant.php:406
+msgid "Apply"
+msgstr "გამოყენება"
+
+#: includes/class-zinn-connector-assistant.php:407
+msgid "Dismiss"
+msgstr "დახურვა"
+
+#: includes/class-zinn-connector-assistant.php:411
+msgid "Applied."
+msgstr "გამოყენებულია."
+
+#: includes/class-zinn-connector-assistant.php:413
+msgid "Dismissed. Nothing was changed."
+msgstr "უარყოფილია. არაფერი შეცვლილა."
+
+#: includes/class-zinn-connector-assistant.php:415
+msgid "Not applied: your account cannot make this change here, or it was already made."
+msgstr "არ არის გამოყენებული: თქვენს ანგარიშს არ შეუძლია ამ ცვლილების აქ განხორციელება, ან ის უკვე განხორციელდა."
+
 #. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
 #: includes/class-zinn-connector-backup.php:223
 #, php-format
@@ -522,7 +610,7 @@ msgid "Publishing"
 msgstr "ქვეყნდება"
 
 #: includes/class-zinn-connector-settings.php:69
-#: includes/class-zinn-connector-settings.php:200
+#: includes/class-zinn-connector-settings.php:205
 msgid "Backups"
 msgstr "სარეზერვო ასლები"
 
@@ -530,189 +618,189 @@ msgstr "სარეზერვო ასლები"
 msgid "Advanced"
 msgstr "დამატებითი"
 
-#: includes/class-zinn-connector-settings.php:93
+#: includes/class-zinn-connector-settings.php:98
 msgid "Check the connection now"
 msgstr "შეამოწმეთ კავშირი ახლავე"
 
-#: includes/class-zinn-connector-settings.php:98
+#: includes/class-zinn-connector-settings.php:103
 msgid "Disconnect this site"
 msgstr "ამ საიტის გათიშვა"
 
-#: includes/class-zinn-connector-settings.php:100
+#: includes/class-zinn-connector-settings.php:105
 msgid "This revokes the credential Zinn Digital® uses, so we can no longer publish to this site. Anything already published stays. Continue?"
 msgstr "ეს აუქმებს რწმუნებათა სიგელს, რომელსაც Zinn Digital® იყენებს, ამიტომ ჩვენ ვეღარ გამოვაქვეყნებთ ამ საიტზე. ყველაფერი, რაც უკვე გამოქვეყნებულია, დარჩება. გსურთ გაგრძელება?"
 
-#: includes/class-zinn-connector-settings.php:127
+#: includes/class-zinn-connector-settings.php:132
 msgid "What we may do on this site"
 msgstr "რისი გაკეთება შეგვიძლია ამ საიტზე"
 
-#: includes/class-zinn-connector-settings.php:128
+#: includes/class-zinn-connector-settings.php:133
 msgid "The credential we hold is an ordinary WordPress application password, so WordPress itself decides what is possible. These narrow it further, on your side."
 msgstr "ჩვენ მიერ შენახული მონაცემები წარმოადგენს WordPress-ის აპლიკაციის ჩვეულებრივ პაროლს, ამიტომ თავად WordPress განსაზღვრავს, რა არის შესაძლებელი. ესენი კიდევ უფრო ავიწროებენ მას თქვენი მხრიდან."
 
-#: includes/class-zinn-connector-settings.php:133
+#: includes/class-zinn-connector-settings.php:138
 msgid "Publish articles as"
 msgstr "სტატიების გამოქვეყნება როგორც"
 
-#: includes/class-zinn-connector-settings.php:134
+#: includes/class-zinn-connector-settings.php:139
 msgid "Choose “a draft” if you would rather read everything before it goes live."
 msgstr "აირჩიეთ „დრაფტი“, თუ გირჩევნიათ ყველაფერი წაიკითხოთ გამოქვეყნებამდე."
 
-#: includes/class-zinn-connector-settings.php:136
+#: includes/class-zinn-connector-settings.php:141
 msgid "Published straight away"
 msgstr "დაუყოვნებლივ გამოქვეყნებული"
 
-#: includes/class-zinn-connector-settings.php:137
+#: includes/class-zinn-connector-settings.php:142
 msgid "A draft, for me to review"
 msgstr "ჩანახატი, ჩემ მიერ განსახილველად"
 
-#: includes/class-zinn-connector-settings.php:138
+#: includes/class-zinn-connector-settings.php:143
 msgid "Pending review"
 msgstr "განიხილება"
 
-#: includes/class-zinn-connector-settings.php:139
+#: includes/class-zinn-connector-settings.php:144
 msgid "Scheduled, using the date we send"
 msgstr "დაგეგმილია, გაგზავნის თარიღის გამოყენებით"
 
-#: includes/class-zinn-connector-settings.php:146
+#: includes/class-zinn-connector-settings.php:151
 msgid "Show the author as"
 msgstr "ავტორის ჩვენება როგორც"
 
-#: includes/class-zinn-connector-settings.php:147
+#: includes/class-zinn-connector-settings.php:152
 msgid "Which of your users appears as the author. This does not change who we sign in as."
 msgstr "თქვენი მომხმარებლებიდან რომელი გამოჩნდება ავტორად. ეს არ ცვლის იმას, თუ ვისი სახელით შევდივართ სისტემაში."
 
-#: includes/class-zinn-connector-settings.php:154
+#: includes/class-zinn-connector-settings.php:159
 msgid "Put articles in"
 msgstr "სტატიების მოთავსება აქ:"
 
-#: includes/class-zinn-connector-settings.php:161
+#: includes/class-zinn-connector-settings.php:166
 msgid "Allow images"
 msgstr "სურათების დაშვება"
 
-#: includes/class-zinn-connector-settings.php:162
+#: includes/class-zinn-connector-settings.php:167
 msgid "Let Zinn Digital® upload images into this site’s media library"
 msgstr "მიეცით Zinn Digital®-ს უფლება, ატვირთოს სურათები ამ საიტის მედიათეკაში"
 
-#: includes/class-zinn-connector-settings.php:163
+#: includes/class-zinn-connector-settings.php:168
 msgid "Turn this off and articles arrive without their images. Nothing already uploaded is removed."
 msgstr "გამორთეთ ეს და სტატიები მათი სურათების გარეშე შემოვა. უკვე ატვირთული არაფერი წაიშლება."
 
-#: includes/class-zinn-connector-settings.php:169
+#: includes/class-zinn-connector-settings.php:174
 msgid "Allow edits"
 msgstr "რედაქტირების დაშვება"
 
-#: includes/class-zinn-connector-settings.php:170
+#: includes/class-zinn-connector-settings.php:175
 msgid "Let Zinn Digital® update an article it published before"
 msgstr "მიეცით Zinn Digital®-ს უფლება განაახლოს მის მიერ ადრე გამოქვეყნებული სტატია"
 
-#: includes/class-zinn-connector-settings.php:171
+#: includes/class-zinn-connector-settings.php:176
 msgid "Used for corrections and re-optimisation. It never touches anything you wrote yourself."
 msgstr "გამოიყენება შესწორებებისა და ხელახალი ოპტიმიზაციისთვის. ის არასოდეს ეხება იმას, რაც თავად დაწერეთ."
 
-#: includes/class-zinn-connector-settings.php:177
+#: includes/class-zinn-connector-settings.php:182
 msgid "Tell me when something is published"
 msgstr "შემატყობინეთ, როდესაც რამე გამოქვეყნდება"
 
-#: includes/class-zinn-connector-settings.php:178
+#: includes/class-zinn-connector-settings.php:183
 msgid "Leave blank for no email. One message per article, from your own site."
 msgstr "დატოვეთ ცარიელი, თუ არ გსურთ ელფოსტის მიღება. თითო შეტყობინება თითო სტატიაზე, თქვენი საკუთარი საიტიდან."
 
-#: includes/class-zinn-connector-settings.php:194
+#: includes/class-zinn-connector-settings.php:199
 msgid "Off-site backups"
 msgstr "საიტის გარე სარეზერვო ასლები"
 
-#: includes/class-zinn-connector-settings.php:195
+#: includes/class-zinn-connector-settings.php:200
 msgid "This site sends its own backup straight to Zinn® storage. Nothing passes through our servers on the way."
 msgstr "ეს საიტი თავის სარეზერვო ასლს პირდაპირ Zinn®-ის საცავში აგზავნის. გზად ჩვენს სერვერებზე არაფერი გადის."
 
-#: includes/class-zinn-connector-settings.php:201
+#: includes/class-zinn-connector-settings.php:206
 msgid "Back this site up to Zinn Digital®"
 msgstr "ამ საიტის სარეზერვო ასლის შექმნა Zinn Digital®-ზე"
 
-#: includes/class-zinn-connector-settings.php:208
+#: includes/class-zinn-connector-settings.php:213
 msgid "Backup token"
 msgstr "სარეზერვო ტოკენი"
 
-#: includes/class-zinn-connector-settings.php:209
+#: includes/class-zinn-connector-settings.php:214
 msgid "Paste the token shown on this site’s Backups tab in your Zinn Digital® dashboard when you chose the plugin connection. It is shown there only once; saving the connection again issues a new one."
 msgstr "ჩასვით ტოკენი, რომელიც ნაჩვენებია ამ საიტის „სარეზერვო ასლების“ ჩანართზე თქვენს Zinn Digital® მართვის პანელში, როდესაც აირჩიეთ მოდულის კავშირი. ის იქ მხოლოდ ერთხელ ჩანს; კავშირის ხელახლა შენახვა გასცემს ახალს."
 
-#: includes/class-zinn-connector-settings.php:217
+#: includes/class-zinn-connector-settings.php:222
 msgid "Leave these out"
 msgstr "ამათი გამოტოვება"
 
-#: includes/class-zinn-connector-settings.php:218
+#: includes/class-zinn-connector-settings.php:223
 msgid "One path per line, relative to wp-content — for example <code>cache</code> or <code>uploads/backups</code>. Caches and other backup plugins’ folders are the usual candidates."
 msgstr "ერთი გზა თითო ხაზზე, wp-content-ის მიმართ ფარდობითი — მაგალითად <code>cache</code> ან <code>uploads/backups</code>. ქეშები და სარეზერვო ასლების სხვა მოდულების საქაღალდეები ჩვეულებრივი კანდიდატებია."
 
-#: includes/class-zinn-connector-settings.php:226
+#: includes/class-zinn-connector-settings.php:231
 msgid "Stop if the archive would exceed"
 msgstr "შეჩერება, თუ არქივი გადააჭარბებს"
 
-#: includes/class-zinn-connector-settings.php:227
+#: includes/class-zinn-connector-settings.php:232
 msgid "Megabytes. A shared host will usually kill a very large archive part-way; a bound turns that into a message instead of a silent failure."
 msgstr "მეგაბაიტი. გაზიარებული ჰოსტინგი ჩვეულებრივ წყვეტს ძალიან დიდი არქივის პროცესს შუა გზაზე; ლიმიტი კი ამას ჩუმი შეცდომის ნაცვლად შეტყობინებად აქცევს."
 
-#: includes/class-zinn-connector-settings.php:247
+#: includes/class-zinn-connector-settings.php:252
 msgid "Detailed logging"
 msgstr "დეტალური ჟურნალირება"
 
-#: includes/class-zinn-connector-settings.php:248
+#: includes/class-zinn-connector-settings.php:253
 msgid "Record what this plugin does, for support"
 msgstr "ჩაიწერეთ რას აკეთებს ეს მოდული, მხარდაჭერისთვის"
 
-#: includes/class-zinn-connector-settings.php:249
+#: includes/class-zinn-connector-settings.php:254
 msgid "Kept on this site, capped at the last 50 entries, and included in a diagnostics report. Turn it on before reproducing a problem."
 msgstr "ინახება ამ საიტზე, შეზღუდულია ბოლო 50 ჩანაწერით და შეტანილია დიაგნოსტიკურ ანგარიშში. ჩართეთ იგი პრობლემის გამეორებამდე."
 
-#: includes/class-zinn-connector-settings.php:255
+#: includes/class-zinn-connector-settings.php:260
 msgid "On uninstall"
 msgstr "დეინსტალაციისას"
 
-#: includes/class-zinn-connector-settings.php:256
+#: includes/class-zinn-connector-settings.php:261
 msgid "Delete this plugin’s settings when it is uninstalled"
 msgstr "ამ მოდულის პარამეტრების წაშლა მისი დეინსტალაციის დროს"
 
-#: includes/class-zinn-connector-settings.php:257
+#: includes/class-zinn-connector-settings.php:262
 msgid "Uninstalling never revokes the application password — that is deliberate, so uninstalling to try something else does not break your publishing. Use Disconnect above if you want the credential gone."
 msgstr "დეინსტალაცია არასდროს აუქმებს აპლიკაციის პაროლს — ეს განზრახ არის გაკეთებული, რათა სხვა რამის საცდელად დეინსტალაციამ ხელი არ შეუშალოს თქვენს გამოქვეყნებას. გამოიყენეთ „გათიშვა“ ზემოთ, თუ გსურთ მონაცემების წაშლა."
 
-#: includes/class-zinn-connector-settings.php:273
+#: includes/class-zinn-connector-settings.php:278
 msgid "The user we sign in as"
 msgstr "მომხმარებელი, რომლის სახელითაც შევდივართ"
 
-#: includes/class-zinn-connector-settings.php:294
+#: includes/class-zinn-connector-settings.php:299
 msgid "The site’s default category"
 msgstr "საიტის ნაგულისხმევი კატეგორია"
 
-#: includes/class-zinn-connector-settings.php:343
+#: includes/class-zinn-connector-settings.php:348
 #: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "დააკავშირეთ ეს საიტი ხელახლა"
 
-#: includes/class-zinn-connector-settings.php:343
-#: includes/class-zinn-connector-settings.php:377
+#: includes/class-zinn-connector-settings.php:348
+#: includes/class-zinn-connector-settings.php:382
 msgid "Connect this site"
 msgstr "დააკავშირეთ ეს საიტი"
 
-#: includes/class-zinn-connector-settings.php:345
+#: includes/class-zinn-connector-settings.php:350
 msgid "Open your Zinn Digital® dashboard, go to Content → Other sites, and press “Get a pairing code”. Paste it below."
 msgstr "გახსენით თქვენი Zinn Digital® მართვის პანელი, გადადით განყოფილებაში შიგთავსი → სხვა საიტები და დააჭირეთ ღილაკს „დაწყვილების კოდის მიღება“. ჩასვით იგი ქვემოთ."
 
-#: includes/class-zinn-connector-settings.php:349
+#: includes/class-zinn-connector-settings.php:354
 msgid "Connecting again creates a fresh credential and leaves the old one in place — use Disconnect first if you want the old one gone."
 msgstr "ხელახალი დაკავშირება ქმნის ახალ მონაცემს და ძველს თავის ადგილზე ტოვებს — ჯერ გამოიყენეთ „გათიშვა“, თუ გსურთ ძველის წაშლა."
 
-#: includes/class-zinn-connector-settings.php:359
+#: includes/class-zinn-connector-settings.php:364
 msgid "Pairing code"
 msgstr "დაწყვილების კოდი"
 
-#: includes/class-zinn-connector-settings.php:372
+#: includes/class-zinn-connector-settings.php:377
 msgid "It expires thirty minutes after you generate it, and can only be used once."
 msgstr "ვადა ეწურება გენერირებიდან ოცდაათ წუთში და მისი გამოყენება მხოლოდ ერთხელ შეიძლება."
 
-#: includes/class-zinn-connector-settings.php:392
+#: includes/class-zinn-connector-settings.php:397
 msgid "You are not allowed to connect this site."
 msgstr "თქვენ არ გაქვთ ამ საიტის დაკავშირების უფლება."
 

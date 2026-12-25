@@ -182,6 +182,94 @@ msgid "%d setting imported. Passwords and API keys are never in an export, so en
 msgid_plural "%d settings imported. Passwords and API keys are never in an export, so enter those again."
 msgstr[0] "Àwọn ètò %d ti di wíwọlé. Àwọn ọ̀rọ̀-ìgbaniwọlé àti àwọn kọ́kọ́rọ́ API kì í sí nínú àkójọ ìjáde rárá, nítorí náà ẹ tún wọn tẹ̀ síbẹ̀."
 
+#. translators: %s: plugin name.
+#: includes/class-zinn-connector-assistant.php:161
+#, php-format
+msgid "Deactivate the plugin \"%s\". Its settings and data stay; you can activate it again on the Plugins screen at any time."
+msgstr "Mú púlọ́ọ̀gì-inì \"%s\" kúrò ní ṣíṣe. Àwọn ètò àti dátà rẹ̀ yóò wà síbẹ̀; o lè tún un ṣe ní àkókòkíkò lórí ojú-ìbòjú Àwọn afikun."
+
+#: includes/class-zinn-connector-assistant.php:165
+msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
+msgstr "Tún àwọn permalink rẹ pamọ́ (bákan náà bíi títẹ Fipamọ́ lórí Àwọn Ètò > Àwọn Permalink). Kò sí ohun mìíràn tí yóò yípadà."
+
+#: includes/class-zinn-connector-assistant.php:206
+#: includes/class-zinn-connector-assistant.php:290
+msgid "You do not have permission to do that."
+msgstr "O kò ní ààyè láti ṣe bẹ́ẹ̀."
+
+#: includes/class-zinn-connector-assistant.php:323
+msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
+msgstr "Béèrè lọ́wọ́ Zinn® nípa ojú-òpó yìí: ìdí tí ó fi lọ́ra tàbí tí kò fi ṣiṣẹ́, àṣìṣe kan, DNS tàbí SSL, tàbí bí a ṣe lè ṣe nǹkan kan. Ó lè ka ojú-òpó yìí àti àwọn àpilẹ̀kọ ìrànwọ́ wa, ó sì lè pèsè àtúnṣe kan nínú WordPress fún yín. Kò sí ohun tí yóò yípadà títí tí ẹ ó fi tẹ Múlò."
+
+#: includes/class-zinn-connector-assistant.php:325
+msgid "Connect this site on the Connection tab first."
+msgstr "Kọ́kọ́ so ojú-òpó yìí pọ̀ lórí táàbù Connection náà."
+
+#: includes/class-zinn-connector-assistant.php:330
+msgid "You asked"
+msgstr "O beere"
+
+#: includes/class-zinn-connector-assistant.php:339
+msgid "Your question"
+msgstr "Ìbéèrè rẹ"
+
+#: includes/class-zinn-connector-assistant.php:343
+msgid "Start a new conversation"
+msgstr "Bẹ̀rẹ̀ ìfọ̀rọ̀wérọ̀ tuntun"
+
+#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-settings.php:90
+msgid "Ask Zinn®"
+msgstr "Béèrè lọ́wọ́ Zinn®"
+
+#: includes/class-zinn-connector-assistant.php:347
+msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
+msgstr "Ìbéèrè rẹ, àdírẹ́sì ojú-òpó yìí àti àwọn kókó WordPress rẹ̀ (àwọn àtẹ̀jáde WordPress àti PHP, àkòrí, àwọn afikun tí ó ń ṣiṣẹ́) ni a fi ránṣẹ́ sí Zinn Digital® láti dáhùn rẹ̀."
+
+#: includes/class-zinn-connector-assistant.php:361
+msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
+msgstr "Ojú-òpó yìí kò sopọ̀, tàbí a ti yọ ìsopọ̀ rẹ̀ kúrò. Tún un sopọ̀ lórí táàbù Ìsopọ̀."
+
+#: includes/class-zinn-connector-assistant.php:363
+msgid "Type a question first."
+msgstr "Kọ ibeere kan ni akọkọ."
+
+#: includes/class-zinn-connector-assistant.php:365
+msgid "Too many questions in a short time. Wait a minute and ask again."
+msgstr "Awọn ibeere pọju laarin akoko kukuru. Jọwọ duro fun iṣẹju kan ki o beere lẹẹkansi."
+
+#: includes/class-zinn-connector-assistant.php:369
+msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
+msgstr "Ask Zinn® kò le fèsì ní báyìí. Gbìyànjú lẹ́ẹ̀kan síi láìpẹ́, tàbí kí o ṣí tíkẹ́ẹ̀tì ìtìlẹ́yìn kan nínú pẹpẹ iṣakoso Zinn Digital® rẹ."
+
+#: includes/class-zinn-connector-assistant.php:376
+msgid "Open a support ticket"
+msgstr "Ṣí tíkẹ́ẹ̀tì ìtìlẹ́yìn"
+
+#: includes/class-zinn-connector-assistant.php:395
+msgid "Prepared change: preview"
+msgstr "Àyípadà tí a ti pèsè: àkọ́kọ́wò"
+
+#: includes/class-zinn-connector-assistant.php:406
+msgid "Apply"
+msgstr "Muuṣẹ"
+
+#: includes/class-zinn-connector-assistant.php:407
+msgid "Dismiss"
+msgstr "Foju fò ó"
+
+#: includes/class-zinn-connector-assistant.php:411
+msgid "Applied."
+msgstr "A ti lò ó."
+
+#: includes/class-zinn-connector-assistant.php:413
+msgid "Dismissed. Nothing was changed."
+msgstr "A ti fojufò dá a. Kò sí ohun tí a yípadà."
+
+#: includes/class-zinn-connector-assistant.php:415
+msgid "Not applied: your account cannot make this change here, or it was already made."
+msgstr "A ko lo o: àkánsílẹ̀ rẹ kò lè ṣe àyípadà yìí níbí, tàbí a ti ṣe é tẹ́lẹ̀."
+
 #. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
 #: includes/class-zinn-connector-backup.php:223
 #, php-format
@@ -521,7 +609,7 @@ msgid "Publishing"
 msgstr "Ń tẹ́njáde"
 
 #: includes/class-zinn-connector-settings.php:69
-#: includes/class-zinn-connector-settings.php:200
+#: includes/class-zinn-connector-settings.php:205
 msgid "Backups"
 msgstr "Àwọn ẹ̀dà afipamọ́"
 
@@ -529,189 +617,189 @@ msgstr "Àwọn ẹ̀dà afipamọ́"
 msgid "Advanced"
 msgstr "To ti ni ilosiwaju"
 
-#: includes/class-zinn-connector-settings.php:93
+#: includes/class-zinn-connector-settings.php:98
 msgid "Check the connection now"
 msgstr "Ṣayẹwo àsopọ̀ báyìí"
 
-#: includes/class-zinn-connector-settings.php:98
+#: includes/class-zinn-connector-settings.php:103
 msgid "Disconnect this site"
 msgstr "Ge àsopọ̀ aaye yii kúrò"
 
-#: includes/class-zinn-connector-settings.php:100
+#: includes/class-zinn-connector-settings.php:105
 msgid "This revokes the credential Zinn Digital® uses, so we can no longer publish to this site. Anything already published stays. Continue?"
 msgstr "Èyí yọ ẹ̀rí ìdánimọ̀ tí Zinn Digital® ń lò kúrò, nítorí náà a kò ní lè tẹ̀wé jáde sí orí ojúlé wẹ́ẹ̀bù yìí mọ́. Ohun gbogbo tí a ti tẹ̀ jáde tẹ́lẹ̀ yóò wà níbẹ̀. Ṣé kí a tẹ̀síwájú?"
 
-#: includes/class-zinn-connector-settings.php:127
+#: includes/class-zinn-connector-settings.php:132
 msgid "What we may do on this site"
 msgstr "Ohun ti a le ṣe lori aaye yii"
 
-#: includes/class-zinn-connector-settings.php:128
+#: includes/class-zinn-connector-settings.php:133
 msgid "The credential we hold is an ordinary WordPress application password, so WordPress itself decides what is possible. These narrow it further, on your side."
 msgstr "Ìwé-ẹ̀rí tí a ní jẹ́ ọ̀rọ̀-ìgbaniwọlé ohun-èlò WordPress lásán, nítorí náà WordPress fúnra rẹ̀ ló ń pinnu ohun tí ó ṣeé ṣe. Àwọn wọ̀nyí tún dín kù siwaju síi, ní ìhà tirẹ."
 
-#: includes/class-zinn-connector-settings.php:133
+#: includes/class-zinn-connector-settings.php:138
 msgid "Publish articles as"
 msgstr "Tẹ àwọn àkọsílẹ̀ jáde gẹ́gẹ́ bí"
 
-#: includes/class-zinn-connector-settings.php:134
+#: includes/class-zinn-connector-settings.php:139
 msgid "Choose “a draft” if you would rather read everything before it goes live."
 msgstr "Yan \"àkọsílẹ̀ àkọ́kọ́\" tí o bá fẹ́ ka gbogbo nǹkan kí ó tó jáde sita."
 
-#: includes/class-zinn-connector-settings.php:136
+#: includes/class-zinn-connector-settings.php:141
 msgid "Published straight away"
 msgstr "Ṣe atẹjade lẹsẹkẹsẹ"
 
-#: includes/class-zinn-connector-settings.php:137
+#: includes/class-zinn-connector-settings.php:142
 msgid "A draft, for me to review"
 msgstr "Àkọsílẹ̀ àkọ́kọ́ kan, fún mi láti yẹ̀wò"
 
-#: includes/class-zinn-connector-settings.php:138
+#: includes/class-zinn-connector-settings.php:143
 msgid "Pending review"
 msgstr "Nduro fun ayẹwo"
 
-#: includes/class-zinn-connector-settings.php:139
+#: includes/class-zinn-connector-settings.php:144
 msgid "Scheduled, using the date we send"
 msgstr "A ṣètò rẹ̀, nípa lílo ọjọ́ tí a fi ránṣẹ́"
 
-#: includes/class-zinn-connector-settings.php:146
+#: includes/class-zinn-connector-settings.php:151
 msgid "Show the author as"
 msgstr "Ṣe afihan onkọwe bi"
 
-#: includes/class-zinn-connector-settings.php:147
+#: includes/class-zinn-connector-settings.php:152
 msgid "Which of your users appears as the author. This does not change who we sign in as."
 msgstr "Èwo nínú àwọn olùlò rẹ ló ń hàn gẹ́gẹ́ bíi òǹkọ̀wé. Èyí kò ní yí ẹni tí a wọlé bíi rẹ̀ padà."
 
-#: includes/class-zinn-connector-settings.php:154
+#: includes/class-zinn-connector-settings.php:159
 msgid "Put articles in"
 msgstr "Fi àwọn àkọsílẹ̀ sí"
 
-#: includes/class-zinn-connector-settings.php:161
+#: includes/class-zinn-connector-settings.php:166
 msgid "Allow images"
 msgstr "Gba awọn aworan laaye"
 
-#: includes/class-zinn-connector-settings.php:162
+#: includes/class-zinn-connector-settings.php:167
 msgid "Let Zinn Digital® upload images into this site’s media library"
 msgstr "Gba Zinn Digital® láàyè láti gbe àwọn àwòrán síbùkú ìwé àkóónú ti ojúlé wẹ́ẹ̀bù yìí"
 
-#: includes/class-zinn-connector-settings.php:163
+#: includes/class-zinn-connector-settings.php:168
 msgid "Turn this off and articles arrive without their images. Nothing already uploaded is removed."
 msgstr "Pa èyí tí àwọn àpilẹ̀kọ yóò sì dé láìsí àwọn àwòrán wọn. Kò sí ohun tí a ti gbé sára ẹ̀rọ tẹ́lẹ̀ tí a ó yọ kúrò."
 
-#: includes/class-zinn-connector-settings.php:169
+#: includes/class-zinn-connector-settings.php:174
 msgid "Allow edits"
 msgstr "Gba àtúnṣe láàyè"
 
-#: includes/class-zinn-connector-settings.php:170
+#: includes/class-zinn-connector-settings.php:175
 msgid "Let Zinn Digital® update an article it published before"
 msgstr "Gba Zinn Digital® láàyè láti ṣe àfikún sí àkọsílẹ̀ tí ó tẹ̀jáde tẹ́lẹ̀"
 
-#: includes/class-zinn-connector-settings.php:171
+#: includes/class-zinn-connector-settings.php:176
 msgid "Used for corrections and re-optimisation. It never touches anything you wrote yourself."
 msgstr "A máa ń lò ó fún àtúnṣe àti àtúnṣe fún dídára síi. Kò kì í fọwọ́kan ohun tí ẹ kọ fúnra yín rárá."
 
-#: includes/class-zinn-connector-settings.php:177
+#: includes/class-zinn-connector-settings.php:182
 msgid "Tell me when something is published"
 msgstr "Sọ fún mi nígbà tí a bá tẹ nǹkan kan jáde"
 
-#: includes/class-zinn-connector-settings.php:178
+#: includes/class-zinn-connector-settings.php:183
 msgid "Leave blank for no email. One message per article, from your own site."
 msgstr "Fi sílẹ̀ ní òfo fún àìní imeeli. Ìfiránṣẹ́ kan fún àpilẹ̀kọ kọ̀ọ̀kan, láti orí ojú-òpó wẹ́ẹ̀bù tirẹ̀."
 
-#: includes/class-zinn-connector-settings.php:194
+#: includes/class-zinn-connector-settings.php:199
 msgid "Off-site backups"
 msgstr "Awọn afẹyinti ita aaye"
 
-#: includes/class-zinn-connector-settings.php:195
+#: includes/class-zinn-connector-settings.php:200
 msgid "This site sends its own backup straight to Zinn® storage. Nothing passes through our servers on the way."
 msgstr "Aaye yii n fi ẹda afẹyinti tirẹ ranṣẹ taara si ibi ipamọ Zinn®. Ko si ohun ti o kọja nipasẹ awọn olupin wa ni ọna."
 
-#: includes/class-zinn-connector-settings.php:201
+#: includes/class-zinn-connector-settings.php:206
 msgid "Back this site up to Zinn Digital®"
 msgstr "Ṣe afẹyinti aaye yii si Zinn Digital®"
 
-#: includes/class-zinn-connector-settings.php:208
+#: includes/class-zinn-connector-settings.php:213
 msgid "Backup token"
 msgstr "Ami ifipamọ"
 
-#: includes/class-zinn-connector-settings.php:209
+#: includes/class-zinn-connector-settings.php:214
 msgid "Paste the token shown on this site’s Backups tab in your Zinn Digital® dashboard when you chose the plugin connection. It is shown there only once; saving the connection again issues a new one."
 msgstr "Lẹ àmì-ìdánimọ̀ tí a fihàn lórí táàbù Àwọn àwòkọ ti ojúlé wẹ́ẹ̀bù yìí sínú pátákó ìdarí Zinn Digital® rẹ nígbà tí o yan ìsopọ̀ àfikún náà. Ẹ̀kan ṣoṣo ni a máa ń fi hàn níbẹ̀; títọ́jú ìsopọ̀ náà lẹ́ẹ̀kan síi yóò mú tuntun jáde."
 
-#: includes/class-zinn-connector-settings.php:217
+#: includes/class-zinn-connector-settings.php:222
 msgid "Leave these out"
 msgstr "Fi àwọn wọ̀nyí sílẹ̀"
 
-#: includes/class-zinn-connector-settings.php:218
+#: includes/class-zinn-connector-settings.php:223
 msgid "One path per line, relative to wp-content — for example <code>cache</code> or <code>uploads/backups</code>. Caches and other backup plugins’ folders are the usual candidates."
 msgstr "Opa-ọna kan fun ila kọọkan, ni ibatan si wp-content — fun apẹẹrẹ <code>cache</code> tabi <code>uploads/backups</code>. Awọn cache ati awọn folda awọn afikun afẹyinti miiran ni awọn oludije to wọpọ."
 
-#: includes/class-zinn-connector-settings.php:226
+#: includes/class-zinn-connector-settings.php:231
 msgid "Stop if the archive would exceed"
 msgstr "Duro ti ile-ipamọ ba kọja"
 
-#: includes/class-zinn-connector-settings.php:227
+#: includes/class-zinn-connector-settings.php:232
 msgid "Megabytes. A shared host will usually kill a very large archive part-way; a bound turns that into a message instead of a silent failure."
 msgstr "Megabytes. Ilé-iṣẹ́ agbàlejò pínpín máa ń dá àkójọpọ̀ tó tóbi gan-an dúró ní agbedeméjì; ààlà kan yóò sọ èyí di ìránṣẹ́ dípò kí ó kùnà láìsọ̀rọ̀."
 
-#: includes/class-zinn-connector-settings.php:247
+#: includes/class-zinn-connector-settings.php:252
 msgid "Detailed logging"
 msgstr "Gbigbasilẹ lẹkunrẹrẹ"
 
-#: includes/class-zinn-connector-settings.php:248
+#: includes/class-zinn-connector-settings.php:253
 msgid "Record what this plugin does, for support"
 msgstr "Ṣe àkọsílẹ̀ ohun tí àfikún yìí ń ṣe, fún ìrànlọ́wọ́"
 
-#: includes/class-zinn-connector-settings.php:249
+#: includes/class-zinn-connector-settings.php:254
 msgid "Kept on this site, capped at the last 50 entries, and included in a diagnostics report. Turn it on before reproducing a problem."
 msgstr "A tọ́jú rẹ̀ sí orí aaye yii, o ni opin si awọn akọsilẹ 50 to kẹhin, a si fi kun ijabọ iwadii aisan. Tan-an ṣaaju ki o to tun iṣoro kan ṣe."
 
-#: includes/class-zinn-connector-settings.php:255
+#: includes/class-zinn-connector-settings.php:260
 msgid "On uninstall"
 msgstr "Nígbà tí a bá yọ́ kúrò"
 
-#: includes/class-zinn-connector-settings.php:256
+#: includes/class-zinn-connector-settings.php:261
 msgid "Delete this plugin’s settings when it is uninstalled"
 msgstr "Pa àwọn ètò àfikún yìí rẹ́ nígbà tí a bá yọ ọ́ kúrò"
 
-#: includes/class-zinn-connector-settings.php:257
+#: includes/class-zinn-connector-settings.php:262
 msgid "Uninstalling never revokes the application password — that is deliberate, so uninstalling to try something else does not break your publishing. Use Disconnect above if you want the credential gone."
 msgstr "Yiyo kuro ko ni fagilee ọrọ igbaniwọle ohun elo naa lae — iyẹn jẹ mọọmọ, ki yiyọ kuro lati gbiyanju nkan miiran ma ba ba iṣẹ titẹjade rẹ jẹ. Lo Ge asopọ loke ti o ba fẹ ki eri idanimọ naa parẹ."
 
-#: includes/class-zinn-connector-settings.php:273
+#: includes/class-zinn-connector-settings.php:278
 msgid "The user we sign in as"
 msgstr "Olùlò tí a wọlé gẹ́gẹ́ bí"
 
-#: includes/class-zinn-connector-settings.php:294
+#: includes/class-zinn-connector-settings.php:299
 msgid "The site’s default category"
 msgstr "Ẹ̀ka àtìbẹ̀rẹ̀ ti ojú-òpó wẹ́ẹ̀bù"
 
-#: includes/class-zinn-connector-settings.php:343
+#: includes/class-zinn-connector-settings.php:348
 #: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "So ojúlé wẹ́ẹ̀bù yìí pọ̀ lẹ́ẹ̀kan síi"
 
-#: includes/class-zinn-connector-settings.php:343
-#: includes/class-zinn-connector-settings.php:377
+#: includes/class-zinn-connector-settings.php:348
+#: includes/class-zinn-connector-settings.php:382
 msgid "Connect this site"
 msgstr "So ojú-òpó wẹ́ẹ̀bù yìí pọ̀"
 
-#: includes/class-zinn-connector-settings.php:345
+#: includes/class-zinn-connector-settings.php:350
 msgid "Open your Zinn Digital® dashboard, go to Content → Other sites, and press “Get a pairing code”. Paste it below."
 msgstr "Ṣí pátákó ìṣàkóso Zinn Digital® rẹ, lọ sí Àkóónú → Àwọn ojúlé mìíràn, kí o sì tẹ “Gba kóòdù ìsopọ̀”. Lẹ mọ́ ìsàlẹ̀."
 
-#: includes/class-zinn-connector-settings.php:349
+#: includes/class-zinn-connector-settings.php:354
 msgid "Connecting again creates a fresh credential and leaves the old one in place — use Disconnect first if you want the old one gone."
 msgstr "Sísopọ̀ mọ́ ọn lẹ́ẹ̀kan sí i yóò ṣẹ̀dá ẹ̀rí ìdánimọ̀ tuntun kan tí yóò sì fi èyí àtijọ́ sílẹ̀ — kọ́kọ́ lo Yọ ìsopọ̀ kúrò tí o bá fẹ́ kí a mú èyí àtijọ́ kúrò."
 
-#: includes/class-zinn-connector-settings.php:359
+#: includes/class-zinn-connector-settings.php:364
 msgid "Pairing code"
 msgstr "Kóòdù ìsopọ̀"
 
-#: includes/class-zinn-connector-settings.php:372
+#: includes/class-zinn-connector-settings.php:377
 msgid "It expires thirty minutes after you generate it, and can only be used once."
 msgstr "Yoo parí lẹ́yìn ọgbọ̀n ìṣẹ́jú tí ẹ bá ti ṣẹ̀dá rẹ̀, ẹ̀ẹ̀kan pṣoṣo sì ni a lè lò ó."
 
-#: includes/class-zinn-connector-settings.php:392
+#: includes/class-zinn-connector-settings.php:397
 msgid "You are not allowed to connect this site."
 msgstr "A ko gba ọ laaye lati so aaye ayelujara yii pọ."
 

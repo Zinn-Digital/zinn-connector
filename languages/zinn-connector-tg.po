@@ -183,6 +183,94 @@ msgid_plural "%d settings imported. Passwords and API keys are never in an expor
 msgstr[0] "%d танзимот ворид шуд. Ниҳонвожаҳо ва калидҳои API ҳеҷ гоҳ дар содирот ҷойгир намешаванд, бинобар ин онҳоро дубора ворид кунед."
 msgstr[1] "%d танзимот ворид карда шуд. Ниҳонвожаҳо ва калидҳои API ҳеҷ гоҳ дар содирот ҷой намегиранд, бинобар ин онҳоро дубора ворид кунед."
 
+#. translators: %s: plugin name.
+#: includes/class-zinn-connector-assistant.php:161
+#, php-format
+msgid "Deactivate the plugin \"%s\". Its settings and data stay; you can activate it again on the Plugins screen at any time."
+msgstr "Плагини \"%s\"-ро ғайрифаъол кунед. Танзимот ва маълумоти он боқӣ мемонад; шумо метавонед онро дар экрани Плагинҳо дилхоҳ вақт дубора фаъол созед."
+
+#: includes/class-zinn-connector-assistant.php:165
+msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
+msgstr "Пайвандҳои доимии худро аз нав захира кунед (монанд ба пахш кардани Захира кардан дар Танзимот > Пайвандҳои доимӣ). Дигар чизе тағйир намеёбад."
+
+#: includes/class-zinn-connector-assistant.php:206
+#: includes/class-zinn-connector-assistant.php:290
+msgid "You do not have permission to do that."
+msgstr "Шумо барои ин амал иҷозат надоред."
+
+#: includes/class-zinn-connector-assistant.php:323
+msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
+msgstr "Дар бораи ин сомона аз Zinn® пурсед: чаро он оҳиста кор мекунад ё дастнорас аст, дар бораи хато, DNS ё SSL, ё ин ки чӣ тавр кореро иҷро кардан мумкин аст. Он метавонад ин сомона ва мақолаҳои роҳнамои моро хонад ва метавонад барои шумо тағйиротеро дар дохили WordPress омода кунад. То он даме, ки Шумо Татбиқ кардан-ро пахш накунед, чизе тағйир намеёбад."
+
+#: includes/class-zinn-connector-assistant.php:325
+msgid "Connect this site on the Connection tab first."
+msgstr "Аввал ин сомонаро дар варақаи Connection пайваст кунед."
+
+#: includes/class-zinn-connector-assistant.php:330
+msgid "You asked"
+msgstr "Шумо пурсидед"
+
+#: includes/class-zinn-connector-assistant.php:339
+msgid "Your question"
+msgstr "Саволи шумо"
+
+#: includes/class-zinn-connector-assistant.php:343
+msgid "Start a new conversation"
+msgstr "Оғози гуфтугӯи нав"
+
+#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-settings.php:90
+msgid "Ask Zinn®"
+msgstr "Аз Zinn® пурсед"
+
+#: includes/class-zinn-connector-assistant.php:347
+msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
+msgstr "Саволи шумо, нишонии ин сомона ва далелҳои WordPress-и он (нусхаҳои WordPress ва PHP, мавзӯъ, плагинҳои фаъол) барои ҷавоб додан ба Zinn Digital® фиристода мешаванд."
+
+#: includes/class-zinn-connector-assistant.php:361
+msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
+msgstr "Ин сомона пайваст нест ё пайвасти он нест карда шудааст. Онро дар ҷадвали Пайвастшавӣ дубора пайваст кунед."
+
+#: includes/class-zinn-connector-assistant.php:363
+msgid "Type a question first."
+msgstr "Аввал савол нависед."
+
+#: includes/class-zinn-connector-assistant.php:365
+msgid "Too many questions in a short time. Wait a minute and ask again."
+msgstr "Дар муддати кӯтоҳ саволҳои аз ҳад зиёд дода шуданд. Лутфан як дақиқа интизор шавед ва боз пурсед."
+
+#: includes/class-zinn-connector-assistant.php:369
+msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
+msgstr "Ask Zinn® ҳозир ҷавоб дода натавонист. Баъд аз як лаҳза бори дигар кӯшиш кунед ё дар лавҳаи идоракунии Zinn Digital®-и худ дархости дастгирӣ кушоед."
+
+#: includes/class-zinn-connector-assistant.php:376
+msgid "Open a support ticket"
+msgstr "Кушодани дархости дастгирӣ"
+
+#: includes/class-zinn-connector-assistant.php:395
+msgid "Prepared change: preview"
+msgstr "Тағйироти омодашуда: пешнамоиш"
+
+#: includes/class-zinn-connector-assistant.php:406
+msgid "Apply"
+msgstr "Татбиқ кардан"
+
+#: includes/class-zinn-connector-assistant.php:407
+msgid "Dismiss"
+msgstr "Рад кардан"
+
+#: includes/class-zinn-connector-assistant.php:411
+msgid "Applied."
+msgstr "Татбиқ шуд."
+
+#: includes/class-zinn-connector-assistant.php:413
+msgid "Dismissed. Nothing was changed."
+msgstr "Рад карда шуд. Ҳеҷ чиз тағйир наёфт."
+
+#: includes/class-zinn-connector-assistant.php:415
+msgid "Not applied: your account cannot make this change here, or it was already made."
+msgstr "Татбиқ нашуд: ҳисоби шумо ин тағйиротро дар ин ҷо ворид карда наметавонад, ё ин ки он аллакай ворид карда шудааст."
+
 #. translators: 1: the archive size in megabytes, 2: the configured limit in megabytes.
 #: includes/class-zinn-connector-backup.php:223
 #, php-format
@@ -522,7 +610,7 @@ msgid "Publishing"
 msgstr "Интишор шуда истодааст"
 
 #: includes/class-zinn-connector-settings.php:69
-#: includes/class-zinn-connector-settings.php:200
+#: includes/class-zinn-connector-settings.php:205
 msgid "Backups"
 msgstr "Нусхаҳои эҳтиётӣ"
 
@@ -530,189 +618,189 @@ msgstr "Нусхаҳои эҳтиётӣ"
 msgid "Advanced"
 msgstr "Иловагӣ"
 
-#: includes/class-zinn-connector-settings.php:93
+#: includes/class-zinn-connector-settings.php:98
 msgid "Check the connection now"
 msgstr "Пайвастшавиро ҳозир санҷед"
 
-#: includes/class-zinn-connector-settings.php:98
+#: includes/class-zinn-connector-settings.php:103
 msgid "Disconnect this site"
 msgstr "Ин сомонаро ҷудо кунед"
 
-#: includes/class-zinn-connector-settings.php:100
+#: includes/class-zinn-connector-settings.php:105
 msgid "This revokes the credential Zinn Digital® uses, so we can no longer publish to this site. Anything already published stays. Continue?"
 msgstr "Ин эътиборномаеро, ки Zinn Digital® истифода мебарад, ботил мекунад, бинобар ин мо дигар наметавонем дар ин сомона нашр кунем. Ҳама чизе, ки аллакай нашр шудааст, боқӣ мемонад. Мехоҳед идома диҳед?"
 
-#: includes/class-zinn-connector-settings.php:127
+#: includes/class-zinn-connector-settings.php:132
 msgid "What we may do on this site"
 msgstr "Он чи мо метавонем дар ин сомона анҷом диҳем"
 
-#: includes/class-zinn-connector-settings.php:128
+#: includes/class-zinn-connector-settings.php:133
 msgid "The credential we hold is an ordinary WordPress application password, so WordPress itself decides what is possible. These narrow it further, on your side."
 msgstr "Маълумоти эътимодномае, ки мо нигоҳ медорем, як пароли оддии барномаи WordPress мебошад, бинобар ин худи WordPress муайян мекунад, ки чӣ имконпазир аст. Инҳо онро аз ҷониби Шумо боз ҳам маҳдудтар мекунанд."
 
-#: includes/class-zinn-connector-settings.php:133
+#: includes/class-zinn-connector-settings.php:138
 msgid "Publish articles as"
 msgstr "Интишори мақолаҳо ҳамчун"
 
-#: includes/class-zinn-connector-settings.php:134
+#: includes/class-zinn-connector-settings.php:139
 msgid "Choose “a draft” if you would rather read everything before it goes live."
 msgstr "Агар хоҳед, ки пеш аз интишор ҳама чизро хонед, «сиёҳнавис»-ро интихоб кунед."
 
-#: includes/class-zinn-connector-settings.php:136
+#: includes/class-zinn-connector-settings.php:141
 msgid "Published straight away"
 msgstr "Дарҳол нашр шуд"
 
-#: includes/class-zinn-connector-settings.php:137
+#: includes/class-zinn-connector-settings.php:142
 msgid "A draft, for me to review"
 msgstr "Сиёҳнавис барои баррасии ман"
 
-#: includes/class-zinn-connector-settings.php:138
+#: includes/class-zinn-connector-settings.php:143
 msgid "Pending review"
 msgstr "Интизори баррасӣ"
 
-#: includes/class-zinn-connector-settings.php:139
+#: includes/class-zinn-connector-settings.php:144
 msgid "Scheduled, using the date we send"
 msgstr "Ба нақша гирифта шудааст, бо истифода аз санаи фиристодани мо"
 
-#: includes/class-zinn-connector-settings.php:146
+#: includes/class-zinn-connector-settings.php:151
 msgid "Show the author as"
 msgstr "Муаллифро чунин нишон диҳед"
 
-#: includes/class-zinn-connector-settings.php:147
+#: includes/class-zinn-connector-settings.php:152
 msgid "Which of your users appears as the author. This does not change who we sign in as."
 msgstr "Кадоме аз корбарони шумо ҳамчун муаллиф зоҳир мешавад. Ин корбареро, ки мо бо он ворид мешавем, иваз намекунад."
 
-#: includes/class-zinn-connector-settings.php:154
+#: includes/class-zinn-connector-settings.php:159
 msgid "Put articles in"
 msgstr "Гузоштани мақолаҳо ба"
 
-#: includes/class-zinn-connector-settings.php:161
+#: includes/class-zinn-connector-settings.php:166
 msgid "Allow images"
 msgstr "Иҷозати тасвирҳо"
 
-#: includes/class-zinn-connector-settings.php:162
+#: includes/class-zinn-connector-settings.php:167
 msgid "Let Zinn Digital® upload images into this site’s media library"
 msgstr "Ба Zinn Digital® барои боргузории тасвирҳо ба китобхонаи расонаи ин сомона иҷозат диҳед"
 
-#: includes/class-zinn-connector-settings.php:163
+#: includes/class-zinn-connector-settings.php:168
 msgid "Turn this off and articles arrive without their images. Nothing already uploaded is removed."
 msgstr "Инро хомӯш кунед ва мақолаҳо бе аксҳои худ ворид мешаванд. Ҳеҷ чиз аз он чи ки қаблан боргузорӣ шудааст, нест карда намешавад."
 
-#: includes/class-zinn-connector-settings.php:169
+#: includes/class-zinn-connector-settings.php:174
 msgid "Allow edits"
 msgstr "Иҷозати таҳрирҳо"
 
-#: includes/class-zinn-connector-settings.php:170
+#: includes/class-zinn-connector-settings.php:175
 msgid "Let Zinn Digital® update an article it published before"
 msgstr "Ба Zinn Digital® иҷозат диҳед, ки мақолаи қаблан нашркардаашро навсозӣ кунад"
 
-#: includes/class-zinn-connector-settings.php:171
+#: includes/class-zinn-connector-settings.php:176
 msgid "Used for corrections and re-optimisation. It never touches anything you wrote yourself."
 msgstr "Барои ислоҳот ва оптимизатсияи такрорӣ истифода мешавад. Он ҳеҷ гоҳ ба он чизе, ки шумо худатон навиштаед, дахл намекунад."
 
-#: includes/class-zinn-connector-settings.php:177
+#: includes/class-zinn-connector-settings.php:182
 msgid "Tell me when something is published"
 msgstr "Вақте ки чизе нашр мешавад, ба ман хабар диҳед"
 
-#: includes/class-zinn-connector-settings.php:178
+#: includes/class-zinn-connector-settings.php:183
 msgid "Leave blank for no email. One message per article, from your own site."
 msgstr "Барои нагирифтани почтаи электронӣ холӣ гузоред. Як паём барои ҳар як мақола, аз сомонаи шахсии Шумо."
 
-#: includes/class-zinn-connector-settings.php:194
+#: includes/class-zinn-connector-settings.php:199
 msgid "Off-site backups"
 msgstr "Нусхаҳои эҳтиётии берун аз сомона"
 
-#: includes/class-zinn-connector-settings.php:195
+#: includes/class-zinn-connector-settings.php:200
 msgid "This site sends its own backup straight to Zinn® storage. Nothing passes through our servers on the way."
 msgstr "Ин сомона нусхаи эҳтиётии худро мустақиман ба анбори Zinn® мефиристад. Дар ин роҳ ҳеҷ чиз аз серверҳои мо намегузарад."
 
-#: includes/class-zinn-connector-settings.php:201
+#: includes/class-zinn-connector-settings.php:206
 msgid "Back this site up to Zinn Digital®"
 msgstr "Нусхаи эҳтиётии ин сойтро дар Zinn Digital® эҷод кунед"
 
-#: includes/class-zinn-connector-settings.php:208
+#: includes/class-zinn-connector-settings.php:213
 msgid "Backup token"
 msgstr "Токени эҳтиётӣ"
 
-#: includes/class-zinn-connector-settings.php:209
+#: includes/class-zinn-connector-settings.php:214
 msgid "Paste the token shown on this site’s Backups tab in your Zinn Digital® dashboard when you chose the plugin connection. It is shown there only once; saving the connection again issues a new one."
 msgstr "Нишонаеро (token), ки дар ҷадвали Нусхаҳои эҳтиётии ин сомона дар панели идораи Zinn Digital®-и шумо ҳангоми интихоби пайвасти васлкунак нишон дода шуда буд, гузоред. Он дар он ҷо танҳо як маротиба нишон дода мешавад; аз нав захира кардани пайваст навбатии онро медиҳад."
 
-#: includes/class-zinn-connector-settings.php:217
+#: includes/class-zinn-connector-settings.php:222
 msgid "Leave these out"
 msgstr "Инҳоро сарфи назар кунед"
 
-#: includes/class-zinn-connector-settings.php:218
+#: includes/class-zinn-connector-settings.php:223
 msgid "One path per line, relative to wp-content — for example <code>cache</code> or <code>uploads/backups</code>. Caches and other backup plugins’ folders are the usual candidates."
 msgstr "Як роҳ дар як сатр, нисбат ба wp-content — масалан <code>cache</code> ё <code>uploads/backups</code>. Одатан ҷузвдонҳои кэш ва дигар васлкунакҳои нусхабардорӣ интихоб карда мешаванд."
 
-#: includes/class-zinn-connector-settings.php:226
+#: includes/class-zinn-connector-settings.php:231
 msgid "Stop if the archive would exceed"
 msgstr "Боздоштан, агар бойгонӣ зиёд шавад аз"
 
-#: includes/class-zinn-connector-settings.php:227
+#: includes/class-zinn-connector-settings.php:232
 msgid "Megabytes. A shared host will usually kill a very large archive part-way; a bound turns that into a message instead of a silent failure."
 msgstr "Мегабайт. Хостинги муштарак маъмулан бойгонии хеле калонро дар нимаи роҳ қатъ мекунад; ҳудуди муайяншуда ин ҳолатро ба ҷои нокомии бесадо ба як паём табдил медиҳад."
 
-#: includes/class-zinn-connector-settings.php:247
+#: includes/class-zinn-connector-settings.php:252
 msgid "Detailed logging"
 msgstr "Сабти муфассали рӯйдодҳо"
 
-#: includes/class-zinn-connector-settings.php:248
+#: includes/class-zinn-connector-settings.php:253
 msgid "Record what this plugin does, for support"
 msgstr "Барои дастгирӣ чӣ кор кардани ин плагинро сабт намоед"
 
-#: includes/class-zinn-connector-settings.php:249
+#: includes/class-zinn-connector-settings.php:254
 msgid "Kept on this site, capped at the last 50 entries, and included in a diagnostics report. Turn it on before reproducing a problem."
 msgstr "Дар ин сомона нигоҳ дошта мешавад, бо 50 сабти охирин маҳдуд шуда, ба гузориши ташхисӣ дохил карда мешавад. Онро пеш аз такрор кардани мушкилот фаъол намоед."
 
-#: includes/class-zinn-connector-settings.php:255
+#: includes/class-zinn-connector-settings.php:260
 msgid "On uninstall"
 msgstr "Ҳангоми нобуд кардан"
 
-#: includes/class-zinn-connector-settings.php:256
+#: includes/class-zinn-connector-settings.php:261
 msgid "Delete this plugin’s settings when it is uninstalled"
 msgstr "Ҳангоми нест кардани ин плагин танзимоти онро нест кунед"
 
-#: includes/class-zinn-connector-settings.php:257
+#: includes/class-zinn-connector-settings.php:262
 msgid "Uninstalling never revokes the application password — that is deliberate, so uninstalling to try something else does not break your publishing. Use Disconnect above if you want the credential gone."
 msgstr "Нобудкунӣ ҳеҷ гоҳ пароли барномаро бекор намекунад — ин қасдан карда шудааст, то нобудкунӣ барои санҷидани чизи дигар нашри шуморо халалдор насозад. Агар шумо хоҳед, ки маълумоти эътимоднома пок шавад, аз тугмаи Қатъи пайваст дар боло истифода баред."
 
-#: includes/class-zinn-connector-settings.php:273
+#: includes/class-zinn-connector-settings.php:278
 msgid "The user we sign in as"
 msgstr "Корбаре, ки мо ҳамчун он ворид мешавем"
 
-#: includes/class-zinn-connector-settings.php:294
+#: includes/class-zinn-connector-settings.php:299
 msgid "The site’s default category"
 msgstr "Категорияи пешфарзи сомона"
 
-#: includes/class-zinn-connector-settings.php:343
+#: includes/class-zinn-connector-settings.php:348
 #: includes/class-zinn-connector-status.php:374
 msgid "Connect this site again"
 msgstr "Ин сомонаро аз нав пайваст кунед"
 
-#: includes/class-zinn-connector-settings.php:343
-#: includes/class-zinn-connector-settings.php:377
+#: includes/class-zinn-connector-settings.php:348
+#: includes/class-zinn-connector-settings.php:382
 msgid "Connect this site"
 msgstr "Ин сомонаро пайваст кунед"
 
-#: includes/class-zinn-connector-settings.php:345
+#: includes/class-zinn-connector-settings.php:350
 msgid "Open your Zinn Digital® dashboard, go to Content → Other sites, and press “Get a pairing code”. Paste it below."
 msgstr "Лавҳаи идораи Zinn Digital®-и худро кушоед, ба Мундариҷа → Сомонаҳои дигар гузаред ва «Гирифтани рамзи ҷуфтсозӣ»-ро пахш намоед. Онро дар зер гузоред."
 
-#: includes/class-zinn-connector-settings.php:349
+#: includes/class-zinn-connector-settings.php:354
 msgid "Connecting again creates a fresh credential and leaves the old one in place — use Disconnect first if you want the old one gone."
 msgstr "Пайвастшавии дубора эътимодномаи нав эҷод мекунад ва эътимодномаи кӯҳнаро дар ҷояш мегузорад — агар хоҳед, ки эътимодномаи кӯҳна нест карда шавад, аввал Қатъи пайваст-ро истифода баред."
 
-#: includes/class-zinn-connector-settings.php:359
+#: includes/class-zinn-connector-settings.php:364
 msgid "Pairing code"
 msgstr "Рамзи ҷуфтсозӣ"
 
-#: includes/class-zinn-connector-settings.php:372
+#: includes/class-zinn-connector-settings.php:377
 msgid "It expires thirty minutes after you generate it, and can only be used once."
 msgstr "Муҳлати он пас аз сӣ дақиқаи эҷод кардани шумо ба охир мерасад ва онро танҳо як маротиба истифода бурдан мумкин аст."
 
-#: includes/class-zinn-connector-settings.php:392
+#: includes/class-zinn-connector-settings.php:397
 msgid "You are not allowed to connect this site."
 msgstr "Ба шумо пайваст кардани ин сомона иҷозат дода нашудааст."
 
