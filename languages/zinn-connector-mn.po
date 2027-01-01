@@ -193,81 +193,81 @@ msgstr "\"%s\" залгаасыг идэвхгүй болгох. Түүний т
 msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
 msgstr "Байнгын холбоосоо дахин хадгална уу (Тохиргоо > Байнгын холбоос хэсэгт Хадгалах товчийг дарахтай адил). Өөр юу ч өөрчлөгдөхгүй."
 
-#: includes/class-zinn-connector-assistant.php:206
-#: includes/class-zinn-connector-assistant.php:290
+#: includes/class-zinn-connector-assistant.php:207
+#: includes/class-zinn-connector-assistant.php:291
 msgid "You do not have permission to do that."
 msgstr "Танд үүнийг хийх зөвшөөрөл байхгүй байна."
 
-#: includes/class-zinn-connector-assistant.php:323
+#: includes/class-zinn-connector-assistant.php:324
 msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
 msgstr "Энэ сайтын талаар Zinn®-ээс асууна уу: яагаад удаан байгаа эсвэл ажиллахгүй байгаа, алдаа гарсан, DNS эсвэл SSL, эсвэл аливаа зүйлийг хэрхэн хийх тухай. Энэ нь энэ сайтыг болон манай тусламжийн нийтлэлүүдийг уншиж чадах бөгөөд WordPress дотор танд зориулж өөрчлөлт бэлтгэж магадгүй юм. Хэрэгжүүлэх дээр дарах хүртэл юу ч өөрчлөгдөхгүй."
 
-#: includes/class-zinn-connector-assistant.php:325
+#: includes/class-zinn-connector-assistant.php:326
 msgid "Connect this site on the Connection tab first."
 msgstr "Эхлээд Connection таб дээр энэ сайтыг холбоно уу."
 
-#: includes/class-zinn-connector-assistant.php:330
+#: includes/class-zinn-connector-assistant.php:331
 msgid "You asked"
 msgstr "Та асуусан"
 
-#: includes/class-zinn-connector-assistant.php:339
+#: includes/class-zinn-connector-assistant.php:340
 msgid "Your question"
 msgstr "Таны асуулт"
 
-#: includes/class-zinn-connector-assistant.php:343
+#: includes/class-zinn-connector-assistant.php:344
 msgid "Start a new conversation"
 msgstr "Шинэ яриа эхлүүлэх"
 
-#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-assistant.php:346
 #: includes/class-zinn-connector-settings.php:90
 msgid "Ask Zinn®"
 msgstr "Zinn®-ээс асуух"
 
-#: includes/class-zinn-connector-assistant.php:347
+#: includes/class-zinn-connector-assistant.php:348
 msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
 msgstr "Таны асуулт, энэ сайтын хаяг болон түүний WordPress-ийн мэдээллүүд (WordPress болон PHP-ийн хувилбарууд, загвар, идэвхтэй залгаасууд) хариу өгөхийн тулд Zinn Digital® рүү илгээгдэнэ."
 
-#: includes/class-zinn-connector-assistant.php:361
+#: includes/class-zinn-connector-assistant.php:362
 msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
 msgstr "Энэ сайт холбогдоогүй байна, эсвэл холболтыг нь устгасан байна. Үүнийг Холболт таб дээр дахин холбоно уу."
 
-#: includes/class-zinn-connector-assistant.php:363
+#: includes/class-zinn-connector-assistant.php:364
 msgid "Type a question first."
 msgstr "Эхлээд асуулт бичнэ үү."
 
-#: includes/class-zinn-connector-assistant.php:365
+#: includes/class-zinn-connector-assistant.php:366
 msgid "Too many questions in a short time. Wait a minute and ask again."
 msgstr "Богино хугацаанд хэт олон асуулт ирлээ. Нэг минут хүлээгээд дахин асууна уу."
 
-#: includes/class-zinn-connector-assistant.php:369
+#: includes/class-zinn-connector-assistant.php:370
 msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
 msgstr "Ask Zinn® сая хариулж чадсангүй. Түр хүлээгээд дахин оролдоно уу, эсвэл Zinn Digital® хяналтын самбараасаа дэмжлэгийн тикет нээнэ үү."
 
-#: includes/class-zinn-connector-assistant.php:376
+#: includes/class-zinn-connector-assistant.php:377
 msgid "Open a support ticket"
 msgstr "Дэмжлэгийн тикет нээх"
 
-#: includes/class-zinn-connector-assistant.php:395
+#: includes/class-zinn-connector-assistant.php:396
 msgid "Prepared change: preview"
 msgstr "Бэлтгэсэн өөрчлөлт: урьдчилан харах"
 
-#: includes/class-zinn-connector-assistant.php:406
+#: includes/class-zinn-connector-assistant.php:407
 msgid "Apply"
 msgstr "Хэрэгжүүлэх"
 
-#: includes/class-zinn-connector-assistant.php:407
+#: includes/class-zinn-connector-assistant.php:408
 msgid "Dismiss"
 msgstr "Хаах"
 
-#: includes/class-zinn-connector-assistant.php:411
+#: includes/class-zinn-connector-assistant.php:412
 msgid "Applied."
 msgstr "Хэрэгжүүлсэн."
 
-#: includes/class-zinn-connector-assistant.php:413
+#: includes/class-zinn-connector-assistant.php:414
 msgid "Dismissed. Nothing was changed."
 msgstr "Хэрэгсэхгүй болгосон. Юу ч өөрчлөгдөөгүй."
 
-#: includes/class-zinn-connector-assistant.php:415
+#: includes/class-zinn-connector-assistant.php:416
 msgid "Not applied: your account cannot make this change here, or it was already made."
 msgstr "Хэрэгжүүлээгүй: таны бүртгэл энд энэ өөрчлөлтийг хийх боломжгүй, эсвэл аль хэдийн хийгдсэн байна."
 
@@ -569,8 +569,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-connector-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Үнэгүй апп хостинг: өөрийн домэйн ашиглан Git репозитор эсвэл контейнерийг шууд HTTPS хаяг руу байрлуулна уу."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "Апп хостинг: Git репозитор эсвэл контейнерийг ажиллаж буй HTTPS хаяг дээр онлайнаар байршуулна уу. Таны эхний апп үнэгүй."
 
 #: includes/class-zinn-connector-promo.php:680
 msgid "Zinn® cloud servers"

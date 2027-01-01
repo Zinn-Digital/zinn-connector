@@ -194,81 +194,81 @@ msgstr "Deaktivirajte priključak „%s”. Njegove postavke i podaci ostaju; mo
 msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
 msgstr "Ponovno spremite svoje trajne veze (isto kao da pritisnete Spremi u Postavke > Trajne veze). Ništa se drugo ne mijenja."
 
-#: includes/class-zinn-connector-assistant.php:206
-#: includes/class-zinn-connector-assistant.php:290
+#: includes/class-zinn-connector-assistant.php:207
+#: includes/class-zinn-connector-assistant.php:291
 msgid "You do not have permission to do that."
 msgstr "Nemate dopuštenje za to."
 
-#: includes/class-zinn-connector-assistant.php:323
+#: includes/class-zinn-connector-assistant.php:324
 msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
 msgstr "Pitajte Zinn® o ovom web-mjestu: zašto je sporo ili nedostupno, o pogrešci, DNS-u ili SSL-u, ili kako nešto učiniti. Može čitati ovo web-mjesto i naše članke pomoći, te može pripremiti promjenu unutar WordPressa za vas. Ništa se ne mijenja dok ne pritisnete Primijeni."
 
-#: includes/class-zinn-connector-assistant.php:325
+#: includes/class-zinn-connector-assistant.php:326
 msgid "Connect this site on the Connection tab first."
 msgstr "Prvo povežite ovo web-mjesto na kartici Connection."
 
-#: includes/class-zinn-connector-assistant.php:330
+#: includes/class-zinn-connector-assistant.php:331
 msgid "You asked"
 msgstr "Pitali ste"
 
-#: includes/class-zinn-connector-assistant.php:339
+#: includes/class-zinn-connector-assistant.php:340
 msgid "Your question"
 msgstr "Vaše pitanje"
 
-#: includes/class-zinn-connector-assistant.php:343
+#: includes/class-zinn-connector-assistant.php:344
 msgid "Start a new conversation"
 msgstr "Započnite novi razgovor"
 
-#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-assistant.php:346
 #: includes/class-zinn-connector-settings.php:90
 msgid "Ask Zinn®"
 msgstr "Pitajte Zinn®"
 
-#: includes/class-zinn-connector-assistant.php:347
+#: includes/class-zinn-connector-assistant.php:348
 msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
 msgstr "Vaše pitanje, adresa ovog web-mjesta i podaci o njegovom WordPressu (inačice WordPressa i PHP-a, tema, aktivni priključci) šalju se u Zinn Digital® kako bi se na njega odgovorilo."
 
-#: includes/class-zinn-connector-assistant.php:361
+#: includes/class-zinn-connector-assistant.php:362
 msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
 msgstr "Ovo web-mjesto nije povezano ili je njegova veza uklonjena. Ponovno ga povežite na kartici Veza."
 
-#: includes/class-zinn-connector-assistant.php:363
+#: includes/class-zinn-connector-assistant.php:364
 msgid "Type a question first."
 msgstr "Prvo upišite pitanje."
 
-#: includes/class-zinn-connector-assistant.php:365
+#: includes/class-zinn-connector-assistant.php:366
 msgid "Too many questions in a short time. Wait a minute and ask again."
 msgstr "Previše pitanja u kratkom vremenu. Pričekajte minutu i pitajte ponovno."
 
-#: includes/class-zinn-connector-assistant.php:369
+#: includes/class-zinn-connector-assistant.php:370
 msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
 msgstr "Ask Zinn® trenutačno nije mogao odgovoriti. Pokušajte ponovno za trenutak ili otvorite tiket podrške na svojoj Zinn Digital® nadzornoj ploči."
 
-#: includes/class-zinn-connector-assistant.php:376
+#: includes/class-zinn-connector-assistant.php:377
 msgid "Open a support ticket"
 msgstr "Otvorite tiket podrške"
 
-#: includes/class-zinn-connector-assistant.php:395
+#: includes/class-zinn-connector-assistant.php:396
 msgid "Prepared change: preview"
 msgstr "Pripremljena promjena: pretpregled"
 
-#: includes/class-zinn-connector-assistant.php:406
+#: includes/class-zinn-connector-assistant.php:407
 msgid "Apply"
 msgstr "Primijeni"
 
-#: includes/class-zinn-connector-assistant.php:407
+#: includes/class-zinn-connector-assistant.php:408
 msgid "Dismiss"
 msgstr "Odbaci"
 
-#: includes/class-zinn-connector-assistant.php:411
+#: includes/class-zinn-connector-assistant.php:412
 msgid "Applied."
 msgstr "Primijenjeno."
 
-#: includes/class-zinn-connector-assistant.php:413
+#: includes/class-zinn-connector-assistant.php:414
 msgid "Dismissed. Nothing was changed."
 msgstr "Odbijeno. Ništa nije promijenjeno."
 
-#: includes/class-zinn-connector-assistant.php:415
+#: includes/class-zinn-connector-assistant.php:416
 msgid "Not applied: your account cannot make this change here, or it was already made."
 msgstr "Nije primijenjeno: vaš račun ne može ovdje napraviti ovu promjenu ili je ona već napravljena."
 
@@ -570,8 +570,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-connector-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Besplatni hosting za aplikacije: postavite Git repozitorij ili spremnik na aktivnu HTTPS adresu s vlastitom domenom."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "Hosting za aplikacija: postavite Git repozitorij ili kontejner na mrežu na aktivnoj HTTPS adresi. Vaša prva aplikacija je besplatna."
 
 #: includes/class-zinn-connector-promo.php:680
 msgid "Zinn® cloud servers"

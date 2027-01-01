@@ -192,81 +192,81 @@ msgstr "ធ្វើឱ្យកម្មវិធីជំនួយ \"%s\" អ�
 msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
 msgstr "រក្សាទុកតំណអចិន្ត្រៃយ៍របស់អ្នកឡើងវិញ (ដូចគ្នានឹងការចុច រក្សាទុក នៅលើ ការកំណត់ > តំណអចិន្ត្រៃយ៍)។ គ្មានអ្វីផ្សេងទៀតផ្លាស់ប្តូរទេ។"
 
-#: includes/class-zinn-connector-assistant.php:206
-#: includes/class-zinn-connector-assistant.php:290
+#: includes/class-zinn-connector-assistant.php:207
+#: includes/class-zinn-connector-assistant.php:291
 msgid "You do not have permission to do that."
 msgstr "អ្នកមិនមានការអនុញ្ញាតដើម្បីធ្វើបែបនោះទេ។"
 
-#: includes/class-zinn-connector-assistant.php:323
+#: includes/class-zinn-connector-assistant.php:324
 msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
 msgstr "សួរ Zinn® អំពីគេហទំព័រនេះ៖ ហេតុអ្វីបានជាវាដើរយឺត ឬដួល កំហុសណាមួយ DNS ឬ SSL ឬរបៀបធ្វើអ្វីមួយ។ វាអាចអានគេហទំព័រនេះ និងអត្ថបទជំនួយរបស់យើង ហើយវាអាចរៀបចំការផ្លាស់ប្តូរនៅខាងក្នុង WordPress សម្រាប់អ្នក។ គ្មានអ្វីផ្លាស់ប្តូរទេរហូតទាល់តែអ្នកចុច អនុវត្ត។"
 
-#: includes/class-zinn-connector-assistant.php:325
+#: includes/class-zinn-connector-assistant.php:326
 msgid "Connect this site on the Connection tab first."
 msgstr "ដំបូងត្រូវភ្ជាប់គេហទំព័រនេះនៅលើផ្ទាំង Connection។"
 
-#: includes/class-zinn-connector-assistant.php:330
+#: includes/class-zinn-connector-assistant.php:331
 msgid "You asked"
 msgstr "អ្នកបានសួរ"
 
-#: includes/class-zinn-connector-assistant.php:339
+#: includes/class-zinn-connector-assistant.php:340
 msgid "Your question"
 msgstr "សំណួររបស់អ្នក"
 
-#: includes/class-zinn-connector-assistant.php:343
+#: includes/class-zinn-connector-assistant.php:344
 msgid "Start a new conversation"
 msgstr "ចាប់ផ្ដើមការសន្ទនាថ្មី"
 
-#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-assistant.php:346
 #: includes/class-zinn-connector-settings.php:90
 msgid "Ask Zinn®"
 msgstr "សួរ Zinn®"
 
-#: includes/class-zinn-connector-assistant.php:347
+#: includes/class-zinn-connector-assistant.php:348
 msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
 msgstr "សំណួររបស់អ្នក អាសយដ្ឋាននៃគេហទំព័រនេះ និងទិន្នន័យជាក់ស្តែងរបស់ WordPress (កំណែ WordPress និង PHP, ស្បែក, កម្មវិធីជំនួយសកម្ម) ត្រូវបានផ្ញើទៅកាន់ Zinn Digital® ដើម្បីឆ្លើយតប។"
 
-#: includes/class-zinn-connector-assistant.php:361
+#: includes/class-zinn-connector-assistant.php:362
 msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
 msgstr "គេហទំព័រនេះមិនត្រូវបានភ្ជាប់ទេ ឬការតភ្ជាប់របស់វាត្រូវបានលុបចេញ។ សូមភ្ជាប់វាឡើងវិញនៅលើផ្ទាំងការតភ្ជាប់។"
 
-#: includes/class-zinn-connector-assistant.php:363
+#: includes/class-zinn-connector-assistant.php:364
 msgid "Type a question first."
 msgstr "សូមវាយបញ្ចូលសំណួរជាមុនសិន។"
 
-#: includes/class-zinn-connector-assistant.php:365
+#: includes/class-zinn-connector-assistant.php:366
 msgid "Too many questions in a short time. Wait a minute and ask again."
 msgstr "សំណួរច្រើនពេកក្នុងរយៈពេលដ៏ខ្លី។ សូមរង់ចាំមួយនាទី ហើយសួរម្តងទៀត។"
 
-#: includes/class-zinn-connector-assistant.php:369
+#: includes/class-zinn-connector-assistant.php:370
 msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
 msgstr "Ask Zinn® មិនអាចឆ្លើយបានទេនៅពេលនេះ។ សូមព្យាយាមម្តងទៀតនៅបន្តិចក្រោយនេះ ឬបើកសំបុត្រជំនួយនៅក្នុងផ្ទាំងគ្រប់គ្រង Zinn Digital® របស់អ្នក។"
 
-#: includes/class-zinn-connector-assistant.php:376
+#: includes/class-zinn-connector-assistant.php:377
 msgid "Open a support ticket"
 msgstr "បើកសំបុត្រជំនួយ"
 
-#: includes/class-zinn-connector-assistant.php:395
+#: includes/class-zinn-connector-assistant.php:396
 msgid "Prepared change: preview"
 msgstr "ការផ្លាស់ប្តូរដែលបានរៀបចំ៖ ការមើលជាមុន"
 
-#: includes/class-zinn-connector-assistant.php:406
+#: includes/class-zinn-connector-assistant.php:407
 msgid "Apply"
 msgstr "អនុវត្ត"
 
-#: includes/class-zinn-connector-assistant.php:407
+#: includes/class-zinn-connector-assistant.php:408
 msgid "Dismiss"
 msgstr "ច្រានចោល"
 
-#: includes/class-zinn-connector-assistant.php:411
+#: includes/class-zinn-connector-assistant.php:412
 msgid "Applied."
 msgstr "បានអនុវត្ត។"
 
-#: includes/class-zinn-connector-assistant.php:413
+#: includes/class-zinn-connector-assistant.php:414
 msgid "Dismissed. Nothing was changed."
 msgstr "បានបដិសេធ។ គ្មានអ្វីត្រូវបានផ្លាស់ប្តូរទេ។"
 
-#: includes/class-zinn-connector-assistant.php:415
+#: includes/class-zinn-connector-assistant.php:416
 msgid "Not applied: your account cannot make this change here, or it was already made."
 msgstr "មិន​ត្រូវ​បាន​អនុវត្ត៖ គណនី​របស់​អ្នក​មិន​អាច​ធ្វើ​ការ​ផ្លាស់ប្ដូរ​នេះ​នៅទីនេះ​បាន​ទេ ឬ​វា​ត្រូវ​បាន​ធ្វើ​រួច​ហើយ។"
 
@@ -568,8 +568,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-connector-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "សេវាបង្ហោះ កម្មវិធីឥតគិតថ្លៃ៖ ដាក់ឱ្យដំណើរការឃ្លាំងផ្ទុក Git ឬកុងតឺន័រទៅកាន់អាសយដ្ឋាន HTTPS ផ្ទាល់ជាមួយ ដូម៉ែន ផ្ទាល់ខ្លួនរបស់អ្នក។"
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "សេវាបង្ហោះកម្មវិធី៖ ដាក់ឃ្លាំងផ្ទុក Git ឬកុងតឺន័រលើអ៊ីនធឺណិតនៅអាសយដ្ឋាន HTTPS ផ្ទាល់។ កម្មវិធីដំបូងរបស់អ្នកគឺឥតគិតថ្លៃ។"
 
 #: includes/class-zinn-connector-promo.php:680
 msgid "Zinn® cloud servers"

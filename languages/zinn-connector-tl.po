@@ -193,81 +193,81 @@ msgstr "I-deactivate ang plugin na \"%s\". Mananatili ang mga setting at data ni
 msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
 msgstr "I-save muli ang iyong mga permalink (katulad ng pagpindot sa I-save sa Mga Setting > Mga Permalink). Walang ibang magbabago."
 
-#: includes/class-zinn-connector-assistant.php:206
-#: includes/class-zinn-connector-assistant.php:290
+#: includes/class-zinn-connector-assistant.php:207
+#: includes/class-zinn-connector-assistant.php:291
 msgid "You do not have permission to do that."
 msgstr "Wala kang pahintulot na gawin iyan."
 
-#: includes/class-zinn-connector-assistant.php:323
+#: includes/class-zinn-connector-assistant.php:324
 msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
 msgstr "Magtanong sa Zinn® tungkol sa site na ito: kung bakit ito mabagal o hindi gumagana, isang error, DNS o SSL, o kung paano gawin ang isang bagay. Mababasa nito ang site na ito at ang aming mga artikulo sa tulong, at maaari itong maghanda ng pagbabago sa loob ng WordPress para sa iyo. Walang magbabago hanggang sa pindutin mo ang Ilapat."
 
-#: includes/class-zinn-connector-assistant.php:325
+#: includes/class-zinn-connector-assistant.php:326
 msgid "Connect this site on the Connection tab first."
 msgstr "Ikonekta muna ang site na ito sa tab na Connection."
 
-#: includes/class-zinn-connector-assistant.php:330
+#: includes/class-zinn-connector-assistant.php:331
 msgid "You asked"
 msgstr "Tinanong mo"
 
-#: includes/class-zinn-connector-assistant.php:339
+#: includes/class-zinn-connector-assistant.php:340
 msgid "Your question"
 msgstr "Ang iyong tanong"
 
-#: includes/class-zinn-connector-assistant.php:343
+#: includes/class-zinn-connector-assistant.php:344
 msgid "Start a new conversation"
 msgstr "Magsimula ng bagong pag-uusap"
 
-#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-assistant.php:346
 #: includes/class-zinn-connector-settings.php:90
 msgid "Ask Zinn®"
 msgstr "Magtanong sa Zinn®"
 
-#: includes/class-zinn-connector-assistant.php:347
+#: includes/class-zinn-connector-assistant.php:348
 msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
 msgstr "Ang iyong tanong, address ng site na ito, at ang mga detalye nito sa WordPress (mga bersyon ng WordPress at PHP, tema, mga aktibong plugin) ay ipinapadala sa Zinn Digital® upang masagot ito."
 
-#: includes/class-zinn-connector-assistant.php:361
+#: includes/class-zinn-connector-assistant.php:362
 msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
 msgstr "Ang site na ito ay hindi nakakonekta, o inalis ang koneksyon nito. Ikonekta itong muli sa tab na Koneksyon."
 
-#: includes/class-zinn-connector-assistant.php:363
+#: includes/class-zinn-connector-assistant.php:364
 msgid "Type a question first."
 msgstr "Mag-type muna ng tanong."
 
-#: includes/class-zinn-connector-assistant.php:365
+#: includes/class-zinn-connector-assistant.php:366
 msgid "Too many questions in a short time. Wait a minute and ask again."
 msgstr "Masyadong maraming tanong sa maikling panahon. Maghintay nang isang minuto at magtanong ulit."
 
-#: includes/class-zinn-connector-assistant.php:369
+#: includes/class-zinn-connector-assistant.php:370
 msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
 msgstr "Hindi makasagot ang Ask Zinn® ngayon lang. Subukang muli pagkaraan ng ilang sandali, o magbukas ng ticket ng suporta sa iyong Zinn Digital® dashboard."
 
-#: includes/class-zinn-connector-assistant.php:376
+#: includes/class-zinn-connector-assistant.php:377
 msgid "Open a support ticket"
 msgstr "Magbukas ng ticket ng suporta"
 
-#: includes/class-zinn-connector-assistant.php:395
+#: includes/class-zinn-connector-assistant.php:396
 msgid "Prepared change: preview"
 msgstr "Inihandang pagbabago: preview"
 
-#: includes/class-zinn-connector-assistant.php:406
+#: includes/class-zinn-connector-assistant.php:407
 msgid "Apply"
 msgstr "Ilapat"
 
-#: includes/class-zinn-connector-assistant.php:407
+#: includes/class-zinn-connector-assistant.php:408
 msgid "Dismiss"
 msgstr "I-dismiss"
 
-#: includes/class-zinn-connector-assistant.php:411
+#: includes/class-zinn-connector-assistant.php:412
 msgid "Applied."
 msgstr "Nailapat na."
 
-#: includes/class-zinn-connector-assistant.php:413
+#: includes/class-zinn-connector-assistant.php:414
 msgid "Dismissed. Nothing was changed."
 msgstr "Ibinalewala. Walang binago."
 
-#: includes/class-zinn-connector-assistant.php:415
+#: includes/class-zinn-connector-assistant.php:416
 msgid "Not applied: your account cannot make this change here, or it was already made."
 msgstr "Hindi nailapat: hindi magagawa ng account mo ang pagbabagong ito rito, o nagawa na ito dati."
 
@@ -569,8 +569,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-connector-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Libreng hosting ng app: mag-deploy ng Git repo o container sa isang live na HTTPS address gamit ang iyong sariling domain."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "App hosting: maglagay ng Git repo o container online sa isang live na HTTPS address. Libre ang iyong unang app."
 
 #: includes/class-zinn-connector-promo.php:680
 msgid "Zinn® cloud servers"

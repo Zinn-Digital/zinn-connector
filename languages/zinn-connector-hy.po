@@ -193,81 +193,81 @@ msgstr "Ապաակտիվացրեք «%s» փլագինը: Դրա կարգավո�
 msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
 msgstr "Կրկին պահպանեք ձեր մշտական հղումները (նույնն է, ինչ սեղմել Պահպանել Կարգավորումներ > Մշտական հղումներ բաժնում)։ Ուրիշ ոչինչ չի փոխվում։"
 
-#: includes/class-zinn-connector-assistant.php:206
-#: includes/class-zinn-connector-assistant.php:290
+#: includes/class-zinn-connector-assistant.php:207
+#: includes/class-zinn-connector-assistant.php:291
 msgid "You do not have permission to do that."
 msgstr "Դուք դա անելու թույլտվություն չունեք:"
 
-#: includes/class-zinn-connector-assistant.php:323
+#: includes/class-zinn-connector-assistant.php:324
 msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
 msgstr "Հարցրեք Zinn®-ին այս կայքի մասին՝ ինչու է այն դանդաղ կամ անհասանելի, սխալի, DNS-ի կամ SSL-ի մասին, կամ ինչպես որևէ բան անել: Այն կարող է կարդալ այս կայքը և մեր օգնության հոդվածները, և կարող է փոփոխություն նախապատրաստել WordPress-ում ձեզ համար: Ոչինչ չի փոխվում, քանի դեռ չեք սեղմել Կիրառել:"
 
-#: includes/class-zinn-connector-assistant.php:325
+#: includes/class-zinn-connector-assistant.php:326
 msgid "Connect this site on the Connection tab first."
 msgstr "Նախ միացրեք այս կայքը Connection ներդիրում:"
 
-#: includes/class-zinn-connector-assistant.php:330
+#: includes/class-zinn-connector-assistant.php:331
 msgid "You asked"
 msgstr "Դուք հարցրել եք"
 
-#: includes/class-zinn-connector-assistant.php:339
+#: includes/class-zinn-connector-assistant.php:340
 msgid "Your question"
 msgstr "Ձեր հարցը"
 
-#: includes/class-zinn-connector-assistant.php:343
+#: includes/class-zinn-connector-assistant.php:344
 msgid "Start a new conversation"
 msgstr "Սկսել նոր զրույց"
 
-#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-assistant.php:346
 #: includes/class-zinn-connector-settings.php:90
 msgid "Ask Zinn®"
 msgstr "Հարցրեք Zinn®-ին"
 
-#: includes/class-zinn-connector-assistant.php:347
+#: includes/class-zinn-connector-assistant.php:348
 msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
 msgstr "Ձեր հարցը, այս կայքի հասցեն և դրա WordPress տվյալները (WordPress-ի և PHP-ի տարբերակները, թեման, ակտիվ փլագինները) ուղարկվում են Zinn Digital®՝ դրան պատասխանելու համար:"
 
-#: includes/class-zinn-connector-assistant.php:361
+#: includes/class-zinn-connector-assistant.php:362
 msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
 msgstr "Այս կայքը միացված չէ, կամ դրա կապը հեռացվել է: Կրկին միացրեք այն «Կապ» ներդիրում:"
 
-#: includes/class-zinn-connector-assistant.php:363
+#: includes/class-zinn-connector-assistant.php:364
 msgid "Type a question first."
 msgstr "Նախ մուտքագրեք հարցը:"
 
-#: includes/class-zinn-connector-assistant.php:365
+#: includes/class-zinn-connector-assistant.php:366
 msgid "Too many questions in a short time. Wait a minute and ask again."
 msgstr "Շատ հարցեր կարճ ժամանակում: Խնդրում ենք սպասել մեկ րոպե և նորից հարցնել:"
 
-#: includes/class-zinn-connector-assistant.php:369
+#: includes/class-zinn-connector-assistant.php:370
 msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
 msgstr "Ask Zinn®-ը չկարողացավ պատասխանել հենց նոր: Փորձեք կրկին մի փոքր ուշ կամ բացեք աջակցության հայտ ձեր Zinn Digital® կառավարման վահանակում:"
 
-#: includes/class-zinn-connector-assistant.php:376
+#: includes/class-zinn-connector-assistant.php:377
 msgid "Open a support ticket"
 msgstr "Բացել աջակցության հայտ"
 
-#: includes/class-zinn-connector-assistant.php:395
+#: includes/class-zinn-connector-assistant.php:396
 msgid "Prepared change: preview"
 msgstr "Նախապատրաստված փոփոխություն՝ նախադիտում"
 
-#: includes/class-zinn-connector-assistant.php:406
+#: includes/class-zinn-connector-assistant.php:407
 msgid "Apply"
 msgstr "Կիրառել"
 
-#: includes/class-zinn-connector-assistant.php:407
+#: includes/class-zinn-connector-assistant.php:408
 msgid "Dismiss"
 msgstr "Անտեսել"
 
-#: includes/class-zinn-connector-assistant.php:411
+#: includes/class-zinn-connector-assistant.php:412
 msgid "Applied."
 msgstr "Կիրառված է:"
 
-#: includes/class-zinn-connector-assistant.php:413
+#: includes/class-zinn-connector-assistant.php:414
 msgid "Dismissed. Nothing was changed."
 msgstr "Անտեսվեց։ Ոչինչ չի փոխվել։"
 
-#: includes/class-zinn-connector-assistant.php:415
+#: includes/class-zinn-connector-assistant.php:416
 msgid "Not applied: your account cannot make this change here, or it was already made."
 msgstr "Չի կիրառվել․ ձեր հաշիվը չի կարող այստեղ կատարել այս փոփոխությունը, կամ այն արդեն կատարված է։"
 
@@ -569,8 +569,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-connector-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Հավելվածի անվճար հոսթինգ. տեղակայեք Git պահոցը կամ կոնտեյները ուղիղ HTTPS հասցեով ձեր սեփական դոմենով:"
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "Հավելվածի հոսթինգ. տեղադրեք Git պահոցը կամ կոնտեյները առցանց՝ գործող HTTPS հասցեով: Ձեր առաջին հավելվածն անվճար է:"
 
 #: includes/class-zinn-connector-promo.php:680
 msgid "Zinn® cloud servers"

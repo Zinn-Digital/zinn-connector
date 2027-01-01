@@ -192,81 +192,81 @@ msgstr "ປິດການນຳໃຊ້ປລັກອິນ \"%s\". ການ
 msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
 msgstr "ບັນທຶກລິ້ງຖາວອນຂອງທ່ານຄືນໃໝ່ (ຄືກັນກັບການກົດ ບັນທຶກ ໃນ ການຕັ້ງຄ່າ > ລິ້ງຖາວອນ). ບໍ່ມີຫຍັງອື່ນປ່ຽນແປງ."
 
-#: includes/class-zinn-connector-assistant.php:206
-#: includes/class-zinn-connector-assistant.php:290
+#: includes/class-zinn-connector-assistant.php:207
+#: includes/class-zinn-connector-assistant.php:291
 msgid "You do not have permission to do that."
 msgstr "ທ່ານບໍ່ມີສິດອະນຸຍາດໃນການເຮັດສິ່ງນີ້."
 
-#: includes/class-zinn-connector-assistant.php:323
+#: includes/class-zinn-connector-assistant.php:324
 msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
 msgstr "ຖາມ Zinn® ກ່ຽວກັບເວັບໄຊນີ້: ເປັນຫຍັງມັນຈຶ່ງຊ້າ ຫຼື ໃຊ້ງານບໍ່ໄດ້, ຂໍ້ຜິດພາດ, DNS ຫຼື SSL, ຫຼື ວິທີເຮັດບາງສິ່ງບາງຢ່າງ. ມັນສາມາດອ່ານເວັບໄຊນີ້ ແລະ ບົດຄວາມຊ່ວຍເຫຼືອຂອງພວກເຮົາ, ແລະ ມັນອາດຈະກະກຽມການປ່ຽນແປງພາຍໃນ WordPress ສໍາລັບທ່ານ. ບໍ່ມີຫຍັງປ່ຽນແປງຈົນກວ່າທ່ານຈະກົດ ນຳໃຊ້."
 
-#: includes/class-zinn-connector-assistant.php:325
+#: includes/class-zinn-connector-assistant.php:326
 msgid "Connect this site on the Connection tab first."
 msgstr "ກະລຸນາເຊື່ອມຕໍ່ເວັບໄຊນີ້ຢູ່ແຖບ Connection ກ່ອນ."
 
-#: includes/class-zinn-connector-assistant.php:330
+#: includes/class-zinn-connector-assistant.php:331
 msgid "You asked"
 msgstr "ທ່ານໄດ້ຖາມ"
 
-#: includes/class-zinn-connector-assistant.php:339
+#: includes/class-zinn-connector-assistant.php:340
 msgid "Your question"
 msgstr "ຄຳຖາມຂອງທ່ານ"
 
-#: includes/class-zinn-connector-assistant.php:343
+#: includes/class-zinn-connector-assistant.php:344
 msgid "Start a new conversation"
 msgstr "ເລີ່ມການສົນທະນາໃໝ່"
 
-#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-assistant.php:346
 #: includes/class-zinn-connector-settings.php:90
 msgid "Ask Zinn®"
 msgstr "ຖາມ Zinn®"
 
-#: includes/class-zinn-connector-assistant.php:347
+#: includes/class-zinn-connector-assistant.php:348
 msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
 msgstr "ຄຳຖາມຂອງທ່ານ, ທີ່ຢູ່ຂອງເວັບໄຊນີ້ ແລະ ຂໍ້ມູນ WordPress ຂອງມັນ (ເວີຊັນ WordPress ແລະ PHP, ຮູບແບບສີສັນ, ໂປຣແກຣມເສີມທີ່ເປີດໃຊ້ງານ) ຈະຖືກສົ່ງໄປທີ່ Zinn Digital® ເພື່ອຕອບຄຳຖາມ."
 
-#: includes/class-zinn-connector-assistant.php:361
+#: includes/class-zinn-connector-assistant.php:362
 msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
 msgstr "ເວັບໄຊນີ້ບໍ່ໄດ້ເຊື່ອມຕໍ່, ຫຼື ການເຊື່ອມຕໍ່ຂອງມັນຖືກລຶບອອກແລ້ວ. ກະລຸນາເຊື່ອມຕໍ່ມັນຄືນໃໝ່ຢູ່ແຖບການເຊື່ອມຕໍ່."
 
-#: includes/class-zinn-connector-assistant.php:363
+#: includes/class-zinn-connector-assistant.php:364
 msgid "Type a question first."
 msgstr "ພິມຄຳຖາມກ່ອນ."
 
-#: includes/class-zinn-connector-assistant.php:365
+#: includes/class-zinn-connector-assistant.php:366
 msgid "Too many questions in a short time. Wait a minute and ask again."
 msgstr "ຄຳຖາມຫຼາຍເກີນໄປໃນເວລາສັ້ນໆ. ກະລຸນາລໍຖ້າໜຶ່ງນາທີແລ້ວຖາມໃໝ່ອີກຄັ້ງ."
 
-#: includes/class-zinn-connector-assistant.php:369
+#: includes/class-zinn-connector-assistant.php:370
 msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
 msgstr "Ask Zinn® ບໍ່ສາມາດຕອບໄດ້ໃນຕອນນີ້. ລອງໃໝ່ອີກຄັ້ງໃນຈັກໜ່ອຍ, ຫຼື ເປີດປີ້ການຊ່ວຍເຫຼືອໃນໜ້າປັດ Zinn Digital® ຂອງທ່ານ."
 
-#: includes/class-zinn-connector-assistant.php:376
+#: includes/class-zinn-connector-assistant.php:377
 msgid "Open a support ticket"
 msgstr "ເປີດປີ້ການຊ່ວຍເຫຼືອ"
 
-#: includes/class-zinn-connector-assistant.php:395
+#: includes/class-zinn-connector-assistant.php:396
 msgid "Prepared change: preview"
 msgstr "ການປ່ຽນແປງທີ່ກຽມໄວ້: ສະແດງຕົວຢ່າງ"
 
-#: includes/class-zinn-connector-assistant.php:406
+#: includes/class-zinn-connector-assistant.php:407
 msgid "Apply"
 msgstr "ນຳໃຊ້"
 
-#: includes/class-zinn-connector-assistant.php:407
+#: includes/class-zinn-connector-assistant.php:408
 msgid "Dismiss"
 msgstr "ປິດໄວ້"
 
-#: includes/class-zinn-connector-assistant.php:411
+#: includes/class-zinn-connector-assistant.php:412
 msgid "Applied."
 msgstr "ນຳໃຊ້ແລ້ວ."
 
-#: includes/class-zinn-connector-assistant.php:413
+#: includes/class-zinn-connector-assistant.php:414
 msgid "Dismissed. Nothing was changed."
 msgstr "ຖືກປະຕິເສດແລ້ວ. ບໍ່ມີຫຍັງປ່ຽນແປງ."
 
-#: includes/class-zinn-connector-assistant.php:415
+#: includes/class-zinn-connector-assistant.php:416
 msgid "Not applied: your account cannot make this change here, or it was already made."
 msgstr "ບໍ່ໄດ້ນຳໃຊ້: ບັນຊີຂອງທ່ານບໍ່ສາມາດເຮັດການປ່ຽນແປງນີ້ຢູ່ນີ້ໄດ້, ຫຼື ມັນໄດ້ຖືກເຮັດແລ້ວ."
 
@@ -568,8 +568,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-connector-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "ໂຮສຕິ້ງ ແອັບຟຣີ: ຕິດຕັ້ງ Git repo ຫຼື container ໄປຍັງທີ່ຢູ່ HTTPS ສົດດ້ວຍ ໂດເມນ ຂອງທ່ານເອງ."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "ໂຮສຕິ້ງແອັບ: ເອົາ Git repo ຫຼື container ອອນໄລນ໌ທີ່ທີ່ຢູ່ HTTPS ທີ່ໃຊ້ງານຢູ່. ແອັບທຳອິດຂອງທ່ານແມ່ນບໍ່ເສຍຄ່າ."
 
 #: includes/class-zinn-connector-promo.php:680
 msgid "Zinn® cloud servers"

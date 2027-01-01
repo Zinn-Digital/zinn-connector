@@ -193,81 +193,81 @@ msgstr "\"%s\" eklentisini etkisizleştirin. Ayarları ve verileri kalır; Ayarl
 msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
 msgstr "Kalıcı bağlantılarınızı yeniden kaydedin (Ayarlar > Kalıcı Bağlantılar bölümünde Kaydet'e basmakla aynıdır). Başka hiçbir şey değişmez."
 
-#: includes/class-zinn-connector-assistant.php:206
-#: includes/class-zinn-connector-assistant.php:290
+#: includes/class-zinn-connector-assistant.php:207
+#: includes/class-zinn-connector-assistant.php:291
 msgid "You do not have permission to do that."
 msgstr "Bunu yapmak için izniniz yok."
 
-#: includes/class-zinn-connector-assistant.php:323
+#: includes/class-zinn-connector-assistant.php:324
 msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
 msgstr "Bu site hakkında Zinn®'e danışın: neden yavaş veya kapalı olduğunu, bir hatayı, DNS veya SSL'yi ya da bir şeyin nasıl yapılacağını sorun. Bu siteyi ve yardım makalelerimizi okuyabilir ve sizin için WordPress içinde bir değişiklik hazırlayabilir. Siz Uygula seçeneğine basana kadar hiçbir şey değişmez."
 
-#: includes/class-zinn-connector-assistant.php:325
+#: includes/class-zinn-connector-assistant.php:326
 msgid "Connect this site on the Connection tab first."
 msgstr "Önce bu siteyi Connection sekmesinden bağlayın."
 
-#: includes/class-zinn-connector-assistant.php:330
+#: includes/class-zinn-connector-assistant.php:331
 msgid "You asked"
 msgstr "Sordunuz"
 
-#: includes/class-zinn-connector-assistant.php:339
+#: includes/class-zinn-connector-assistant.php:340
 msgid "Your question"
 msgstr "Sorunuz"
 
-#: includes/class-zinn-connector-assistant.php:343
+#: includes/class-zinn-connector-assistant.php:344
 msgid "Start a new conversation"
 msgstr "Yeni bir konuşma başlatın"
 
-#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-assistant.php:346
 #: includes/class-zinn-connector-settings.php:90
 msgid "Ask Zinn®"
 msgstr "Zinn®'a sorun"
 
-#: includes/class-zinn-connector-assistant.php:347
+#: includes/class-zinn-connector-assistant.php:348
 msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
 msgstr "Sorunuzu yanıtlamak için sorunuz, bu sitenin adresi ve WordPress bilgileri (WordPress ve PHP sürümleri, tema, etkin eklentiler) Zinn Digital®'a gönderilir."
 
-#: includes/class-zinn-connector-assistant.php:361
+#: includes/class-zinn-connector-assistant.php:362
 msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
 msgstr "Bu site bağlı değil veya bağlantısı kaldırıldı. Bağlantı sekmesinden siteyi tekrar bağlayın."
 
-#: includes/class-zinn-connector-assistant.php:363
+#: includes/class-zinn-connector-assistant.php:364
 msgid "Type a question first."
 msgstr "Önce bir soru yazın."
 
-#: includes/class-zinn-connector-assistant.php:365
+#: includes/class-zinn-connector-assistant.php:366
 msgid "Too many questions in a short time. Wait a minute and ask again."
 msgstr "Kısa sürede çok fazla soru soruldu. Lütfen bir dakika bekleyip tekrar sorun."
 
-#: includes/class-zinn-connector-assistant.php:369
+#: includes/class-zinn-connector-assistant.php:370
 msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
 msgstr "Ask Zinn® şu anda yanıt veremedi. Lütfen birazdan tekrar deneyin veya Zinn Digital® kontrol panelinizden bir destek talebi açın."
 
-#: includes/class-zinn-connector-assistant.php:376
+#: includes/class-zinn-connector-assistant.php:377
 msgid "Open a support ticket"
 msgstr "Destek talebi açın"
 
-#: includes/class-zinn-connector-assistant.php:395
+#: includes/class-zinn-connector-assistant.php:396
 msgid "Prepared change: preview"
 msgstr "Hazırlanan değişiklik: önizleme"
 
-#: includes/class-zinn-connector-assistant.php:406
+#: includes/class-zinn-connector-assistant.php:407
 msgid "Apply"
 msgstr "Uygula"
 
-#: includes/class-zinn-connector-assistant.php:407
+#: includes/class-zinn-connector-assistant.php:408
 msgid "Dismiss"
 msgstr "Kapat"
 
-#: includes/class-zinn-connector-assistant.php:411
+#: includes/class-zinn-connector-assistant.php:412
 msgid "Applied."
 msgstr "Uygulandı."
 
-#: includes/class-zinn-connector-assistant.php:413
+#: includes/class-zinn-connector-assistant.php:414
 msgid "Dismissed. Nothing was changed."
 msgstr "Kapatıldı. Hiçbir şey değiştirilmedi."
 
-#: includes/class-zinn-connector-assistant.php:415
+#: includes/class-zinn-connector-assistant.php:416
 msgid "Not applied: your account cannot make this change here, or it was already made."
 msgstr "Uygulanmadı: hesabınız bu değişikliği burada yapamaz veya değişiklik zaten yapılmış."
 
@@ -569,8 +569,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-connector-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Ücretsiz uygulama barındırma: Kendi alan Adınız ile canlı bir HTTPS adresine bir Git deposu veya kapsayıcı dağıtın."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "Uygulama barındırma: canlı bir HTTPS adresinde bir Git deposunu veya konteynerini çevrimiçi yapın. İlk uygulamanız ücretsizdir."
 
 #: includes/class-zinn-connector-promo.php:680
 msgid "Zinn® cloud servers"

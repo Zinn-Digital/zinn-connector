@@ -192,81 +192,81 @@ msgstr "ปิดใช้งานปลั๊กอิน \"%s\" การต�
 msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
 msgstr "บันทึกม็อดลิงก์ถาวรของคุณใหม่อีกครั้ง (เช่นเดียวกับการกด บันทึก ใน การตั้งค่า > ลิงก์ถาวร) ไม่มีสิ่งอื่นใดเปลี่ยนแปลง"
 
-#: includes/class-zinn-connector-assistant.php:206
-#: includes/class-zinn-connector-assistant.php:290
+#: includes/class-zinn-connector-assistant.php:207
+#: includes/class-zinn-connector-assistant.php:291
 msgid "You do not have permission to do that."
 msgstr "คุณไม่ได้รับอนุญาตให้ดำเนินการดังกล่าว"
 
-#: includes/class-zinn-connector-assistant.php:323
+#: includes/class-zinn-connector-assistant.php:324
 msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
 msgstr "ถาม Zinn® เกี่ยวกับไซต์นี้: ทำไมไซต์ถึงช้าหรือล่ม ข้อผิดพลาด DNS หรือ SSL หรือวิธีทำสิ่งต่างๆ ซึ่งระบบสามารถอ่านไซต์นี้และบทความความช่วยเหลือของเรา และอาจเตรียมการเปลี่ยนแปลงภายใน WordPress ให้คุณ จะไม่มีสิ่งใดเปลี่ยนแปลงจนกว่าคุณจะกด ใช้"
 
-#: includes/class-zinn-connector-assistant.php:325
+#: includes/class-zinn-connector-assistant.php:326
 msgid "Connect this site on the Connection tab first."
 msgstr "เชื่อมต่อไซต์นี้บนแท็บ Connection ก่อน"
 
-#: includes/class-zinn-connector-assistant.php:330
+#: includes/class-zinn-connector-assistant.php:331
 msgid "You asked"
 msgstr "คุณถาม"
 
-#: includes/class-zinn-connector-assistant.php:339
+#: includes/class-zinn-connector-assistant.php:340
 msgid "Your question"
 msgstr "คำถามของคุณ"
 
-#: includes/class-zinn-connector-assistant.php:343
+#: includes/class-zinn-connector-assistant.php:344
 msgid "Start a new conversation"
 msgstr "เริ่มการสนทนาใหม่"
 
-#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-assistant.php:346
 #: includes/class-zinn-connector-settings.php:90
 msgid "Ask Zinn®"
 msgstr "ถาม Zinn®"
 
-#: includes/class-zinn-connector-assistant.php:347
+#: includes/class-zinn-connector-assistant.php:348
 msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
 msgstr "คำถามของคุณ ที่อยู่ของไซต์นี้ และข้อมูล WordPress ของไซต์ (เวอร์ชัน WordPress และ PHP, ธีม, ปลั๊กอินที่เปิดใช้งาน) จะถูกส่งไปยัง Zinn Digital® เพื่อตอบคำถาม"
 
-#: includes/class-zinn-connector-assistant.php:361
+#: includes/class-zinn-connector-assistant.php:362
 msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
 msgstr "ไซต์นี้ไม่ได้เชื่อมต่อ หรือการเชื่อมต่อถูกลบออกไป เชื่อมต่อใหม่อีกครั้งที่แท็บการเชื่อมต่อ"
 
-#: includes/class-zinn-connector-assistant.php:363
+#: includes/class-zinn-connector-assistant.php:364
 msgid "Type a question first."
 msgstr "พิมพ์คำถามก่อน"
 
-#: includes/class-zinn-connector-assistant.php:365
+#: includes/class-zinn-connector-assistant.php:366
 msgid "Too many questions in a short time. Wait a minute and ask again."
 msgstr "มีคำถามมากเกินไปในระยะเวลาอันสั้น โปรดรอสักครู่แล้วถามใหม่อีกครั้ง"
 
-#: includes/class-zinn-connector-assistant.php:369
+#: includes/class-zinn-connector-assistant.php:370
 msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
 msgstr "Ask Zinn® ไม่สามารถตอบได้ในขณะนี้ โปรดลองอีกครั้งในอีกสักครู่ หรือเปิดตั๋วฝ่ายสนับสนุนในแดชบอร์ด Zinn Digital® ของคุณ"
 
-#: includes/class-zinn-connector-assistant.php:376
+#: includes/class-zinn-connector-assistant.php:377
 msgid "Open a support ticket"
 msgstr "เปิดตั๋วฝ่ายสนับสนุน"
 
-#: includes/class-zinn-connector-assistant.php:395
+#: includes/class-zinn-connector-assistant.php:396
 msgid "Prepared change: preview"
 msgstr "การเปลี่ยนแปลงที่เตรียมไว้: ตัวอย่าง"
 
-#: includes/class-zinn-connector-assistant.php:406
+#: includes/class-zinn-connector-assistant.php:407
 msgid "Apply"
 msgstr "นำไปใช้"
 
-#: includes/class-zinn-connector-assistant.php:407
+#: includes/class-zinn-connector-assistant.php:408
 msgid "Dismiss"
 msgstr "ปิดทิ้ง"
 
-#: includes/class-zinn-connector-assistant.php:411
+#: includes/class-zinn-connector-assistant.php:412
 msgid "Applied."
 msgstr "นำไปใช้แล้ว"
 
-#: includes/class-zinn-connector-assistant.php:413
+#: includes/class-zinn-connector-assistant.php:414
 msgid "Dismissed. Nothing was changed."
 msgstr "ปิดแล้ว ไม่มีการเปลี่ยนแปลงใดๆ"
 
-#: includes/class-zinn-connector-assistant.php:415
+#: includes/class-zinn-connector-assistant.php:416
 msgid "Not applied: your account cannot make this change here, or it was already made."
 msgstr "ไม่ได้นำไปใช้: บัญชีของคุณไม่สามารถทำการเปลี่ยนแปลงนี้ที่นี่ได้ หรือได้ทำไปแล้ว"
 
@@ -568,8 +568,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-connector-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "โฮสติ้ง แอป ฟรี: ปรับใช้ที่เก็บ Git หรือคอนเทนเนอร์ไปยังที่อยู่ HTTPS สดด้วย โดเมน ของคุณเอง"
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "โฮสติ้งแอป: นำ Git repo หรือคอนเทนเนอร์ขึ้นออนไลน์ที่ที่อยู่ HTTPS ใช้งานจริง แอปแรกของคุณฟรี"
 
 #: includes/class-zinn-connector-promo.php:680
 msgid "Zinn® cloud servers"

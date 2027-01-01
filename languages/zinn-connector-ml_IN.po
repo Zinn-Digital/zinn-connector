@@ -193,81 +193,81 @@ msgstr "\"%s\" എന്ന പ്ലഗിൻ നിർജ്ജീവമാക
 msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
 msgstr "നിങ്ങളുടെ പെർമാലിങ്കുകൾ വീണ്ടും സംരക്ഷിക്കുക (ക്രമീകരണങ്ങൾ > പെർമാലിങ്കുകൾ എന്നതിൽ സംരക്ഷിക്കുക അമർത്തുന്നതിന് തുല്യമാണ്). മറ്റൊന്നും മാറുന്നില്ല."
 
-#: includes/class-zinn-connector-assistant.php:206
-#: includes/class-zinn-connector-assistant.php:290
+#: includes/class-zinn-connector-assistant.php:207
+#: includes/class-zinn-connector-assistant.php:291
 msgid "You do not have permission to do that."
 msgstr "അത് ചെയ്യാൻ നിങ്ങൾക്ക് അനുമതിയില്ല."
 
-#: includes/class-zinn-connector-assistant.php:323
+#: includes/class-zinn-connector-assistant.php:324
 msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
 msgstr "ഈ സൈറ്റിനെക്കുറിച്ച് Zinn®-നോട് ചോദിക്കുക: എന്തുകൊണ്ടാണ് ഇത് വേഗത കുറഞ്ഞതോ പ്രവർത്തനരഹിതമായതോ ആയത്, ഒരു പിശക്, DNS അല്ലെങ്കിൽ SSL, അല്ലെങ്കിൽ എന്തെങ്കിലും എങ്ങനെ ചെയ്യാം. ഇതിന് ഈ സൈറ്റും ഞങ്ങളുടെ സഹായ ലേഖനങ്ങളും വായിക്കാൻ കഴിയും, കൂടാതെ ഇത് WordPress-ൽ നിങ്ങൾക്കായി ഒരു മാറ്റം തയ്യാറാക്കിയേക്കാം. നിങ്ങൾ പ്രയോഗിക്കുക അമർത്തുന്നതുവരെ ഒന്നും മാറില്ല."
 
-#: includes/class-zinn-connector-assistant.php:325
+#: includes/class-zinn-connector-assistant.php:326
 msgid "Connect this site on the Connection tab first."
 msgstr "ആദ്യം Connection ടാബിൽ ഈ സൈറ്റ് ബന്ധിപ്പിക്കുക."
 
-#: includes/class-zinn-connector-assistant.php:330
+#: includes/class-zinn-connector-assistant.php:331
 msgid "You asked"
 msgstr "നിങ്ങൾ ചോദിച്ചു"
 
-#: includes/class-zinn-connector-assistant.php:339
+#: includes/class-zinn-connector-assistant.php:340
 msgid "Your question"
 msgstr "നിങ്ങളുടെ ചോദ്യം"
 
-#: includes/class-zinn-connector-assistant.php:343
+#: includes/class-zinn-connector-assistant.php:344
 msgid "Start a new conversation"
 msgstr "പുതിയ സംഭാഷണം ആരംഭിക്കുക"
 
-#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-assistant.php:346
 #: includes/class-zinn-connector-settings.php:90
 msgid "Ask Zinn®"
 msgstr "Zinn®-നോട് ചോദിക്കുക"
 
-#: includes/class-zinn-connector-assistant.php:347
+#: includes/class-zinn-connector-assistant.php:348
 msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
 msgstr "നിങ്ങളുടെ ചോദ്യത്തിന് മറുപടി നൽകുന്നതിനായി നിങ്ങളുടെ ചോദ്യം, ഈ സൈറ്റിന്റെ വിലാസം, അതിന്റെ WordPress വിവരങ്ങൾ (WordPress, PHP പതിപ്പുകൾ, തീം, സജീവ പ്ലഗിനുകൾ) എന്നിവ Zinn Digital®-ലേക്ക് അയയ്ക്കുന്നു."
 
-#: includes/class-zinn-connector-assistant.php:361
+#: includes/class-zinn-connector-assistant.php:362
 msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
 msgstr "ഈ സൈറ്റ് കണക്റ്റുചെയ്‌തിട്ടില്ല, അല്ലെങ്കിൽ അതിൻ്റെ കണക്ഷൻ നീക്കംചെയ്‌തു. കണക്ഷൻ ടാബിൽ ഇത് വീണ്ടും കണക്റ്റുചെയ്യുക."
 
-#: includes/class-zinn-connector-assistant.php:363
+#: includes/class-zinn-connector-assistant.php:364
 msgid "Type a question first."
 msgstr "ആദ്യം ഒരു ചോദ്യം ടൈപ്പ് ചെയ്യുക."
 
-#: includes/class-zinn-connector-assistant.php:365
+#: includes/class-zinn-connector-assistant.php:366
 msgid "Too many questions in a short time. Wait a minute and ask again."
 msgstr "കുറഞ്ഞ സമയത്തിനുള്ളിൽ വളരെയധികം ചോദ്യങ്ങൾ ചോദിച്ചു. ദയവായി ഒരു മിനിറ്റ് കാത്തിരുന്ന് വീണ്ടും ചോദിക്കുക."
 
-#: includes/class-zinn-connector-assistant.php:369
+#: includes/class-zinn-connector-assistant.php:370
 msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
 msgstr "Ask Zinn®-ന് ഇപ്പോൾ മറുപടി നൽകാൻ കഴിഞ്ഞില്ല. അൽപ്പസമയത്തിന് ശേഷം വീണ്ടും ശ്രമിക്കുക, അല്ലെങ്കിൽ നിങ്ങളുടെ Zinn Digital® ഡാഷ്‌ബോർഡിൽ ഒരു പിന്തുണ ടിക്കറ്റ് തുറക്കുക."
 
-#: includes/class-zinn-connector-assistant.php:376
+#: includes/class-zinn-connector-assistant.php:377
 msgid "Open a support ticket"
 msgstr "പിന്തുണ ടിക്കറ്റ് തുറക്കുക"
 
-#: includes/class-zinn-connector-assistant.php:395
+#: includes/class-zinn-connector-assistant.php:396
 msgid "Prepared change: preview"
 msgstr "തയ്യാറാക്കിയ മാറ്റം: പ്രിവ്യൂ"
 
-#: includes/class-zinn-connector-assistant.php:406
+#: includes/class-zinn-connector-assistant.php:407
 msgid "Apply"
 msgstr "ബാധകമാക്കുക"
 
-#: includes/class-zinn-connector-assistant.php:407
+#: includes/class-zinn-connector-assistant.php:408
 msgid "Dismiss"
 msgstr "നിരസിക്കുക"
 
-#: includes/class-zinn-connector-assistant.php:411
+#: includes/class-zinn-connector-assistant.php:412
 msgid "Applied."
 msgstr "ബാധകമാക്കി."
 
-#: includes/class-zinn-connector-assistant.php:413
+#: includes/class-zinn-connector-assistant.php:414
 msgid "Dismissed. Nothing was changed."
 msgstr "നിരസിച്ചു. മാറ്റങ്ങളൊന്നും വരുത്തിയിട്ടില്ല."
 
-#: includes/class-zinn-connector-assistant.php:415
+#: includes/class-zinn-connector-assistant.php:416
 msgid "Not applied: your account cannot make this change here, or it was already made."
 msgstr "ബാധകമാക്കിയില്ല: നിങ്ങളുടെ അക്കൗണ്ടിന് ഇവിടെ ഈ മാറ്റം വരുത്താൻ കഴിയില്ല, അല്ലെങ്കിൽ അത് ഇതിനകം വരുത്തിക്കഴിഞ്ഞു."
 
@@ -569,8 +569,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-connector-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "സൗജന്യ ആപ്പ് ഹോസ്റ്റിംഗ്: നിങ്ങളുടെ സ്വന്തം ഡൊമെയ്ൻ ഉപയോഗിച്ച് ഒരു തത്സമയ HTTPS വിലാസത്തിലേക്ക് ഒരു Git ശേഖരണമോ കണ്ടെയ്നറോ വിന്യസിക്കുക."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "ആപ്പ് ഹോസ്റ്റിംഗ്: ഒരു തത്സമയ HTTPS വിലാസത്തിൽ ഒരു Git റിപ്പോ അല്ലെങ്കിൽ കണ്ടെയ്നർ ഓൺലൈനിൽ എത്തിക്കുക. നിങ്ങളുടെ ആദ്യത്തെ ആപ്പ് സൗജന്യമാണ്."
 
 #: includes/class-zinn-connector-promo.php:680
 msgid "Zinn® cloud servers"

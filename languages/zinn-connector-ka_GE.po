@@ -193,81 +193,81 @@ msgstr "გათიშეთ ფლაგინი \"%s\". მისი პა�
 msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
 msgstr "ხელახლა შეინახეთ თქვენი მუდმივი ბმულები (იგივეა, რაც პარამეტრები > მუდმივი ბმულები-ში შენახვა-ზე დაჭერა). სხვა არაფერი იცვლება."
 
-#: includes/class-zinn-connector-assistant.php:206
-#: includes/class-zinn-connector-assistant.php:290
+#: includes/class-zinn-connector-assistant.php:207
+#: includes/class-zinn-connector-assistant.php:291
 msgid "You do not have permission to do that."
 msgstr "თქვენ არ გაქვთ ამის გაკეთების ნებართვა."
 
-#: includes/class-zinn-connector-assistant.php:323
+#: includes/class-zinn-connector-assistant.php:324
 msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
 msgstr "ჰკითხეთ Zinn®-ს ამ საიტის შესახებ: რატომ არის ის ნელი ან გათიშული, შეცდომის, DNS-ის ან SSL-ის შესახებ, ან როგორ გააკეთოთ რაიმე. მას შეუძლია წაიკითხოს ეს საიტი და ჩვენი დახმარების სტატიები, და შესაძლოა მოამზადოს ცვლილება WordPress-ის შიგნით თქვენთვის. არაფერი იცვლება მანამ, სანამ არ დააჭერთ გამოყენებას."
 
-#: includes/class-zinn-connector-assistant.php:325
+#: includes/class-zinn-connector-assistant.php:326
 msgid "Connect this site on the Connection tab first."
 msgstr "ჯერ დააკავშირეთ ეს საიტი ჩანართზე Connection."
 
-#: includes/class-zinn-connector-assistant.php:330
+#: includes/class-zinn-connector-assistant.php:331
 msgid "You asked"
 msgstr "თქვენ იკითხეთ"
 
-#: includes/class-zinn-connector-assistant.php:339
+#: includes/class-zinn-connector-assistant.php:340
 msgid "Your question"
 msgstr "თქვენი კითხვა"
 
-#: includes/class-zinn-connector-assistant.php:343
+#: includes/class-zinn-connector-assistant.php:344
 msgid "Start a new conversation"
 msgstr "ახალი საუბრის დაწყება"
 
-#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-assistant.php:346
 #: includes/class-zinn-connector-settings.php:90
 msgid "Ask Zinn®"
 msgstr "ჰკითხეთ Zinn®-ს"
 
-#: includes/class-zinn-connector-assistant.php:347
+#: includes/class-zinn-connector-assistant.php:348
 msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
 msgstr "თქვენი შეკითხვა, ამ საიტის მისამართი და მისი WordPress-ის მონაცემები (WordPress-ისა და PHP-ის ვერსიები, თემა, აქტიური პლაგინები) იგზავნება Zinn Digital®-ში მასზე პასუხის გასაცემად."
 
-#: includes/class-zinn-connector-assistant.php:361
+#: includes/class-zinn-connector-assistant.php:362
 msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
 msgstr "ეს საიტი არ არის დაკავშირებული, ან მისი კავშირი წაიშალა. ხელახლა დააკავშირეთ ჩანართზე „კავშირი“."
 
-#: includes/class-zinn-connector-assistant.php:363
+#: includes/class-zinn-connector-assistant.php:364
 msgid "Type a question first."
 msgstr "ჯერ ჩაწერეთ შეკითხვა."
 
-#: includes/class-zinn-connector-assistant.php:365
+#: includes/class-zinn-connector-assistant.php:366
 msgid "Too many questions in a short time. Wait a minute and ask again."
 msgstr "მოკლე დროში ძალიან ბევრი შეკითხვაა. გთხოვთ, მოიცადოთ ერთი წუთი და ხელახლა იკითხოთ."
 
-#: includes/class-zinn-connector-assistant.php:369
+#: includes/class-zinn-connector-assistant.php:370
 msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
 msgstr "Ask Zinn®-მა ახლა ვერ გიპასუხათ. სცადეთ ხელახლა ცოტა ხანში, ან გახსენით მხარდაჭერის ბილეთი თქვენს Zinn Digital® მართვის პანელში."
 
-#: includes/class-zinn-connector-assistant.php:376
+#: includes/class-zinn-connector-assistant.php:377
 msgid "Open a support ticket"
 msgstr "მხარდაჭერის ბილეთის გახსნა"
 
-#: includes/class-zinn-connector-assistant.php:395
+#: includes/class-zinn-connector-assistant.php:396
 msgid "Prepared change: preview"
 msgstr "მომზადებული ცვლილება: გადახედვა"
 
-#: includes/class-zinn-connector-assistant.php:406
+#: includes/class-zinn-connector-assistant.php:407
 msgid "Apply"
 msgstr "გამოყენება"
 
-#: includes/class-zinn-connector-assistant.php:407
+#: includes/class-zinn-connector-assistant.php:408
 msgid "Dismiss"
 msgstr "დახურვა"
 
-#: includes/class-zinn-connector-assistant.php:411
+#: includes/class-zinn-connector-assistant.php:412
 msgid "Applied."
 msgstr "გამოყენებულია."
 
-#: includes/class-zinn-connector-assistant.php:413
+#: includes/class-zinn-connector-assistant.php:414
 msgid "Dismissed. Nothing was changed."
 msgstr "უარყოფილია. არაფერი შეცვლილა."
 
-#: includes/class-zinn-connector-assistant.php:415
+#: includes/class-zinn-connector-assistant.php:416
 msgid "Not applied: your account cannot make this change here, or it was already made."
 msgstr "არ არის გამოყენებული: თქვენს ანგარიშს არ შეუძლია ამ ცვლილების აქ განხორციელება, ან ის უკვე განხორციელდა."
 
@@ -569,8 +569,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-connector-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "აპლიკაციის უფასო ჰოსტინგი: განათავსეთ Git რეპოზიტორია ან კონტეინერი პირდაპირ HTTPS მისამართზე თქვენი საკუთარი დომენით."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "აპლიკაციის ჰოსტინგი: განათავსეთ Git საცავი ან კონტეინერი ონლაინ პირდაპირ HTTPS მისამართზე. თქვენი პირველი აპლიკაცია უფასოა."
 
 #: includes/class-zinn-connector-promo.php:680
 msgid "Zinn® cloud servers"

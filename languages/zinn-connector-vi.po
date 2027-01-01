@@ -193,81 +193,81 @@ msgstr "Hủy kích hoạt plugin \"%s\". Các cài đặt và dữ liệu của
 msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
 msgstr "Lưu lại các đường dẫn tĩnh của bạn (tương tự như việc nhấn Lưu trong Cài đặt > Đường dẫn tĩnh). Không có gì khác thay đổi."
 
-#: includes/class-zinn-connector-assistant.php:206
-#: includes/class-zinn-connector-assistant.php:290
+#: includes/class-zinn-connector-assistant.php:207
+#: includes/class-zinn-connector-assistant.php:291
 msgid "You do not have permission to do that."
 msgstr "Bạn không có quyền làm điều đó."
 
-#: includes/class-zinn-connector-assistant.php:323
+#: includes/class-zinn-connector-assistant.php:324
 msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
 msgstr "Hãy hỏi Zinn® về trang web này: tại sao trang web bị chậm hoặc ngừng hoạt động, lỗi, DNS hoặc SSL, hay cách thực hiện điều gì đó. Công cụ này có thể đọc trang web này cùng các bài viết trợ giúp của chúng tôi và có thể chuẩn bị thay đổi bên trong WordPress cho bạn. Sẽ không có gì thay đổi cho đến khi bạn nhấn Áp dụng."
 
-#: includes/class-zinn-connector-assistant.php:325
+#: includes/class-zinn-connector-assistant.php:326
 msgid "Connect this site on the Connection tab first."
 msgstr "Trước tiên hãy kết nối trang web này trên tab Connection."
 
-#: includes/class-zinn-connector-assistant.php:330
+#: includes/class-zinn-connector-assistant.php:331
 msgid "You asked"
 msgstr "Bạn đã hỏi"
 
-#: includes/class-zinn-connector-assistant.php:339
+#: includes/class-zinn-connector-assistant.php:340
 msgid "Your question"
 msgstr "Câu hỏi của bạn"
 
-#: includes/class-zinn-connector-assistant.php:343
+#: includes/class-zinn-connector-assistant.php:344
 msgid "Start a new conversation"
 msgstr "Bắt đầu cuộc trò chuyện mới"
 
-#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-assistant.php:346
 #: includes/class-zinn-connector-settings.php:90
 msgid "Ask Zinn®"
 msgstr "Hỏi Zinn®"
 
-#: includes/class-zinn-connector-assistant.php:347
+#: includes/class-zinn-connector-assistant.php:348
 msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
 msgstr "Câu hỏi của bạn, địa chỉ của trang web này và các thông tin WordPress của nó (các phiên bản WordPress và PHP, giao diện, các plugin đang hoạt động) được gửi tới Zinn Digital® để trả lời câu hỏi đó."
 
-#: includes/class-zinn-connector-assistant.php:361
+#: includes/class-zinn-connector-assistant.php:362
 msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
 msgstr "Trang web này chưa được kết nối, hoặc kết nối của nó đã bị xóa. Hãy kết nối lại trên tab Kết nối."
 
-#: includes/class-zinn-connector-assistant.php:363
+#: includes/class-zinn-connector-assistant.php:364
 msgid "Type a question first."
 msgstr "Hãy nhập câu hỏi trước."
 
-#: includes/class-zinn-connector-assistant.php:365
+#: includes/class-zinn-connector-assistant.php:366
 msgid "Too many questions in a short time. Wait a minute and ask again."
 msgstr "Quá nhiều câu hỏi trong thời gian ngắn. Vui lòng đợi một phút rồi hỏi lại."
 
-#: includes/class-zinn-connector-assistant.php:369
+#: includes/class-zinn-connector-assistant.php:370
 msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
 msgstr "Ask Zinn® không thể trả lời ngay lúc này. Vui lòng thử lại sau giây lát hoặc mở một yêu cầu hỗ trợ trong bảng điều khiển Zinn Digital® của bạn."
 
-#: includes/class-zinn-connector-assistant.php:376
+#: includes/class-zinn-connector-assistant.php:377
 msgid "Open a support ticket"
 msgstr "Mở yêu cầu hỗ trợ"
 
-#: includes/class-zinn-connector-assistant.php:395
+#: includes/class-zinn-connector-assistant.php:396
 msgid "Prepared change: preview"
 msgstr "Thay đổi đã chuẩn bị: xem trước"
 
-#: includes/class-zinn-connector-assistant.php:406
+#: includes/class-zinn-connector-assistant.php:407
 msgid "Apply"
 msgstr "Áp dụng"
 
-#: includes/class-zinn-connector-assistant.php:407
+#: includes/class-zinn-connector-assistant.php:408
 msgid "Dismiss"
 msgstr "Bỏ qua"
 
-#: includes/class-zinn-connector-assistant.php:411
+#: includes/class-zinn-connector-assistant.php:412
 msgid "Applied."
 msgstr "Đã áp dụng."
 
-#: includes/class-zinn-connector-assistant.php:413
+#: includes/class-zinn-connector-assistant.php:414
 msgid "Dismissed. Nothing was changed."
 msgstr "Đã bỏ qua. Không có gì thay đổi."
 
-#: includes/class-zinn-connector-assistant.php:415
+#: includes/class-zinn-connector-assistant.php:416
 msgid "Not applied: your account cannot make this change here, or it was already made."
 msgstr "Chưa áp dụng: tài khoản của bạn không thể thực hiện thay đổi này tại đây, hoặc thay đổi này đã được thực hiện trước đó."
 
@@ -569,8 +569,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-connector-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Dịch vụ lưu trữ web ứng dụng miễn phí: triển khai kho lưu trữ Git hoặc bộ chứa đến địa chỉ HTTPS trực tiếp bằng tên miền của riêng bạn."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "Lưu trữ web cho ứng dụng: đưa kho lưu trữ Git hoặc vùng chứa trực tuyến tại địa chỉ HTTPS đang hoạt động. Ứng dụng đầu tiên của bạn là miễn phí."
 
 #: includes/class-zinn-connector-promo.php:680
 msgid "Zinn® cloud servers"

@@ -197,81 +197,81 @@ msgstr "قم بإلغاء تفعيل الإضافة \"%s\". ستبقى الإع�
 msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
 msgstr "أعِد حفظ الروابط الدائمة الخاصة بك (وهو ما يعادل الضغط على حفظ في الإعدادات > الروابط الدائمة). لن يتغير أي شيء آخر."
 
-#: includes/class-zinn-connector-assistant.php:206
-#: includes/class-zinn-connector-assistant.php:290
+#: includes/class-zinn-connector-assistant.php:207
+#: includes/class-zinn-connector-assistant.php:291
 msgid "You do not have permission to do that."
 msgstr "ليس لديك إذن للقيام بذلك."
 
-#: includes/class-zinn-connector-assistant.php:323
+#: includes/class-zinn-connector-assistant.php:324
 msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
 msgstr "اسأل Zinn® عن هذا الموقع: سبب بطئه أو توقفه، أو عن خطأ ما، أو DNS أو SSL، أو كيفية القيام بأمر ما. يمكنه قراءة هذا الموقع ومقالات مساعدة الخاصة بنا، وقد يُعد لك تغييرًا داخل WordPress. لن يتغير أي شيء حتى تضغط على تطبيق."
 
-#: includes/class-zinn-connector-assistant.php:325
+#: includes/class-zinn-connector-assistant.php:326
 msgid "Connect this site on the Connection tab first."
 msgstr "قم بربط هذا الموقع من علامة تبويب Connection أولاً."
 
-#: includes/class-zinn-connector-assistant.php:330
+#: includes/class-zinn-connector-assistant.php:331
 msgid "You asked"
 msgstr "سألتَ"
 
-#: includes/class-zinn-connector-assistant.php:339
+#: includes/class-zinn-connector-assistant.php:340
 msgid "Your question"
 msgstr "سؤالك"
 
-#: includes/class-zinn-connector-assistant.php:343
+#: includes/class-zinn-connector-assistant.php:344
 msgid "Start a new conversation"
 msgstr "بدء محادثة جديدة"
 
-#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-assistant.php:346
 #: includes/class-zinn-connector-settings.php:90
 msgid "Ask Zinn®"
 msgstr "اسأل Zinn®"
 
-#: includes/class-zinn-connector-assistant.php:347
+#: includes/class-zinn-connector-assistant.php:348
 msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
 msgstr "يتم إرسال سؤالك وعنوان هذا الموقع وبيانات WordPress الخاصة به (إصدارا WordPress وPHP، والمظهر، والإضافات النشطة) إلى Zinn Digital® للإجابة عنه."
 
-#: includes/class-zinn-connector-assistant.php:361
+#: includes/class-zinn-connector-assistant.php:362
 msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
 msgstr "هذا الموقع غير متصل، أو تمت إزالة اتصاله. يُرجى إعادة توصيله من تبويب الاتصال."
 
-#: includes/class-zinn-connector-assistant.php:363
+#: includes/class-zinn-connector-assistant.php:364
 msgid "Type a question first."
 msgstr "اكتب سؤالاً أولاً."
 
-#: includes/class-zinn-connector-assistant.php:365
+#: includes/class-zinn-connector-assistant.php:366
 msgid "Too many questions in a short time. Wait a minute and ask again."
 msgstr "الكثير من الأسئلة في وقت قصير. انتظر دقيقة ثم حاول السؤال مرة أخرى."
 
-#: includes/class-zinn-connector-assistant.php:369
+#: includes/class-zinn-connector-assistant.php:370
 msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
 msgstr "تعذّر على Ask Zinn® الإجابة في الوقت الحالي. يُرجى المحاولة مرة أخرى بعد لحظات، أو فتح تذكرة دعم في لوحة التحكم الخاصة بك في Zinn Digital®."
 
-#: includes/class-zinn-connector-assistant.php:376
+#: includes/class-zinn-connector-assistant.php:377
 msgid "Open a support ticket"
 msgstr "فتح تذكرة دعم"
 
-#: includes/class-zinn-connector-assistant.php:395
+#: includes/class-zinn-connector-assistant.php:396
 msgid "Prepared change: preview"
 msgstr "تغيير مُعَدّ: معاينة"
 
-#: includes/class-zinn-connector-assistant.php:406
+#: includes/class-zinn-connector-assistant.php:407
 msgid "Apply"
 msgstr "تطبيق"
 
-#: includes/class-zinn-connector-assistant.php:407
+#: includes/class-zinn-connector-assistant.php:408
 msgid "Dismiss"
 msgstr "تجاهل"
 
-#: includes/class-zinn-connector-assistant.php:411
+#: includes/class-zinn-connector-assistant.php:412
 msgid "Applied."
 msgstr "تم التطبيق."
 
-#: includes/class-zinn-connector-assistant.php:413
+#: includes/class-zinn-connector-assistant.php:414
 msgid "Dismissed. Nothing was changed."
 msgstr "تم التجاهل. لم يتم تغيير أي شيء."
 
-#: includes/class-zinn-connector-assistant.php:415
+#: includes/class-zinn-connector-assistant.php:416
 msgid "Not applied: your account cannot make this change here, or it was already made."
 msgstr "لم يتم التطبيق: لا يمكن لحسابك إجراء هذا التغيير هنا، أو أنه قد تم بالفعل."
 
@@ -573,8 +573,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-connector-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "استضافة تطبيق مجانية: انشر مستودع Git أو حاوية إلى عنوان HTTPS مباشر باستخدام النطاق الخاص بك."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "الاستضافة للتطبيق: ضع مستودع Git أو حاوية على الإنترنت عبر عنوان HTTPS مباشر. تطبيقك الأول مجاني."
 
 #: includes/class-zinn-connector-promo.php:680
 msgid "Zinn® cloud servers"

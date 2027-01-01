@@ -193,81 +193,81 @@ msgstr "\"%s\" प्लगइन निष्क्रिय करा. त्�
 msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
 msgstr "तुमचे पर्मालिंक्स पुन्हा जतन करा (सेटिंग्ज > पर्मालिंक्स वर जतन करा दाबण्यासारखेच). बाकी काहीही बदलत नाही."
 
-#: includes/class-zinn-connector-assistant.php:206
-#: includes/class-zinn-connector-assistant.php:290
+#: includes/class-zinn-connector-assistant.php:207
+#: includes/class-zinn-connector-assistant.php:291
 msgid "You do not have permission to do that."
 msgstr "तुम्हाला हे करण्याची अनुमती नाही."
 
-#: includes/class-zinn-connector-assistant.php:323
+#: includes/class-zinn-connector-assistant.php:324
 msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
 msgstr "या साइटबद्दल Zinn® ला विचारा: ती मंद किंवा बंद का आहे, एरर, DNS किंवा SSL, किंवा एखादी गोष्ट कशी करावी. ती ही साइट आणि आमचे मदत लेख वाचू शकते आणि ती WordPress मध्ये तुमच्यासाठी बदल तयार करू शकते. तुम्ही लागू करा दाबेपर्यंत काहीही बदलत नाही."
 
-#: includes/class-zinn-connector-assistant.php:325
+#: includes/class-zinn-connector-assistant.php:326
 msgid "Connect this site on the Connection tab first."
 msgstr "प्रथम या साइटला Connection टॅबवर कनेक्ट करा."
 
-#: includes/class-zinn-connector-assistant.php:330
+#: includes/class-zinn-connector-assistant.php:331
 msgid "You asked"
 msgstr "तुम्ही विचारले"
 
-#: includes/class-zinn-connector-assistant.php:339
+#: includes/class-zinn-connector-assistant.php:340
 msgid "Your question"
 msgstr "तुमचा प्रश्न"
 
-#: includes/class-zinn-connector-assistant.php:343
+#: includes/class-zinn-connector-assistant.php:344
 msgid "Start a new conversation"
 msgstr "नवीन संभाषण सुरू करा"
 
-#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-assistant.php:346
 #: includes/class-zinn-connector-settings.php:90
 msgid "Ask Zinn®"
 msgstr "Zinn® ला विचारा"
 
-#: includes/class-zinn-connector-assistant.php:347
+#: includes/class-zinn-connector-assistant.php:348
 msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
 msgstr "तुमच्या प्रश्नाचे उत्तर देण्यासाठी तुमचा प्रश्न, या साइटचा पत्ता आणि तिची WordPress माहिती (WordPress आणि PHP आवृत्त्या, थीम, सक्रिय प्लगइन्स) Zinn Digital® कडे पाठवले जातात."
 
-#: includes/class-zinn-connector-assistant.php:361
+#: includes/class-zinn-connector-assistant.php:362
 msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
 msgstr "ही साइट जोडलेली नाही किंवा तिचे कनेक्शन काढले गेले आहे. कनेक्शन टॅबवर ती पुन्हा जोडा."
 
-#: includes/class-zinn-connector-assistant.php:363
+#: includes/class-zinn-connector-assistant.php:364
 msgid "Type a question first."
 msgstr "प्रथम प्रश्न टाइप करा."
 
-#: includes/class-zinn-connector-assistant.php:365
+#: includes/class-zinn-connector-assistant.php:366
 msgid "Too many questions in a short time. Wait a minute and ask again."
 msgstr "कमी वेळात खूप जास्त प्रश्न आले आहेत. कृपया एक मिनिट प्रतीक्षा करा आणि पुन्हा विचारा."
 
-#: includes/class-zinn-connector-assistant.php:369
+#: includes/class-zinn-connector-assistant.php:370
 msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
 msgstr "Ask Zinn® आत्ता उत्तर देऊ शकले नाही. थोड्या वेळात पुन्हा प्रयत्न करा किंवा तुमच्या Zinn Digital® डॅशबोर्डमध्ये एक मदत तिकीट तयार करा."
 
-#: includes/class-zinn-connector-assistant.php:376
+#: includes/class-zinn-connector-assistant.php:377
 msgid "Open a support ticket"
 msgstr "मदत तिकीट उघडा"
 
-#: includes/class-zinn-connector-assistant.php:395
+#: includes/class-zinn-connector-assistant.php:396
 msgid "Prepared change: preview"
 msgstr "तयार केलेला बदल: पूर्वावलोकन"
 
-#: includes/class-zinn-connector-assistant.php:406
+#: includes/class-zinn-connector-assistant.php:407
 msgid "Apply"
 msgstr "लागू करा"
 
-#: includes/class-zinn-connector-assistant.php:407
+#: includes/class-zinn-connector-assistant.php:408
 msgid "Dismiss"
 msgstr "डिसमिस करा"
 
-#: includes/class-zinn-connector-assistant.php:411
+#: includes/class-zinn-connector-assistant.php:412
 msgid "Applied."
 msgstr "लागू केले."
 
-#: includes/class-zinn-connector-assistant.php:413
+#: includes/class-zinn-connector-assistant.php:414
 msgid "Dismissed. Nothing was changed."
 msgstr "नाकारले. काहीही बदलले नाही."
 
-#: includes/class-zinn-connector-assistant.php:415
+#: includes/class-zinn-connector-assistant.php:416
 msgid "Not applied: your account cannot make this change here, or it was already made."
 msgstr "लागू केले नाही: तुमचे खाते येथे हा बदल करू शकत नाही किंवा तो आधीच केला गेला आहे."
 
@@ -569,8 +569,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-connector-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "मोफत अॅप होस्टिंग: आपल्या स्वतःच्या डोमेनसह थेट HTTPS पत्त्यावर Git रेपॉजिटरी किंवा कंटेनर उपयोजित करा."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "अॅप होस्टिंग: थेट HTTPS पत्त्यावर Git रेपो किंवा कंटेनर ऑनलाइन ठेवा. तुमचे पहिले अॅप विनामूल्य आहे."
 
 #: includes/class-zinn-connector-promo.php:680
 msgid "Zinn® cloud servers"

@@ -193,81 +193,81 @@ msgstr "Kashe fulogin ɗin \"%s\". Saitunansa da bayanansa za su tsaya; za ku iy
 msgid "Re-save your permalinks (the same as pressing Save on Settings > Permalinks). Nothing else changes."
 msgstr "Sake ajiye permalinks ɗinka (daidai yake da danna Ajiye a Saituna > Permalinks). Babu wani abu da zai canza."
 
-#: includes/class-zinn-connector-assistant.php:206
-#: includes/class-zinn-connector-assistant.php:290
+#: includes/class-zinn-connector-assistant.php:207
+#: includes/class-zinn-connector-assistant.php:291
 msgid "You do not have permission to do that."
 msgstr "Ba ku da izinin yin hakan."
 
-#: includes/class-zinn-connector-assistant.php:323
+#: includes/class-zinn-connector-assistant.php:324
 msgid "Ask Zinn® about this site: why it is slow or down, an error, DNS or SSL, or how to do something. It can read this site and our help articles, and it may prepare a change inside WordPress for you. Nothing changes until you press Apply."
 msgstr "Tambayi Zinn® game da wannan shafi: dalilin da ya sa yake da jinkiri ko ya daina aiki, wani kuskure, DNS ko SSL, ko yadda ake yin wani abu. Yana iya karanta wannan shafi da kasidun taimako namu, kuma yana iya shirya maka canji a cikin WordPress. Babu abin da zai canza har sai ka danna Aiwatar."
 
-#: includes/class-zinn-connector-assistant.php:325
+#: includes/class-zinn-connector-assistant.php:326
 msgid "Connect this site on the Connection tab first."
 msgstr "Fara haɗa wannan shafi a shafin Connection da farko."
 
-#: includes/class-zinn-connector-assistant.php:330
+#: includes/class-zinn-connector-assistant.php:331
 msgid "You asked"
 msgstr "Ka tambaya"
 
-#: includes/class-zinn-connector-assistant.php:339
+#: includes/class-zinn-connector-assistant.php:340
 msgid "Your question"
 msgstr "Tambayarku"
 
-#: includes/class-zinn-connector-assistant.php:343
+#: includes/class-zinn-connector-assistant.php:344
 msgid "Start a new conversation"
 msgstr "Fara sabuwar tattaunawa"
 
-#: includes/class-zinn-connector-assistant.php:345
+#: includes/class-zinn-connector-assistant.php:346
 #: includes/class-zinn-connector-settings.php:90
 msgid "Ask Zinn®"
 msgstr "Tambayi Zinn®"
 
-#: includes/class-zinn-connector-assistant.php:347
+#: includes/class-zinn-connector-assistant.php:348
 msgid "Your question, this site's address and its WordPress facts (WordPress and PHP versions, theme, active plugins) are sent to Zinn Digital® to answer it."
 msgstr "Ana aika tambayarka, adireshin wannan shafi da bayanansa na WordPress (nau'o'in WordPress da PHP, jigo, karin Masarrafai masu aiki) zuwa Zinn Digital® domin a ba da amsa."
 
-#: includes/class-zinn-connector-assistant.php:361
+#: includes/class-zinn-connector-assistant.php:362
 msgid "This site is not connected, or its connection was removed. Reconnect it on the Connection tab."
 msgstr "Wannan shafi ba a haɗa shi ba, ko kuma an cire haɗin sa. Sake haɗa shi a kan shafin Haɗi."
 
-#: includes/class-zinn-connector-assistant.php:363
+#: includes/class-zinn-connector-assistant.php:364
 msgid "Type a question first."
 msgstr "Fara rubuta tambaya tukunna."
 
-#: includes/class-zinn-connector-assistant.php:365
+#: includes/class-zinn-connector-assistant.php:366
 msgid "Too many questions in a short time. Wait a minute and ask again."
 msgstr "Tambayoyi da yawa a cikin kankanin lokaci. Jira na minti daya sannan ka sake tambaya."
 
-#: includes/class-zinn-connector-assistant.php:369
+#: includes/class-zinn-connector-assistant.php:370
 msgid "Ask Zinn® could not answer just now. Try again in a moment, or open a support ticket in your Zinn Digital® dashboard."
 msgstr "Ask Zinn® ya kasa bayar da amsa a yanzu. Sake gwadawa an jima kaɗan, ko buɗe tikitin taimako a cikin daftarin aiki na Zinn Digital® ɗinku."
 
-#: includes/class-zinn-connector-assistant.php:376
+#: includes/class-zinn-connector-assistant.php:377
 msgid "Open a support ticket"
 msgstr "Bude tikitin taimako"
 
-#: includes/class-zinn-connector-assistant.php:395
+#: includes/class-zinn-connector-assistant.php:396
 msgid "Prepared change: preview"
 msgstr "Sauyin da aka shirya: rigin-fawa"
 
-#: includes/class-zinn-connector-assistant.php:406
+#: includes/class-zinn-connector-assistant.php:407
 msgid "Apply"
 msgstr "Aiwatar"
 
-#: includes/class-zinn-connector-assistant.php:407
+#: includes/class-zinn-connector-assistant.php:408
 msgid "Dismiss"
 msgstr "Watsar"
 
-#: includes/class-zinn-connector-assistant.php:411
+#: includes/class-zinn-connector-assistant.php:412
 msgid "Applied."
 msgstr "An aiwatar."
 
-#: includes/class-zinn-connector-assistant.php:413
+#: includes/class-zinn-connector-assistant.php:414
 msgid "Dismissed. Nothing was changed."
 msgstr "An yi watsi da shi. Ba a canza komai ba."
 
-#: includes/class-zinn-connector-assistant.php:415
+#: includes/class-zinn-connector-assistant.php:416
 msgid "Not applied: your account cannot make this change here, or it was already made."
 msgstr "Ba a yi amfani da shi ba: asusunka ba zai iya yin wannan canjin a nan ba, ko kuma an riga an yi shi."
 
@@ -569,8 +569,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-connector-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Hosting na manhaja kyauta: tura ma'ajiyar Git ko akwati zuwa adireshin HTTPS na kai tsaye tare da domain ɗinku."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "Manhaja hosting: sanya ma'ajiyar Git ko akwati akan layi a adireshin HTTPS na kai tsaye. Manhaja ta farko kyauta ce."
 
 #: includes/class-zinn-connector-promo.php:680
 msgid "Zinn® cloud servers"
